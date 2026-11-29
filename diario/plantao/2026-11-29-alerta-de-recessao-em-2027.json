@@ -1,0 +1,128 @@
+{
+ "titulo": "Alerta de recessão em 2027: o que se sabe sobre o JP Morgan",
+ "descricao": "JP Morgan projeta PIB de 0,6% em 2027 e vê risco real de recessão. Veja o que dizem Focus, Itaú, UBS e economistas sobre o ajuste fiscal.",
+ "palavra_chave": "alerta de recessão em 2027",
+ "lead": "O JP Morgan divulgou nesta semana um relatório em que projeta crescimento de 0,6% do PIB brasileiro em 2027 e diz que o risco de recessão é real. Recessão é a queda da atividade econômica por um período, e o banco não a trata como cenário principal. Outros economistas divergem sobre o peso do ajuste fiscal: alguns o veem como insuficiente, e o governo defende um ajuste gradual.",
+ "o_que_se_sabe": [
+  {
+   "texto": "O JP Morgan projeta que o PIB (soma de tudo o que o país produz) cresça cerca de 0,6% em 2027. Para 2026, a estimativa do banco é de cerca de 1,5%. O relatório se chama \"Perspectivas Econômicas do Brasil para 2027: um equilíbrio delicado\".",
+   "fonte_url": "https://bpmoney.com.br/economia/jp-morgan-risco-recessao-brasil-2027-real/",
+   "data": "2026-11-26",
+   "veiculo": "BPMoney",
+   "confiavel": false
+  },
+  {
+   "texto": "O banco diz que o risco de recessão em 2027 é real. Segundo ele, a perda de confiança pode causar um corte brusco do crédito e mais inadimplência (atraso no pagamento de dívidas). Entre famílias de baixa renda, as dívidas comprometem cerca de 40% da renda.",
+   "fonte_url": "https://veronoticias.com/economia/jp-morgan-alerta-para-risco-de-recessao-no-brasil-em-2027/",
+   "data": "2026-11-26",
+   "veiculo": "Verônoticias",
+   "confiavel": false
+  },
+  {
+   "texto": "No cenário-base, o JP Morgan vê a inflação em 12 meses perto de 6% no primeiro trimestre de 2027 e o IPCA em 5,5% no fim do ano. A meta de inflação é de 3%. O banco também aposta em pausa nos juros (Selic) até meados de 2028.",
+   "fonte_url": "https://istoedinheiro.com.br/inflacao-2027-jp-morgan-ipca-juros-pib",
+   "data": "2026-11-25",
+   "veiculo": "IstoÉ Dinheiro",
+   "confiavel": true
+  },
+  {
+   "texto": "O mercado é menos pessimista que o JP Morgan. O Boletim Focus (pesquisa semanal do Banco Central com economistas) de 23/11 mostra alta de 1,00% do PIB em 2027, ante 1,02% na semana anterior. A Selic projetada para o fim de 2027 subiu de 12,75% para 13% ao ano.",
+   "fonte_url": "https://www.spacemoney.com.br/economia/macroeconomia/boletim-focus-dolar-selic-pib",
+   "data": "2026-11-23",
+   "veiculo": "SpaceMoney",
+   "confiavel": false
+  },
+  {
+   "texto": "Segundo o InfoMoney, o Itaú estima em cerca de 50% a chance de o PIB encolher em 2027. Com ajuste fiscal crível, a chance cairia para cerca de 45%. Sem ajuste e com Selic a 15%, subiria para cerca de 57%.",
+   "fonte_url": "https://www.infomoney.com.br/economia/risco-de-recessao-volta-ao-radar-e-pib-caminha-para-estagnacao-dizem-economistas/",
+   "data": "2026-11-19",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  },
+  {
+   "texto": "As economistas do UBS dizem que o Brasil pode ter recessão em 2027 sem espaço para cortes grandes da Selic. Para elas, o rumo das contas públicas será decisivo para câmbio, expectativas de inflação e juros.",
+   "fonte_url": "https://www.moneytimes.com.br/brasil-pode-entrar-em-recessao-em-2027-e-nem-isso-garante-cortes-expressivos-na-selic-alerta-ubs/",
+   "data": "2026-11-27",
+   "veiculo": "Money Times",
+   "confiavel": true
+  },
+  {
+   "texto": "O ex-secretário do Tesouro Carlos Kawall disse ao Times Brasil que um ajuste fiscal tímido não permite reduzir os juros e pode levar a recessão em 2027. Em outra entrevista, ele defendeu um ajuste de cerca de 3% do PIB.",
+   "fonte_url": "https://timesbrasil.com.br/brasil/economia-brasileira/ajuste-fiscal-insuficiente-eleva-risco-de-recessao-em-2027/",
+   "data": "2026-11-16",
+   "veiculo": "Times Brasil",
+   "confiavel": false
+  },
+  {
+   "texto": "O ministro do Planejamento, Bruno Moretti, defendeu um ajuste fiscal gradual e disse que um ajuste recessivo não é a resposta. Ele afirmou que novas medidas são estudadas e que não há PEC (proposta de emenda à Constituição) em preparo.",
+   "fonte_url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/moretti-diz-nao-haver-pec-mas-admite-estudo-de-novas-medidas-fiscais/",
+   "data": "2026-11-25",
+   "veiculo": "CNN Brasil",
+   "confiavel": true
+  }
+ ],
+ "linha_do_tempo": [
+  {
+   "texto": "Focus mostra PIB de 2027 em 1,02% e Selic de 2027 em 12,75%. Kawall diz ao Times Brasil que o ajuste fiscal tímido eleva o risco de recessão.",
+   "fonte_url": "https://investidorinstitucional.com.br/institucional-2/macroeconomia/boletim-focus-eleva-ipca-e-selic-de-2027-e-reduz-projecao-do-pib/",
+   "data": "2026-11-16",
+   "veiculo": "Investidor Institucional",
+   "confiavel": false
+  },
+  {
+   "texto": "O Senado aprova o projeto de ajuste fiscal (PLP 299/2026), conforme registro do CNPL sobre a votação.",
+   "fonte_url": "https://www.cnpl.org.br/ajuste-fiscal-camara-ratifica-plano-moretti-sem-modificacoes-em-texto-aprovado-no-senado/",
+   "data": "2026-11-18",
+   "veiculo": "CNPL",
+   "confiavel": false
+  },
+  {
+   "texto": "Focus reduz a projeção de PIB de 2027 para 1,00% e eleva a de Selic para 13%.",
+   "fonte_url": "https://www.spacemoney.com.br/economia/macroeconomia/boletim-focus-dolar-selic-pib",
+   "data": "2026-11-23",
+   "veiculo": "SpaceMoney",
+   "confiavel": false
+  },
+  {
+   "texto": "A Câmara conclui a votação do ajuste fiscal por 353 votos a 128, sem mudar o texto do Senado. O texto segue para sanção.",
+   "fonte_url": "https://painelpolitico.com/camara-aprova-ajuste-fiscal-de-r-501-bi-e-texto-vai-a-sancao",
+   "data": "2026-11-24",
+   "veiculo": "Painel Político",
+   "confiavel": false
+  },
+  {
+   "texto": "Moretti defende o ajuste gradual e diz que há novas medidas em estudo.",
+   "fonte_url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ajuste-fiscal-recessivo-nao-e-resposta-para-choques-sucessivos-diz-moretti/",
+   "data": "2026-11-25",
+   "veiculo": "CNN Brasil",
+   "confiavel": true
+  },
+  {
+   "texto": "Vem a público o relatório do JP Morgan com PIB de 0,6% em 2027 e alerta de risco real de recessão.",
+   "fonte_url": "https://www.infomoney.com.br/economia/inflacao-vai-piorar-antes-de-melhorar-alerta-jp-morgan-em-relatorio-sobre-2027/",
+   "data": "2026-11-26",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  }
+ ],
+ "o_que_nao_se_sabe": [
+  "Se haverá recessão em 2027 não está confirmado. O JP Morgan fala em risco, e o Focus e o Ibre-FGV ainda projetam crescimento perto de 1%. Um jornal do setor (ND Mais) lembra que os indicadores atuais mostram desaceleração, não uma previsão oficial de recessão.",
+  "Não se sabe se o ajuste fiscal aprovado basta. O pacote, chamado de \"Plano Moretti\", tem potencial de melhorar o resultado primário (receitas menos despesas, sem juros) de 2027 em cerca de R$ 50,1 bilhões. Kawall o considera insuficiente, enquanto o governo defende o caminho gradual.",
+  "Não há prazo nem detalhes das novas medidas fiscais. Moretti disse apenas que serão levadas ao presidente Lula em um \"momento oportuno\".",
+  "Os veículos divergem sobre a sanção do pacote: a maioria diz que o texto seguiu para sanção, e um deles diz que Lula sancionou em 24/11. Não localizamos a publicação oficial para confirmar.",
+  "Não localizamos o relatório original do JP Morgan. Os números acima vêm da imprensa e não foram conferidos no documento do banco."
+ ],
+ "o_que_muda_para_voce": [
+  "Hoje nada muda por causa do relatório: é uma projeção de um banco, não uma decisão do governo ou do Banco Central.",
+  "Se os juros ficarem altos por mais tempo, como o JP Morgan e o Focus projetam, crédito, financiamentos e cartão tendem a continuar caros em 2027.",
+  "O JP Morgan vê a inflação perto de 6% no início de 2027. Se isso se confirmar, o custo de vida pode seguir pesando no orçamento da família.",
+  "Quem tem dívidas pode sentir mais o efeito dos juros, já que o banco cita endividamento e inadimplência entre os riscos. O banco aponta famílias de baixa renda com cerca de 40% da renda comprometida.",
+  "Um PIB de 0,6% significa que a economia ainda cresce, só que mais devagar. Isso pode afetar vagas e renda, mas o efeito exato depende de juros, contas públicas e câmbio."
+ ],
+ "como_se_proteger": [],
+ "slug": "alerta-de-recessao-em-2027",
+ "publicado_em": "2026-11-29T12:51:32.109311",
+ "atualizado_em": "2026-11-29T12:51:32.109311",
+ "assunto": "O que se sabe sobre o alerta de recessão em 2027: projeção do JP Morgan de crescimento de 0,6% e o que dizem os economistas sobre ajuste fiscal",
+ "turno": "meio"
+}
