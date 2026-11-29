@@ -1,0 +1,194 @@
+{
+ "gancho": {
+  "formula": "Cena no meio com número",
+  "texto": "Segunda-feira, a Receita paga 223.793 restituições. Seu CPF pode estar nesse lote.",
+  "na_tela": "Restituição cai segunda: você está?",
+  "nota": {
+   "especifico": 2,
+   "tensao": 2,
+   "espectador": 2,
+   "rapido": 2,
+   "verdadeiro": 1
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Cena no meio com número",
+   "texto": "Segunda-feira, a Receita paga 223.793 restituições. Seu CPF pode estar nesse lote.",
+   "na_tela": "Restituição cai segunda: você está?",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  },
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "Entregou o IR de 2026 atrasado? A Receita paga um lote segunda-feira.",
+   "na_tela": "IR atrasado? Tem lote segunda",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Já descobriram, você ainda não",
+   "texto": "A Receita já sabe se você entra no lote de segunda. Você ainda não.",
+   "na_tela": "A Receita sabe. E você?",
+   "nota": {
+    "especifico": 1,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 1,
+    "verdadeiro": 1
+   }
+  }
+ ],
+ "linhas": [
+  "Segunda-feira, a Receita paga 223.793 restituições. Seu CPF pode estar nesse lote.",
+  "Segundo a Receita Federal, são R$ 666,3 milhões nesse lote.",
+  "Quem recebe: declaração de 2026 atrasada, com as pendências resolvidas.",
+  "Mas tem um detalhe: não existe lista pública de quem entrou.",
+  "Só a consulta mostra se o seu CPF entrou: gov.br/receitafederal ou o aplicativo.",
+  "Confere se a conta da declaração é sua: só o titular recebe.",
+  "Desconfie de quem cobra pra liberar: é como pedágio na porta de casa.",
+  "Manda pra quem entregou o Imposto de Renda atrasado.",
+  "Já te ofereceram \"liberar\" restituição? Comenta SIM ou NÃO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Segunda-feira, a Receita paga 223.793 restituições. Seu CPF pode estar nesse lote. Segundo a Receita Federal, são R$ 666,3 milhões nesse lote. Quem recebe: declaração de 2026 atrasada, com as pendências resolvidas. Mas tem um detalhe: não existe lista pública de quem entrou. Só a consulta mostra se o seu CPF entrou: gov.br/receitafederal ou o aplicativo. Confere se a conta da declaração é sua: só o titular recebe. Desconfie de quem cobra pra liberar: é como pedágio na porta de casa. Manda pra quem entregou o Imposto de Renda atrasado. Já te ofereceram \"liberar\" restituição? Comenta SIM ou NÃO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 109,
+ "segundos": 44,
+ "na_tela": [
+  {
+   "texto": "Restituição cai segunda: você está?",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "223.793 restituições · R$ 666,3 milhões",
+   "fonte": "Receita Federal"
+  },
+  {
+   "fala": 2,
+   "texto": "Declaração 2026 fora do prazo, pendências resolvidas",
+   "fonte": "Receita Federal"
+  },
+  {
+   "fala": 3,
+   "texto": "Sem lista pública",
+   "fonte": "Receita Federal"
+  },
+  {
+   "fala": 4,
+   "texto": "gov.br/receitafederal > Meu Imposto de Renda",
+   "fonte": "Receita Federal"
+  },
+  {
+   "fala": 5,
+   "texto": "Só paga na conta do titular",
+   "fonte": "Receita Federal"
+  },
+  {
+   "fala": 6,
+   "texto": "Pediu pagamento pra liberar? Desconfie",
+   "fonte": "Blog Agibank"
+  }
+ ],
+ "retomada": 3,
+ "busca": "restituição do Imposto de Renda 30 de novembro",
+ "legenda": "Restituição do Imposto de Renda 30 de novembro: quem recebe e como consultar.\n\nSegundo a Receita Federal, o lote residual paga 223.793 restituições na segunda-feira (30/11), num total de R$ 666.285.077,46. Recebe quem entregou a declaração de 2026 fora do prazo e resolveu as pendências, além de sobras de anos anteriores. A consulta abriu em 23 de novembro.\n\nNão há lista pública. Só a consulta individual em gov.br/receitafederal ou no aplicativo da Receita mostra se o seu CPF entrou. A Receita também não disse a que horas o dinheiro cai: fala só em \"ao longo do dia\".\n\nConfira se a conta e a chave Pix da declaração são suas, porque a Receita só paga ao titular. Se não cair, peça novo agendamento com o valor e o número do recibo.\n\nGolpistas prometem liberar restituição mediante pagamento. Desconfie e não passe senhas nem códigos do gov.br.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#restituicao #impostoderenda #receitafederal #educacaofinanceira",
+ "hashtags": [
+  "#restituicao",
+  "#impostoderenda",
+  "#receitafederal",
+  "#educacaofinanceira"
+ ],
+ "rua": {
+  "gancho": "Tô aqui pra avisar: a Receita paga 223.793 restituições segunda-feira.",
+  "topicos": [
+   "Receita Federal: R$ 666,3 milhões, pagos ao longo de segunda, 30/11.",
+   "Recebe quem entregou a declaração de 2026 atrasada e resolveu as pendências.",
+   "Não tem lista pública: só a consulta no site ou app da Receita mostra.",
+   "Consulta só no gov.br/receitafederal e desconfie de quem cobra pra liberar."
+  ]
+ },
+ "formato": "rua",
+ "por_que_formato": "É notícia quente: o pagamento sai segunda, 30/11, e a consulta já está aberta.",
+ "tipo": "explica",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 2,
+ "marca": {
+  "nota": 8,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 2,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": true,
+  "sugestoes": [
+   "Na fala \"gov.br/receitafederal ou o aplicativo\": nome de site não vai na fala. Troque por \"no site ou no aplicativo da Receita\" e deixe o endereço no cartão da tela e na legenda.",
+   "Nas falas com \"223.793\" e \"R$ 666,3 milhões\": o Teste do CLT pede número redondo na fala. Diga \"mais de 223 mil restituições\" e \"uns 666 milhões\" em falas separadas, com o valor exato no cartão. Troque também \"só o titular recebe\" por \"a conta tem que estar no seu nome\".",
+   "Abertura e fecho: a primeira linha é manchete lida e \"Mas tem um detalhe\" é fórmula de teleprompter. Abra com a reação do Heitor (\"Cara, segunda-feira cai dinheiro da Receita\") e use \"E aí vem a parte que pouca gente viu\". Antes do bordão, inclua \"Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\""
+  ],
+  "veredito": "A peça fala com quem recebe restituição, dá um passo simples e tem a saída contra golpe (pedágio é uma boa comparação), mas quebra o Teste do CLT (site na fala, números exatos, \\\"titular\\\") e soa como teleprompter, sem a apresentação e o aviso do fim."
+ },
+ "viral": {
+  "nota": 8,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 2,
+   "retencao": 1,
+   "envio": 2,
+   "conversa": 2
+  },
+  "aprovado": true,
+  "sugestoes": [
+   "Gancho: \"Segunda-feira, a Receita paga 223.793 restituições. Seu CPF pode estar nesse lote.\" abre com número difícil de ouvir e fala com todo mundo, mas só quem entregou atrasado tem a ver. Reescrita: \"Entregou o Imposto de Renda atrasado? Segunda-feira, a Receita paga R$ 666 milhões em restituições. Seu CPF pode estar nesse lote.\" A pessoa se reconhece na primeira frase e o valor entra no gancho. O 223.793 passa para a linha seguinte, dito como \"uns 223 mil\".",
+   "Teste do CLT: \"Quem recebe: declaração de 2026 atrasada, com as pendências resolvidas.\" é uma fala seca e cheia de termo. Reescrita: \"Recebe quem entregou a declaração deste ano fora do prazo e já resolveu as pendências com a Receita.\" E em \"só o titular recebe\", troque por \"só quem é dono da conta recebe\".",
+   "Virada e voz: \"Mas tem um detalhe: não existe lista pública de quem entrou.\" é a fórmula de teleprompter. Reescrita: \"E aí vem a parte que pouca gente viu: não existe lista pública. Ninguém consegue te dizer se você entrou, só a consulta.\" Troque também o pedágio, que é comparação fraca, por: \"Desconfie de quem cobra pra liberar: a Receita não cobra nada pra pagar.\""
+  ],
+  "veredito": "Roteiro forte em pagamento, pedido de envio concreto e gatilho SIM/NÃO, mas o gancho abre com um número difícil e fala com todo mundo em vez de quem entregou atrasado, e a fala do meio ainda soa técnica demais para o Teste do CLT."
+ },
+ "apoios": [
+  {
+   "fala": 4,
+   "visual": "Close-up of a hand holding a smartphone in a bright, tidy home office, the screen showing only abstract blurry soft-blue shapes with no readable text or logos. A thumb gently scrolls the screen. Slow dolly-in toward the phone, shallow depth of field, warm natural window light, a laptop and coffee mug softly out of focus in the background",
+   "texto_da_fala": "Só a consulta mostra se o seu CPF entrou: gov.br/receitafederal ou o aplicativo.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Close-up of a hand holding a smartphone in a bright, tidy home office, the screen showing only abstract blurry soft-blue shapes with no readable text or logos. A thumb gently scrolls the screen. Slow dolly-in toward the phone, shallow depth of field, warm natural window light, a laptop and coffee mug softly out of focus in the background. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 5,
+   "visual": "Top-down shot of a wooden desk where a plain blank bank card with no numbers, no letters and no logo lies next to a paper folder and a pen. A hand slides the card into place and rests a fingertip on it. Slow overhead camera push-in then a slight tilt, soft daylight, shallow depth of field, neutral calm tones",
+   "texto_da_fala": "Confere se a conta da declaração é sua: só o titular recebe.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Top-down shot of a wooden desk where a plain blank bank card with no numbers, no letters and no logo lies next to a paper folder and a pen. A hand slides the card into place and rests a fingertip on it. Slow overhead camera push-in then a slight tilt, soft daylight, shallow depth of field, neutral calm tones. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "Surreal but realistic scene: a toll booth barrier with a red and white striped arm lowered, placed right in front of the gate of an ordinary suburban house with a small garden and a front door. No signs, no text, no people visible. Camera starts low and slowly tracks forward toward the barrier, then rises in a gentle crane-up to reveal the house behind it, late afternoon golden light",
+   "texto_da_fala": "Desconfie de quem cobra pra liberar: é como pedágio na porta de casa.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Surreal but realistic scene: a toll booth barrier with a red and white striped arm lowered, placed right in front of the gate of an ordinary suburban house with a small garden and a front door. No signs, no text, no people visible. Camera starts low and slowly tracks forward toward the barrier, then rises in a gentle crane-up to reveal the house behind it, late afternoon golden light. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Segunda-feira, a Receita paga 223.793 restituições. Seu CPF pode estar nesse lote.\n\nSegundo a Receita Federal, são R$ 666,3 milhões nesse lote.\n\nQuem recebe: declaração de 2026 atrasada, com as pendências resolvidas.\n\nMas tem um detalhe: não existe lista pública de quem entrou.\n\nSó a consulta mostra se o seu CPF entrou: gov.br/receitafederal ou o aplicativo.\n\nConfere se a conta da declaração é sua: só o titular recebe.\n\nDesconfie de quem cobra pra liberar: é como pedágio na porta de casa.\n\nManda pra quem entregou o Imposto de Renda atrasado.\n\nJá te ofereceram \"liberar\" restituição? Comenta SIM ou NÃO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Receita Federal (gov.br)",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-segunda-feira-23",
+   "destaque": "A Receita Federal abriu às 9h de 23/11 a consulta ao lote residual de novembro de 2026."
+  }
+ ],
+ "data": "2026-11-29",
+ "gerado_em": "2026-11-29T16:18:24.481989-03:00"
+}
