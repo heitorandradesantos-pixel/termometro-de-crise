@@ -45,9 +45,9 @@ fonte e pedido de voto. Continua valendo: sem recomendação de investimento e s
 - [x] Tesouro IPCA+: proteger da inflação e a tal marcação a mercado
 - [ ] LCI e LCA: por que são isentas e a pegadinha da carência
 - [ ] FGC: o que cobre, quanto cobre e o que fica de fora
-- [ ] Pós-fixado, prefixado e híbrido: os 3 jeitos de um título pagar
+- [x] Pós-fixado, prefixado e híbrido: os 3 jeitos de um título pagar
 ### 3. O que come o seu rendimento
-- [ ] Imposto de Renda da renda fixa: a tabela que cai com o tempo
+- [x] Imposto de Renda da renda fixa: a tabela que cai com o tempo
 - [ ] IOF: por que sacar antes de 30 dias sai caro
 - [ ] Come-cotas: o imposto que os fundos cobram duas vezes por ano
 - [ ] Inflação e juro real: quanto o seu dinheiro rendeu de verdade
