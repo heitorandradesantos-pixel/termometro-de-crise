@@ -1,0 +1,40 @@
+{
+  "palavra_chave": "risco de crise mundial",
+  "secundarias": [
+    "crise econômica mundial",
+    "termômetro de crise",
+    "estreito de ormuz",
+    "preço do petróleo brent",
+    "dólar hoje",
+    "dólar cai com trabuco na fazenda",
+    "juros nos eua em dezembro",
+    "tarifas dos eua"
+  ],
+  "perguntas": [
+    "Qual é o risco de crise no mundo hoje?",
+    "O que significa o termômetro global em 59, nível Alerta?",
+    "Por que o Estreito de Ormuz mexe com o preço do petróleo e da gasolina?",
+    "Por que o dólar caiu 7% na semana e fechou a R$ 5,51?",
+    "O que muda no Brasil se o Fed e o BCE subirem os juros em dezembro?"
+  ],
+  "titulo_seo": "Risco de crise mundial: termômetro em 59, nível Alerta",
+  "descricao_seo": "Risco de crise mundial em 59 (Alerta) em 29/11/2026: Ormuz, petróleo, juros e dólar a R$ 5,51 explicam o termômetro e o efeito no Brasil.",
+  "links_internos": [
+    "mundo.html",
+    "regioes/oriente-medio.html",
+    "paises/brasil.html",
+    "paises/eua.html",
+    "regioes/asia-e-pacifico.html",
+    "metodologia.html"
+  ],
+  "evitar": [
+    "Jargão sem tradução: VIX, Treasury, precificar, 'hawkish'",
+    "Alarmismo: 'colapso', 'pânico', 'quebradeira', 'o fim do",
+    "Promessa ou previsão de preço: 'dólar vai a R$ X', 'Brent",
+    "Dizer que Trabuco 'já é ministro': ele aceitou o convite e",
+    "Cravar chances de alta dos juros: as fontes divergem, então",
+    "Disputar 'dólar hoje' ou 'Ibovespa hoje' com portais de"
+  ],
+  "por_que": "Os brasileiros estão buscando dólar, petróleo e Ormuz, e a pergunta de fundo é se vem crise, o que casa com \"risco de crise mundial\" sem disputar a busca de cotação do dia com os portais de mercado.",
+  "modo": "claude (claude-sonnet-5-5)"
+}
