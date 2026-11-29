@@ -1,0 +1,194 @@
+{
+ "gancho": {
+  "formula": "Pergunta de bolso",
+  "texto": "Prenderam alguém no caso Master. Seu CDB muda por isso?",
+  "na_tela": "Prisão no caso Master: seu CDB muda?",
+  "nota": {
+   "especifico": 1,
+   "tensao": 2,
+   "espectador": 2,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "Prenderam alguém no caso Master. Seu CDB muda por isso?",
+   "na_tela": "Prisão no caso Master: seu CDB muda?",
+   "nota": {
+    "especifico": 1,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Cena no meio",
+   "texto": "Sábado, 28/11: a PF prende alguém na 11ª fase do caso Master.",
+   "na_tela": "Sábado, 28/11: PF prende alguém",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Não foi o que você pensa",
+   "texto": "Teve prisão no caso Master, e seu CDB não mudou nada hoje.",
+   "na_tela": "Prisão no Master, CDB igual",
+   "nota": {
+    "especifico": 1,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "Prenderam alguém no caso Master. Seu CDB muda por isso?",
+  "Se seu CDB está em banco pequeno que funciona, nada muda hoje.",
+  "A PF prendeu alguém sábado, 28/11, na 11ª fase da Operação Compliance Zero.",
+  "Segundo PF e STF, ele descumpriu medidas impostas em dezembro de 2025.",
+  "É como responder solto com regras: se descumpre, pode ser preso.",
+  "E tem o que falta: nota oficial não traz o nome nem detalha as medidas.",
+  "Isso não é nova liquidação nem novo pagamento do FGC.",
+  "Se seu dinheiro está em banco ligado ao caso, siga os avisos oficiais.",
+  "Já se assustou com notícia de banco? Comenta SIM ou NÃO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Prenderam alguém no caso Master. Seu CDB muda por isso? Se seu CDB está em banco pequeno que funciona, nada muda hoje. A PF prendeu alguém sábado, 28/11, na 11ª fase da Operação Compliance Zero. Segundo PF e STF, ele descumpriu medidas impostas em dezembro de 2025. É como responder solto com regras: se descumpre, pode ser preso. E tem o que falta: nota oficial não traz o nome nem detalha as medidas. Isso não é nova liquidação nem novo pagamento do FGC. Se seu dinheiro está em banco ligado ao caso, siga os avisos oficiais. Já se assustou com notícia de banco? Comenta SIM ou NÃO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 115,
+ "segundos": 46,
+ "na_tela": [
+  {
+   "texto": "Prisão no caso Master: seu CDB muda?",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Hoje: nada muda no seu CDB",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 2,
+   "texto": "28/11 · 11ª fase",
+   "fonte": "O Povo"
+  },
+  {
+   "fala": 3,
+   "texto": "Dezembro de 2025",
+   "fonte": "O Povo"
+  },
+  {
+   "fala": 5,
+   "texto": "Nome não confirmado oficialmente",
+   "fonte": "Forbes (Reuters)"
+  },
+  {
+   "fala": 6,
+   "texto": "Sem nova liquidação, sem novo pagamento do FGC",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 7,
+   "texto": "Siga só os avisos oficiais",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 5,
+ "busca": "prisão caso Banco Master: o que muda para o seu CDB",
+ "legenda": "Prisão no caso Banco Master: o que muda para o seu dinheiro?\n\nSegundo a PF e o STF, a prisão de sábado (28/11), na 11ª fase da Operação Compliance Zero, aconteceu porque o alvo teria descumprido medidas impostas em dezembro de 2025. O nome não consta das notas oficiais. A Reuters, com fontes da PF, cita Augusto Lima.\n\nNa prática, nada muda hoje para quem tem CDB ou conta em banco pequeno em funcionamento. Não é nova liquidação nem novo pagamento do FGC.\n\nSe seu dinheiro está em instituição ligada ao caso, siga os avisos oficiais do banco, do Banco Central e do FGC.\n\nConteúdo educativo, não é recomendação de investimento. Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\n\n#bancomaster #cdb #fgc #educacaofinanceira",
+ "hashtags": [
+  "#bancomaster",
+  "#cdb",
+  "#fgc",
+  "#educacaofinanceira"
+ ],
+ "rua": {
+  "gancho": "Prenderam alguém no caso Master. Seu CDB muda por isso?",
+  "topicos": [
+   "Segundo a PF, prenderam alguém sábado, 28/11, na 11ª fase da Compliance Zero.",
+   "Motivo, segundo PF e STF: descumpriu medidas impostas em dezembro de 2025.",
+   "Notas oficiais não citam o nome, e as medidas não foram detalhadas.",
+   "CDB em banco pequeno não muda hoje. Siga só os avisos oficiais."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "A prisão foi em 28/11 e pede contexto sobre o que se sabe e o que não se sabe, não urgência de notícia quente.",
+ "tipo": "explica",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 6,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 1,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase \"A PF prendeu alguém sábado, 28/11, na 11ª fase da Operação Compliance Zero\": tem data, número de fase e nome de operação na mesma fala, e isso quebra o Teste do CLT (uma ideia e no máximo um número por fala). Reescreva em duas falas curtas, tipo \"Cara, prenderam alguém no caso Master. Foi sábado.\" Deixe \"11ª fase\" e o nome da operação no cartão da tela e na legenda.",
+   "Frase \"Segundo PF e STF, ele descumpriu medidas impostas em dezembro de 2025. É como responder solto com regras...\": \"medidas impostas\" e \"responder solto\" soam como juridiquês, e a comparação é fraca para quem não é do meio. Troque por algo do dia a dia, como \"ele tinha regras pra cumprir enquanto esperava o processo e quebrou essas regras\", e traduza na mesma frase. Se mantiver a comparação, encaixe-a logo depois dessa explicação, sem repetir a ideia.",
+   "Frase \"Se seu dinheiro está em banco ligado ao caso, siga os avisos oficiais\": a saída é vaga para quem tem CDB e sente medo. Diga o passo simples: \"olhe o aviso no app e no site do seu banco e do Banco Central\". Feche o trecho com calma antes do SIM/NÃO. A pergunta \"Já se assustou com notícia de banco?\" funciona, mas ganha se vier com tom acolhedor e uma frase curta de segurança antes. Na abertura, dê um espanto de amigo, como \"Cara, você viu isso?\", antes de responder se muda ou não."
+  ],
+  "veredito": "A peça acerta ao responder direto \\\"muda no meu CDB?\\\" e ao deixar claro o que não se sabe, tudo com fonte e sem alarde; falta falar mais como o Heitor no portão: tirar juridiquês e o excesso de data, fase e operação das falas, e dar um passo prático mais concreto."
+ },
+ "viral": {
+  "nota": 6,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 2,
+   "retencao": 1,
+   "envio": 0,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"Prenderam alguém no caso Master. Seu CDB muda por isso?\" começa por \"alguém\", que é vago, e supõe que o público já conhece o caso. Reescrita: \"Cara, prenderam alguém no caso Master. Se o seu CDB está em banco pequeno, muda alguma coisa?\" O CDB do espectador passa a ser a lacuna, e a primeira frase já o identifica.",
+   "Envio: não há pedido de envio. Antes do SIM ou NÃO, acrescente: \"Tem alguém com CDB em banco pequeno aí? Manda pra ele, sério.\" É uma situação concreta, e o vídeo passa a ter um motivo para circular.",
+   "Retenção: \"A PF prendeu alguém sábado, 28/11, na 11ª fase da Operação Compliance Zero.\" tem data, número de fase e nome de operação numa só fala, e isso falha no Teste do CLT. Reescrita: \"A Polícia Federal prendeu alguém no sábado.\" A fase e a operação ficam no cartão da tela. Troque também \"E tem o que falta:\" por \"E aí vem a parte que ainda ninguém sabe:\", para marcar a virada."
+  ],
+  "veredito": "Roteiro claro, que paga a promessa logo na segunda frase e fecha com um gatilho fácil de comentar; para viralizar faltam um gancho mais específico, falas mais leves (data, fase e operação de uma vez) e um pedido de envio para uma situação concreta."
+ },
+ "apoios": [
+  {
+   "fala": 2,
+   "visual": "Pre-dawn street in a Brazilian city, several dark unmarked SUVs parked in front of an office building, red and blue emergency lights flickering on the wet pavement and glass facade. Slow dolly-in at street level, shallow depth of field, cinematic and tense. No people visible, no readable signs, no text, no logos, no license plates",
+   "texto_da_fala": "A PF prendeu alguém sábado, 28/11, na 11ª fase da Operação Compliance Zero.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Pre-dawn street in a Brazilian city, several dark unmarked SUVs parked in front of an office building, red and blue emergency lights flickering on the wet pavement and glass facade. Slow dolly-in at street level, shallow depth of field, cinematic and tense. No people visible, no readable signs, no text, no logos, no license plates. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 3,
+   "visual": "Interior of a quiet courthouse corridor, polished marble floor and tall columns, soft daylight coming through high windows, a closed heavy wooden door at the end. Slow tilt-up from the floor to the ceiling, then a gentle push forward. Empty space, no people, no signs, no text, no flags, no logos",
+   "texto_da_fala": "Segundo PF e STF, ele descumpriu medidas impostas em dezembro de 2025.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Interior of a quiet courthouse corridor, polished marble floor and tall columns, soft daylight coming through high windows, a closed heavy wooden door at the end. Slow tilt-up from the floor to the ceiling, then a gentle push forward. Empty space, no people, no signs, no text, no flags, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 4,
+   "visual": "Close-up of a black electronic ankle monitor resting on a wooden table next to a set of house keys, warm window light from the side. Slow lateral slide of the camera with a shallow depth of field, then a gentle rack focus from the keys to the monitor. No people, no faces, no text, no numbers, no logos",
+   "texto_da_fala": "É como responder solto com regras: se descumpre, pode ser preso.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Close-up of a black electronic ankle monitor resting on a wooden table next to a set of house keys, warm window light from the side. Slow lateral slide of the camera with a shallow depth of field, then a gentle rack focus from the keys to the monitor. No people, no faces, no text, no numbers, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Prenderam alguém no caso Master. Seu CDB muda por isso?\n\nSe seu CDB está em banco pequeno que funciona, nada muda hoje.\n\nA PF prendeu alguém sábado, 28/11, na 11ª fase da Operação Compliance Zero.\n\nSegundo PF e STF, ele descumpriu medidas impostas em dezembro de 2025.\n\nÉ como responder solto com regras: se descumpre, pode ser preso.\n\nE tem o que falta: nota oficial não traz o nome nem detalha as medidas.\n\nIsso não é nova liquidação nem novo pagamento do FGC.\n\nSe seu dinheiro está em banco ligado ao caso, siga os avisos oficiais.\n\nJá se assustou com notícia de banco? Comenta SIM ou NÃO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Metrópoles",
+   "url": "https://www.metropoles.com/colunas/manoela-alcantara/pf-prende-ex-socio-de-vorcaro-em-nova-fase-da-compliance-zero",
+   "destaque": "O Metrópoles também nomeou Augusto Lima."
+  }
+ ],
+ "data": "2026-11-29",
+ "gerado_em": "2026-11-29T19:01:15.044194-03:00"
+}
