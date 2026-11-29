@@ -1,0 +1,112 @@
+{
+ "titulo": "Decisão do Copom sobre a Selic em dezembro: o que se sabe",
+ "descricao": "O Copom decide a Selic em 9/12, com a taxa em 13,75%. Veja o horário, quando sai a ata (15/12) e o que o Focus mostra antes da decisão.",
+ "palavra_chave": "decisão do copom selic dezembro",
+ "lead": "O Copom, comitê do Banco Central que define os juros, anuncia a nova Selic na quarta-feira, 9 de dezembro, ao fim da 283ª reunião, que começa dia 8. A taxa está em 13,75% ao ano desde a decisão de 16 de setembro e foi mantida em 4 de novembro. A ata, texto que explica os motivos da decisão, sai em 15 de dezembro, às 8h.",
+ "o_que_se_sabe": [
+  {
+   "texto": "A 283ª reunião do Copom será em 8 e 9 de dezembro de 2026, e a decisão sobre a Selic sai no dia 9. É a última reunião do ano.",
+   "fonte_url": "https://rankia.com.br/proxima-reuniao-copom/",
+   "data": "2026-11-05",
+   "veiculo": "Rankia",
+   "confiavel": false
+  },
+  {
+   "texto": "As datas vêm do calendário que o Banco Central divulgou para 2026: as reuniões acontecem em 8 e 9 de dezembro, entre outras. A ata sai às 8h da terça-feira seguinte à reunião.",
+   "fonte_url": "https://www.folhape.com.br/economia/bc-divulga-calendario-de-reunioes-do-copom-em-2026/420432/",
+   "data": "2025-06-24",
+   "veiculo": "Folha PE",
+   "confiavel": false
+  },
+  {
+   "texto": "A decisão é divulgada no segundo dia da reunião, depois do fechamento do mercado, em comunicado no site do Banco Central. Segundo a XP, a divulgação ocorre a partir das 18h.",
+   "fonte_url": "https://portalbrasil.net/indices/taxa_selic/reuniao-copom/",
+   "data": "2026-11-20",
+   "veiculo": "Portal Brasil",
+   "confiavel": false
+  },
+  {
+   "texto": "Em 4 de novembro, o Copom manteve a Selic em 13,75% ao ano, por unanimidade. A decisão interrompeu cinco cortes seguidos de 0,25 ponto percentual.",
+   "fonte_url": "https://centraldovarejo.com.br/reuniao-do-copom-interrompe-cortes-e-mantem-selic-em-1375-ao-ano-em-decisao-unanime/",
+   "data": "2026-11-04",
+   "veiculo": "Central do Varejo",
+   "confiavel": false
+  },
+  {
+   "texto": "O comunicado de novembro manteve o alerta de que os riscos para a inflação são maiores. Ele não disse o que o comitê fará em dezembro.",
+   "fonte_url": "https://centraldovarejo.com.br/reuniao-do-copom-interrompe-cortes-e-mantem-selic-em-1375-ao-ano-em-decisao-unanime/",
+   "data": "2026-11-04",
+   "veiculo": "Central do Varejo",
+   "confiavel": false
+  },
+  {
+   "texto": "A ata da reunião de dezembro sai em 15 de dezembro, às 8h, no site do Banco Central.",
+   "fonte_url": "https://melhorinvestimento.net/noticias/ata-copom-selic-1375-novembro-2026",
+   "data": "2026-11-10",
+   "veiculo": "Melhor Investimento",
+   "confiavel": false
+  },
+  {
+   "texto": "O Boletim Focus de 9/11 elevou de 13,50% para 13,75% a projeção do mercado para a Selic no fim de 2026. A projeção de 13,50% citada antes da decisão de novembro (Focus de 3/11) ficou desatualizada.",
+   "fonte_url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-09112026/",
+   "data": "2026-11-09",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  },
+  {
+   "texto": "No Focus de 23/11, a projeção para a Selic no fim de 2026 seguiu em 13,75%. Segundo o relatório, isso descarta um corte na reunião de dezembro. Para o fim de 2027, a projeção subiu para 13,00%.",
+   "fonte_url": "https://www.spacemoney.com.br/economia/macroeconomia/boletim-focus-dolar-selic-pib",
+   "data": "2026-11-23",
+   "veiculo": "SpaceMoney",
+   "confiavel": false
+  }
+ ],
+ "linha_do_tempo": [
+  {
+   "texto": "O Copom cortou a Selic em 0,25 ponto, de 14,00% para 13,75%.",
+   "fonte_url": "https://www.suno.com.br/noticias/selic-no-fim-de-2026-21092026-boletim-focus-go/",
+   "data": "2026-09-16",
+   "veiculo": "Suno",
+   "confiavel": false
+  },
+  {
+   "texto": "O Copom manteve a Selic em 13,75%, por unanimidade, e interrompeu a sequência de cortes.",
+   "fonte_url": "https://centraldovarejo.com.br/reuniao-do-copom-interrompe-cortes-e-mantem-selic-em-1375-ao-ano-em-decisao-unanime/",
+   "data": "2026-11-04",
+   "veiculo": "Central do Varejo",
+   "confiavel": false
+  },
+  {
+   "texto": "O Focus elevou a projeção da Selic para o fim de 2026, de 13,50% para 13,75%.",
+   "fonte_url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-09112026/",
+   "data": "2026-11-09",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  },
+  {
+   "texto": "O Focus manteve a Selic de fim de 2026 em 13,75% e elevou a de 2027 para 13,00%.",
+   "fonte_url": "https://www.spacemoney.com.br/economia/macroeconomia/boletim-focus-dolar-selic-pib",
+   "data": "2026-11-23",
+   "veiculo": "SpaceMoney",
+   "confiavel": false
+  }
+ ],
+ "o_que_nao_se_sabe": [
+  "Qual será a decisão de 9/12. O Banco Central não deu pistas no comunicado de novembro, e a decisão só é conhecida no anúncio.",
+  "O que o Boletim Focus de segunda-feira (30/11) vai mostrar. Ele ainda não foi publicado e atualiza a aposta do mercado para a Selic no fim do ano.",
+  "Se a indicação de Luiz Carlos Trabuco para o Ministério da Fazenda muda algo. Segundo economistas ouvidos pelo portal Beloud, a escolha sozinha não deve alterar a decisão de dezembro. Uma mudança dependeria de medidas concretas e de efeitos sobre o câmbio e a inflação esperada. Isso não foi confirmado pelo Banco Central.",
+  "Se o Copom vai dar algum sinal sobre 2027 no comunicado de 9/12. Isso só será conhecido no dia da decisão e na ata de 15/12."
+ ],
+ "o_que_muda_para_voce": [
+  "Se a Selic ficar em 13,75%, os juros de financiamentos, cartão e empréstimos não recebem novo impulso de queda vindo do Banco Central. Cada banco define a própria taxa, e o repasse costuma demorar.",
+  "Quem tem CDB, LCI, LCA ou Tesouro Selic vê o rendimento seguir a Selic. Com a taxa em 13,75%, o CDI (taxa de referência desses títulos) estava em 13,65% ao ano em 26/11, segundo o Banco Central citado pelo portal Quanto Rende. Um CDB a 100% do CDI rende essa taxa antes do imposto.",
+  "Se a Selic mudar em 9/12, o rendimento de títulos atrelados a ela muda na sequência. Títulos prefixados, com taxa fixada na compra, não mudam.",
+  "Para saber o motivo da decisão, leia o comunicado de 9/12 e a ata de 15/12, ambos no site do Banco Central."
+ ],
+ "como_se_proteger": [],
+ "slug": "decisao-do-copom-selic-dezembro",
+ "publicado_em": "2026-11-29T09:14:37.655685",
+ "atualizado_em": "2026-11-29T09:14:37.655685",
+ "assunto": "Copom decide a Selic em 9/12 (reunião de 8 e 9/12, 283ª), com a taxa em 13,75%. A ata sai em 15/12. O Boletim Focus de segunda (30/11) atualiza a aposta do mercado.",
+ "turno": "manha"
+}
