@@ -1,0 +1,81 @@
+{
+ "saida": "conta-de-luz-bandeira-verde-editado.mp4",
+ "fim": 58.31,
+ "remover": [],
+ "corrigir": [
+  [
+   [
+    "9",
+    ",5",
+    "%"
+   ],
+   [
+    "9,5%"
+   ]
+  ],
+  [
+   [
+    "100",
+    "kW"
+   ],
+   [
+    "100",
+    "kWh"
+   ]
+  ]
+ ],
+ "nomes": [
+  "Aneel"
+ ],
+ "destaques": "\\d|verde|vermelha|tarifa|subiu|calor|consumo|térmicas|extra",
+ "cartoes": [
+  [
+   0.85,
+   4.5,
+   "Sem taxa extra, mas a conta *subiu no ano*",
+   ""
+  ],
+  [
+   7.5,
+   12.5,
+   "Dezembro: *bandeira verde* (3º mês seguido)",
+   "Fonte: Aneel, via Olhar Digital (27/11/2026)"
+  ],
+  [
+   13.8,
+   19.8,
+   "Mais chuva: *menos térmicas* ligadas",
+   ""
+  ],
+  [
+   25.1,
+   27.6,
+   "Bandeira verde não é *conta barata*",
+   ""
+  ],
+  [
+   28.7,
+   33.9,
+   "Tarifa de energia: *+9,4%* em 2026",
+   "Fonte: TV Sim Brasil (28/11/2026)"
+  ],
+  [
+   34.5,
+   40.2,
+   "Bandeira vermelha 2: *+R$ 7,87* a cada 100 kWh",
+   "Fonte: Aneel"
+  ],
+  [
+   42.1,
+   49.9,
+   "Calor = *mais consumo*",
+   ""
+  ],
+  [
+   50.8,
+   56.1,
+   "Sua conta subiu? *SIM ou NÃO*",
+   ""
+  ]
+ ]
+}

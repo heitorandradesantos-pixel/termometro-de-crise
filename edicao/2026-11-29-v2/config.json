@@ -1,0 +1,90 @@
+{
+ "saida": "juro-futuro-despencou-editado.mp4",
+ "fim": 49.96,
+ "remover": [
+  [
+   37.0,
+   37.52
+  ]
+ ],
+ "corrigir": [
+  [
+   [
+    "da",
+    "Prafazenda,"
+   ],
+   [
+    "pra",
+    "Fazenda,"
+   ]
+  ],
+  [
+   [
+    "1",
+    ",6"
+   ],
+   [
+    "1,6"
+   ]
+  ],
+  [
+   [
+    "13",
+    ",68%."
+   ],
+   [
+    "13,68%."
+   ]
+  ]
+ ],
+ "nomes": [
+  "Selic",
+  "Copom",
+  "Fazenda"
+ ],
+ "destaques": "\\d|juro|selic|despenc|caiu|copom|crédito|financiamento",
+ "cartoes": [
+  [
+   0.4,
+   4.4,
+   "Juro futuro *despencou*",
+   ""
+  ],
+  [
+   10.4,
+   13.8,
+   "Juro futuro: a taxa pra *emprestar lá na frente*",
+   ""
+  ],
+  [
+   14.4,
+   20.9,
+   "Juro de 2029: *13,68%* (▼1,62 ponto na semana)",
+   "Fonte: Genial Investimentos (semana até 27/11/2026)"
+  ],
+  [
+   23.1,
+   28.4,
+   "Trabuco na Fazenda: mercado *parou de apostar em alta*",
+   "Fonte: ND Mais (27/11/2026)"
+  ],
+  [
+   28.9,
+   34.9,
+   "Selic segue em *13,75%* · Copom: *9 de dezembro*",
+   "Fonte: Banco Central"
+  ],
+  [
+   37.5,
+   42.6,
+   "Base do *financiamento* e do empréstimo longo",
+   ""
+  ],
+  [
+   44.8,
+   47.6,
+   "Selic cai em 2027? *SIM ou NÃO*",
+   ""
+  ]
+ ]
+}

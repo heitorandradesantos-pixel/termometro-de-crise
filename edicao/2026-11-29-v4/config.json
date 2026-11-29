@@ -1,0 +1,132 @@
+{
+ "saida": "tres-jeitos-de-um-titulo-pagar-editado.mp4",
+ "fim": 48.58,
+ "remover": [
+  [
+   37.15,
+   39.75
+  ]
+ ],
+ "corrigir": [
+  [
+   [
+    "fórmulas"
+   ],
+   [
+    "formas"
+   ]
+  ],
+  [
+   [
+    "13",
+    ",75%."
+   ],
+   [
+    "13,75%."
+   ]
+  ],
+  [
+   [
+    "14",
+    "%"
+   ],
+   [
+    "14%"
+   ]
+  ],
+  [
+   [
+    "7",
+    "%"
+   ],
+   [
+    "7%"
+   ]
+  ],
+  [
+   [
+    "inflação,",
+    "mas"
+   ],
+   [
+    "inflação",
+    "mais"
+   ]
+  ],
+  [
+   [
+    "pós",
+    "-fixado."
+   ],
+   [
+    "pós-fixado."
+   ]
+  ],
+  [
+   [
+    "pré",
+    "-fixado."
+   ],
+   [
+    "prefixado."
+   ]
+  ],
+  [
+   [
+    "pré",
+    "-fixado?"
+   ],
+   [
+    "prefixado?"
+   ]
+  ]
+ ],
+ "nomes": [
+  "Selic"
+ ],
+ "destaques": "\\d|pós|pré|prefix|híbrido|selic|inflação|valoriz|vencimento",
+ "cartoes": [
+  [
+   0.0,
+   3.6,
+   "*3 jeitos* de um título pagar",
+   ""
+  ],
+  [
+   7.8,
+   14.3,
+   "1. *Pós-fixado*: acompanha a Selic (13,75%)",
+   "Fonte: Banco Central"
+  ],
+  [
+   14.5,
+   21.1,
+   "2. *Prefixado*: taxa travada (perto de 14% ao ano)",
+   "Fonte: Tesouro Direto, via BPMoney (27/11/2026)"
+  ],
+  [
+   21.2,
+   26.4,
+   "3. *Híbrido*: inflação + taxa fixa (perto de 7%)",
+   "Fonte: Tesouro Direto, via Seu Dinheiro (27/11/2026)"
+  ],
+  [
+   28.6,
+   32.7,
+   "Juro futuro caiu: título travado *valorizou*",
+   ""
+  ],
+  [
+   33.9,
+   41.6,
+   "Pós: *curto prazo* · Pré e híbrido: *até o vencimento*",
+   ""
+  ],
+  [
+   42.4,
+   46.8,
+   "Time pós ou pré? *Comenta 1 ou 2*",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "saida": "trabuco-dipirona-ou-cura-editado.mp4",
+ "fim": 89.13,
+ "remover": [
+  [
+   3.75,
+   5.05
+  ],
+  [
+   11.55,
+   12.2
+  ],
+  [
+   15.25,
+   15.85
+  ],
+  [
+   18.22,
+   19.1
+  ],
+  [
+   85.92,
+   87.7
+  ]
+ ],
+ "corrigir": [
+  [
+   [
+    "aquele",
+    "de",
+    "pirona"
+   ],
+   [
+    "aquela",
+    "dipirona"
+   ]
+  ]
+ ],
+ "nomes": [
+  "Trabuco",
+  "Selic",
+  "Bolsa",
+  "Brasileira"
+ ],
+ "destaques": "\\d|juro|selic|bolsa|otimis|dólar|imobili|canetada|trabuco",
+ "cartoes": [
+  [
+   0.3,
+   4.0,
+   "Novo ministro da Fazenda: *otimismo*",
+   ""
+  ],
+  [
+   7.5,
+   11.3,
+   "*Dipirona* ou tratar a raiz?",
+   ""
+  ],
+  [
+   23.4,
+   25.1,
+   "*Comenta* o que você acha",
+   ""
+  ],
+  [
+   28.9,
+   31.4,
+   "Baixar o juro *sem canetada*",
+   ""
+  ],
+  [
+   32.2,
+   41.5,
+   "Selic hoje: *13,75%* ao ano",
+   "Fonte: Banco Central (Copom de 04/11/2026)"
+  ],
+  [
+   46.8,
+   53.0,
+   "Selic cai: *renda fixa rende menos*",
+   ""
+  ],
+  [
+   57.0,
+   60.3,
+   "Bolsa em alta *até o fim do ano?*",
+   ""
+  ],
+  [
+   66.9,
+   69.4,
+   "Trabuco na Fazenda *a partir de janeiro de 2027*",
+   "Fonte: ND Mais (27/11/2026)"
+  ],
+  [
+   71.5,
+   84.3,
+   "*Opinião pessoal*. Não é recomendação de investimento",
+   ""
+  ]
+ ]
+}
