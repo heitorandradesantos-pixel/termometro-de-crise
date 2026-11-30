@@ -1,0 +1,188 @@
+{
+ "gancho": {
+  "formula": "Número + porquê",
+  "texto": "O INSS mandou 2,2 milhões de avisos no WhatsApp. É golpe?",
+  "na_tela": "INSS no WhatsApp: golpe?",
+  "nota": {
+   "especifico": 2,
+   "tensao": 2,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Número + porquê",
+   "texto": "O INSS mandou 2,2 milhões de avisos no WhatsApp. É golpe?",
+   "na_tela": "INSS no WhatsApp: golpe?",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Custo escondido",
+   "texto": "Seu pedido no INSS pode ser encerrado em 30 dias. Confira agora.",
+   "na_tela": "Pedido no INSS: 30 dias",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  },
+  {
+   "formula": "Já descobriram, você ainda não",
+   "texto": "Golpista copia aviso do governo. O verdadeiro do INSS tem selo azul.",
+   "na_tela": "Aviso verdadeiro tem selo azul",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  }
+ ],
+ "linhas": [
+  "O INSS mandou 2,2 milhões de avisos no WhatsApp. É golpe?",
+  "Segundo o INSS, a mensagem existe: é aviso de documento pendente.",
+  "Segundo o governo, só vale a conta Governo do Brasil com selo azul.",
+  "É o crachá da conta: sem crachá, você não entrega nada.",
+  "Mas olha: o oficial não tem link, não pede dado e não cobra.",
+  "O prazo geral é de 30 dias. Passou, o pedido pode ser encerrado.",
+  "Na dúvida, abra você mesmo o Meu INSS ou ligue na Central 135.",
+  "Manda para quem pediu aposentadoria e tá esperando resposta.",
+  "Você já recebeu esse aviso? Comenta SIM ou NÃO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "O INSS mandou 2,2 milhões de avisos no WhatsApp. É golpe? Segundo o INSS, a mensagem existe: é aviso de documento pendente. Segundo o governo, só vale a conta Governo do Brasil com selo azul. É o crachá da conta: sem crachá, você não entrega nada. Mas olha: o oficial não tem link, não pede dado e não cobra. O prazo geral é de 30 dias. Passou, o pedido pode ser encerrado. Na dúvida, abra você mesmo o Meu INSS ou ligue na Central 135. Manda para quem pediu aposentadoria e tá esperando resposta. Você já recebeu esse aviso? Comenta SIM ou NÃO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 110,
+ "segundos": 44,
+ "na_tela": [
+  {
+   "texto": "INSS no WhatsApp: golpe?",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "2,2 milhões de avisos",
+   "fonte": "INSS (gov.br)"
+  },
+  {
+   "fala": 2,
+   "texto": "Selo azul: Governo do Brasil",
+   "fonte": "INSS (gov.br)"
+  },
+  {
+   "fala": 4,
+   "texto": "Sem link. Sem dado. Sem cobrança.",
+   "fonte": "INSS (gov.br)"
+  },
+  {
+   "fala": 5,
+   "texto": "Prazo geral: 30 dias",
+   "fonte": "Tribuna do Sertão"
+  },
+  {
+   "fala": 6,
+   "texto": "Meu INSS ou Central 135",
+   "fonte": "Agência GBC"
+  }
+ ],
+ "retomada": 4,
+ "busca": "mensagem do INSS no WhatsApp é golpe?",
+ "legenda": "Mensagem do INSS no WhatsApp é golpe?\n\nSegundo o INSS, o Governo do Brasil mandou 2,2 milhões de avisos a quem pediu benefício e tem documento pendente. Segundo o governo, o aviso verdadeiro vem da conta Governo do Brasil com selo azul, sem link, sem pedido de dados e sem cobrança.\n\nO prazo geral é de 30 dias, mas pode variar. A data certa aparece no seu pedido, dentro do Meu INSS. Receber o aviso não quer dizer benefício negado: só falta documento.\n\nNa dúvida, abra você mesmo o Meu INSS ou ligue na Central 135. Não envie documentos nem dados pelo WhatsApp.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#inss #golpe #whatsapp #meuinss #educacaofinanceira",
+ "hashtags": [
+  "#inss",
+  "#golpe",
+  "#whatsapp",
+  "#meuinss",
+  "#educacaofinanceira"
+ ],
+ "rua": {
+  "gancho": "Cara, o INSS mandou 2,2 milhões de avisos no WhatsApp. É golpe?",
+  "topicos": [
+   "Segundo o INSS, 2,2 milhões de avisos de documento pendente saíram pelo WhatsApp.",
+   "Segundo o governo, o verdadeiro tem selo azul, sem link e sem cobrança.",
+   "O prazo geral é de 30 dias. Passou, o INSS pode encerrar o pedido.",
+   "Na dúvida, abra o Meu INSS você mesmo ou ligue na Central 135."
+  ]
+ },
+ "formato": "rua",
+ "por_que_formato": "É notícia quente, ainda repercutindo, e pede o tom de quem avisa na hora.",
+ "tipo": "explica",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 1,
+ "marca": {
+  "nota": 9,
+  "notas": {
+   "persona": 2,
+   "arquetipo": 2,
+   "temperamentos": 2,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": true,
+  "sugestoes": [
+   "Gancho \"O INSS mandou 2,2 milhões de avisos no WhatsApp. É golpe?\": soa como manchete lida, e não como o Heitor reagindo. Reescreva como reação a um amigo, por exemplo \"Cara, você recebeu aviso do INSS no WhatsApp? Calma, olha isso.\" O número 2,2 milhões fica no cartão da tela ou entra logo depois, sem mudar o fato.",
+   "Frase \"É o crachá da conta: sem crachá, você não entrega nada.\": a comparação é boa, mas a fala anterior não deixa claro que o selo azul é o crachá, e \"crachá\" aparece duas vezes. Ligue as duas ideias: \"O selo azul é o crachá da conta. Sem crachá, não entrega nada: nem documento, nem dado.\" Assim o ouvinte entende de primeira, sem voltar o vídeo.",
+   "Frase \"Mas olha: o oficial não tem link, não pede dado e não cobra.\": ela carrega três ideias numa fala só e soa como texto de teleprompter. Quebre em frases curtas, no embalo do Heitor: \"Aviso de verdade não tem link. Não pede dado. Não cobra.\" Troque também \"Mas olha:\" por uma virada dele, como \"E aí vem a parte que pouca gente viu.\""
+  ],
+  "veredito": "A peça fala direto com quem espera resposta do INSS, traz a saída prática (Meu INSS, 135, selo azul) e fecha com gatilho de comentário e bordão certos, mas o gancho e a virada ainda soam como texto lido, e não como a fala solta do Heitor."
+ },
+ "viral": {
+  "nota": 9,
+  "notas": {
+   "gancho": 2,
+   "pagamento": 2,
+   "retencao": 1,
+   "envio": 2,
+   "conversa": 2
+  },
+  "aprovado": true,
+  "sugestoes": [
+   "Frase \"É o crachá da conta: sem crachá, você não entrega nada.\" é a única que pode exigir segunda escuta, porque troca o selo azul por outra imagem. Reescrita: \"Sem o selo azul, não entregue nada: nem documento, nem dado.\" Fica a mesma regra, sem a metáfora."
+  ],
+  "veredito": "Roteiro forte: o gancho tem número e pergunta de duas saídas, a resposta vem em poucos segundos e o pedido de envio é para uma situação concreta; só a imagem do crachá pode atrapalhar quem ouve uma vez só."
+ },
+ "apoios": [
+  {
+   "fala": 1,
+   "visual": "Close-up of a smartphone lying on a wooden kitchen table in warm morning light. The screen lights up with a generic chat notification bubble, with blurred abstract shapes and no readable text. Slow push-in camera move toward the phone, shallow depth of field, no faces, no logos",
+   "texto_da_fala": "Segundo o INSS, a mensagem existe: é aviso de documento pendente.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Close-up of a smartphone lying on a wooden kitchen table in warm morning light. The screen lights up with a generic chat notification bubble, with blurred abstract shapes and no readable text. Slow push-in camera move toward the phone, shallow depth of field, no faces, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "Over-the-shoulder-free shot of an older person's hands (no face visible) picking up a classic corded landline telephone on a tidy kitchen table, a laptop with a blurred abstract screen open beside it. Slow dolly-in from the side, warm natural window light, no text, no logos",
+   "texto_da_fala": "Na dúvida, abra você mesmo o Meu INSS ou ligue na Central 135.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Over-the-shoulder-free shot of an older person's hands (no face visible) picking up a classic corded landline telephone on a tidy kitchen table, a laptop with a blurred abstract screen open beside it. Slow dolly-in from the side, warm natural window light, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 7,
+   "visual": "An elderly person's weathered hands rest on a closed paper folder on a living room table next to a window with soft afternoon light, a smartphone lying face-down nearby. Slow lateral pan across the table, a wall clock softly out of focus in the background with no visible numbers, a patient waiting mood, no face, no text, no logos",
+   "texto_da_fala": "Manda para quem pediu aposentadoria e tá esperando resposta.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. An elderly person's weathered hands rest on a closed paper folder on a living room table next to a window with soft afternoon light, a smartphone lying face-down nearby. Slow lateral pan across the table, a wall clock softly out of focus in the background with no visible numbers, a patient waiting mood, no face, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "O INSS mandou 2,2 milhões de avisos no WhatsApp. É golpe?\n\nSegundo o INSS, a mensagem existe: é aviso de documento pendente.\n\nSegundo o governo, só vale a conta Governo do Brasil com selo azul.\n\nÉ o crachá da conta: sem crachá, você não entrega nada.\n\nMas olha: o oficial não tem link, não pede dado e não cobra.\n\nO prazo geral é de 30 dias. Passou, o pedido pode ser encerrado.\n\nNa dúvida, abra você mesmo o Meu INSS ou ligue na Central 135.\n\nManda para quem pediu aposentadoria e tá esperando resposta.\n\nVocê já recebeu esse aviso? Comenta SIM ou NÃO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "INSS (gov.br)",
+   "url": "https://www.gov.br/inss/pt-br/noticias/governo-orienta-cidadaos-sobre-entrega-de-documentos-ao-inss",
+   "destaque": "O INSS confirma em nota que o Governo do Brasil enviou 2,2 milhões de mensagens diretamente pelo WhatsApp a quem precisa enviar ou reenviar…"
+  }
+ ],
+ "data": "2026-11-30",
+ "gerado_em": "2026-11-30T13:20:41.512198-03:00"
+}
