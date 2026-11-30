@@ -1,0 +1,190 @@
+{
+ "gancho": {
+  "formula": "Pergunta que todo mundo faz",
+  "texto": "Pix errado vai voltar? O Banco Central anunciou, mas ainda não existe.",
+  "na_tela": "Pix errado vai voltar?",
+  "nota": {
+   "especifico": 1,
+   "tensao": 2,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Pergunta que todo mundo faz",
+   "texto": "Pix errado vai voltar? O Banco Central anunciou, mas ainda não existe.",
+   "na_tela": "Pix errado vai voltar?",
+   "nota": {
+    "especifico": 1,
+    "tensao": 2,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Já descobriram, você ainda não",
+   "texto": "O Banco Central já tem plano pro seu Pix errado. Seu aplicativo ainda não.",
+   "na_tela": "Plano pro seu Pix errado",
+   "nota": {
+    "especifico": 1,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Antes e depois",
+   "texto": "Em 2027, o Pix errado pode ficar mais fácil de recuperar. Hoje, não.",
+   "na_tela": "Pix errado: 2027 x hoje",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "Pix errado vai voltar? O Banco Central anunciou, mas ainda não existe.",
+  "Em 2027, o BC vai criar uma ferramenta pra facilitar recuperar Pix errado.",
+  "Repara: facilitar. O anúncio não garante que o dinheiro volta.",
+  "Agora o detalhe: é cartaz de obra. Hoje, nada disso funciona no seu aplicativo.",
+  "Pix errado hoje? Fala com quem recebeu e com o seu banco.",
+  "Se for golpe, faz boletim e pede o MED, a devolução pra fraude.",
+  "Desconfie de quem oferece \"ativar o recurso novo do BC\" e pede senha.",
+  "Manda pra quem já digitou a chave errada.",
+  "Esse anúncio sai do papel? Comenta SIM ou NÃO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Pix errado vai voltar? O Banco Central anunciou, mas ainda não existe. Em 2027, o BC vai criar uma ferramenta pra facilitar recuperar Pix errado. Repara: facilitar. O anúncio não garante que o dinheiro volta. Agora o detalhe: é cartaz de obra. Hoje, nada disso funciona no seu aplicativo. Pix errado hoje? Fala com quem recebeu e com o seu banco. Se for golpe, faz boletim e pede o MED, a devolução pra fraude. Desconfie de quem oferece \"ativar o recurso novo do BC\" e pede senha. Manda pra quem já digitou a chave errada. Esse anúncio sai do papel? Comenta SIM ou NÃO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 111,
+ "segundos": 44,
+ "na_tela": [
+  {
+   "texto": "Pix errado vai voltar?",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Ferramenta prevista para 2027",
+   "fonte": "Agência Brasil"
+  },
+  {
+   "fala": 2,
+   "texto": "\"Facilitar\" não é garantir",
+   "fonte": "Agência Brasil"
+  },
+  {
+   "fala": 3,
+   "texto": "Hoje: nada muda no app",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 5,
+   "texto": "Golpe: boletim + MED",
+   "fonte": "Horams"
+  },
+  {
+   "fala": 6,
+   "texto": "Pediu senha? Desconfie",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 3,
+ "busca": "Pix errado vai ser devolvido? O que o Banco Central anunciou",
+ "legenda": "Pix errado vai ser devolvido? O que o Banco Central anunciou.\n\nSegundo a Agência Brasil, o Banco Central anunciou no Fórum Pix, em 26 de novembro, que vai criar em 2027 uma ferramenta para facilitar a recuperação de Pix enviado por engano. Também estão na agenda um indicador de fraude em tempo real e a opção de esconder mensagens ofensivas.\n\nMas hoje nada disso funciona no seu aplicativo. Não há data, não há detalhes de como vai funcionar, e o anúncio fala em facilitar, não em garantir a devolução.\n\nEnquanto isso: se mandou Pix errado, fale com quem recebeu e com o seu banco. Se for golpe, registre boletim de ocorrência e peça ao banco o MED, o mecanismo de devolução que já existe para fraudes. Desconfie de quem oferecer \\\"ativar o novo recurso do BC\\\" e pedir dados ou senha.\n\nConteúdo educativo, não é recomendação de investimento. Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\n\n#pix #bancocentral #educacaofinanceira #golpe",
+ "hashtags": [
+  "#pix",
+  "#bancocentral",
+  "#educacaofinanceira",
+  "#golpe"
+ ],
+ "rua": {
+  "gancho": "Pix errado vai voltar? Calma: ainda não existe.",
+  "topicos": [
+   "Banco Central anunciou em 26/11 ferramenta pra facilitar recuperar Pix errado, em 2027.",
+   "Segundo a Agência Brasil, o BC ainda não detalhou como funciona nem quando chega.",
+   "Hoje nada muda no app: fala com quem recebeu e com o seu banco.",
+   "Golpe? Faz boletim, pede o MED ao banco e não faz Pix por mensagem."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "É explicação de um anúncio de 26/11 sem fato novo hoje, com contexto e cuidados, então pede a calma da bancada.",
+ "tipo": "explica",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 1,
+ "marca": {
+  "nota": 8,
+  "notas": {
+   "persona": 2,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": true,
+  "sugestoes": [
+   "Frase \"Se for golpe, faz boletim e pede o MED, a devolução pra fraude\": a sigla MED está traduzida, mas \"boletim\" e \"MED\" na mesma fala são duas ideias. Reescreva em duas falas curtas: \"Se for golpe, faz boletim de ocorrência.\" e \"Depois pede ao banco o MED, que é a devolução pra fraude.\" Assim passa no Teste do CLT sem ouvir duas vezes.",
+   "Abertura \"Pix errado vai voltar? O Banco Central anunciou, mas ainda não existe.\": está boa como gancho, mas soa como manchete lida. Passe para a reação do Heitor com um amigo, por exemplo \"Cara, você viu que o Banco Central vai facilitar recuperar Pix errado? Calma, que ainda não existe.\" Não mude o fato nem acrescente número ou data que não estão na peça.",
+   "Frase \"Repara: facilitar. O anúncio não garante que o dinheiro volta.\" e \"é cartaz de obra\": a comparação está viva, mas a fala não tem calma nem um passo simples para o fleumático. Antes do passo a passo, junte uma frase tranquilizadora, como \"Calma, o que você faz hoje já existe: fala com quem recebeu e com o seu banco.\" Isso também deixa claro o que o público pode fazer agora. Se quiser reforçar o tom acolhedor, não precisa de número novo."
+  ],
+  "veredito": "A peça fala com quem teme errar o Pix, separa o anúncio do que existe hoje, dá o passo concreto, avisa do golpe e fecha com o bordão, tudo sem alarde. Falta soar mais como o Heitor falando com um amigo e dar mais calma ao passo a passo, além de deixar a fala sobre MED e boletim mais fácil de entender de primeira."
+ },
+ "viral": {
+  "nota": 10,
+  "notas": {
+   "gancho": 2,
+   "pagamento": 2,
+   "retencao": 2,
+   "envio": 2,
+   "conversa": 2
+  },
+  "aprovado": true,
+  "sugestoes": [],
+  "veredito": "Roteiro forte: abre direto em Pix errado (objeto do bolso), responde em uns 8 s, vira com \"é cartaz de obra\", dá o passo prático, pede envio para uma situação concreta e fecha com SIM ou NÃO; não precisa de ajuste."
+ },
+ "apoios": [
+  {
+   "fala": 3,
+   "visual": "A fenced construction site at golden hour, unfinished concrete building with scaffolding, orange traffic cones and a completely blank wooden signboard on the fence. Slow dolly-in toward the blank signboard, dust floating in the warm light. No people, no text, no logos",
+   "texto_da_fala": "Agora o detalhe: é cartaz de obra. Hoje, nada disso funciona no seu aplicativo.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. A fenced construction site at golden hour, unfinished concrete building with scaffolding, orange traffic cones and a completely blank wooden signboard on the fence. Slow dolly-in toward the blank signboard, dust floating in the warm light. No people, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 5,
+   "visual": "Empty police station front counter, a blank paper form on a clipboard with a pen beside it, a desk lamp casting warm light, out-of-focus corridor behind. Slow push-in with a slight lateral slide across the counter. No people, no readable text, no logos",
+   "texto_da_fala": "Se for golpe, faz boletim e pede o MED, a devolução pra fraude.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Empty police station front counter, a blank paper form on a clipboard with a pen beside it, a desk lamp casting warm light, out-of-focus corridor behind. Slow push-in with a slight lateral slide across the counter. No people, no readable text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "A smartphone lying on a dark table at night, its screen glowing with an abstract blank padlock shape and soft pulsing light as if an unknown call is coming in, a faint reflection on the table. Slow orbiting camera move around the phone, shallow depth of field. No people, no faces, no text, no numbers, no logos",
+   "texto_da_fala": "Desconfie de quem oferece \"ativar o recurso novo do BC\" e pede senha.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. A smartphone lying on a dark table at night, its screen glowing with an abstract blank padlock shape and soft pulsing light as if an unknown call is coming in, a faint reflection on the table. Slow orbiting camera move around the phone, shallow depth of field. No people, no faces, no text, no numbers, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Pix errado vai voltar? O Banco Central anunciou, mas ainda não existe.\n\nEm 2027, o BC vai criar uma ferramenta pra facilitar recuperar Pix errado.\n\nRepara: facilitar. O anúncio não garante que o dinheiro volta.\n\nAgora o detalhe: é cartaz de obra. Hoje, nada disso funciona no seu aplicativo.\n\nPix errado hoje? Fala com quem recebeu e com o seu banco.\n\nSe for golpe, faz boletim e pede o MED, a devolução pra fraude.\n\nDesconfie de quem oferece \"ativar o recurso novo do BC\" e pede senha.\n\nManda pra quem já digitou a chave errada.\n\nEsse anúncio sai do papel? Comenta SIM ou NÃO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
+   "destaque": "O BC prevê uma ferramenta para facilitar a recuperação de dinheiro enviado por engano pelo próprio pagador, como quem digita a chave errada."
+  },
+  {
+   "veiculo": "Jota",
+   "url": "https://www.jota.info/executivo/bc-planeja-agenda-de-seguranca-do-pix-com-melhorias-em-bloqueio-e-identificacao-de-fraudes",
+   "destaque": "O Jota informou que a proposta final dos critérios de suspeita de fraude e do bloqueio cautelar está prevista para 31 de janeiro de 2027."
+  }
+ ],
+ "data": "2026-11-30",
+ "gerado_em": "2026-11-30T16:17:42.687302-03:00"
+}
