@@ -1,113 +1,119 @@
 {
- "titulo": "Preso na 11ª fase da Operação Compliance Zero: o que se sabe",
- "descricao": "PF prendeu um investigado em 28/11 na 11ª fase da Compliance Zero, por ordem de Fachin. PF e STF não deram o nome; a Reuters cita Augusto Lima.",
- "palavra_chave": "operação compliance zero 11ª fase preso",
- "lead": "A Polícia Federal prendeu um investigado no sábado (28/11), na 11ª fase da Operação Compliance Zero, que apura fraudes ligadas ao Banco Master. A ordem partiu do presidente do STF, Edson Fachin, porque o alvo teria descumprido medidas impostas pelo TRF1 em dezembro de 2025. O nome não consta das notas da PF e do STF; a Reuters, com duas fontes da PF, e outros veículos citam Augusto Lima, ex-sócio de Daniel Vorcaro.",
+ "titulo": "Vorcaro indiciado pela PF no caso Banco Master: o que se sabe",
+ "descricao": "PF indiciou Vorcaro e 13 pessoas no inquérito de \"A Turma\", enviado ao STF. Veja o que é confirmado, o que a defesa diz e o que ainda não se sabe.",
+ "palavra_chave": "vorcaro indiciado pf banco master",
+ "lead": "A Polícia Federal indiciou nesta segunda-feira (30/11) Daniel Vorcaro, dono do Banco Master, e outras 13 pessoas por organização criminosa. Vorcaro também responde por uso de documento falso, invasão de dispositivo informático e corrupção ativa, segundo a Tribuna de Minas. O caso é o do grupo \"A Turma\", e o relatório foi enviado ao STF. Indiciamento não é condenação.",
  "o_que_se_sabe": [
   {
-   "texto": "A PF cumpriu no sábado (28/11) um mandado de prisão preventiva (sem prazo definido, antes de qualquer condenação) na 11ª fase da Operação Compliance Zero. A ordem foi autorizada por Edson Fachin, presidente do STF. O motivo é o descumprimento de medidas alternativas à prisão fixadas pelo TRF1 em dezembro de 2025, segundo a PF e o STF.",
-   "fonte_url": "https://www.opovo.com.br/noticias/politica/2026/11/29/pf-prende-investigado-em-11-fase-da-operacao-compliance-zero.html",
-   "data": "2026-11-28",
-   "veiculo": "O Povo",
+   "texto": "A PF indiciou Daniel Vorcaro e outras 13 pessoas em 30/11. Vorcaro responde por organização criminosa, uso de documento falso, invasão de dispositivo informático e corrupção ativa. A Tribuna de Minas liga o caso à Operação Compliance Zero, que ela descreve como apuração de fraude de R$ 12,2 bilhões. O relatório final foi enviado ao STF.",
+   "fonte_url": "https://tribunademinas.com.br/noticias/brasil-e-mundo/30-11-2026/pf-indicia-dono-do-banco-master-daniel-vorcaro-e-outras-13-pessoas-por-organizacao-criminosa.html",
+   "data": "2026-11-30",
+   "veiculo": "Tribuna de Minas",
    "confiavel": false
   },
   {
-   "texto": "Em nota, o STF disse que Fachin está temporariamente na relatoria dos procedimentos sobre o Banco Master e que as medidas foram pedidas pela PGR (Procuradoria-Geral da República). Segundo o Supremo, elas são cautelares e servem para preservar provas e garantir o andamento das investigações.",
-   "fonte_url": "https://forbes.com.br/forbes-money/2026/11/pf-prende-augusto-lima-ex-ceo-do-banco-master-indicado-por-vorcaro/",
-   "data": "2026-11-29",
-   "veiculo": "Forbes (Reuters)",
+   "texto": "O indiciamento é no inquérito sobre \"A Turma\", grupo suspeito de monitorar e intimidar desafetos de Vorcaro e de obter dados sigilosos de órgãos públicos, inclusive da PF. Segundo a PF, Vorcaro encomendava os serviços, autorizava os pagamentos e recebia as informações. Não é o inquérito da fraude com o BRB.",
+   "fonte_url": "https://gpsbrasilia.com.br/pf-indicia-vorcaro-13-investigados-master",
+   "data": "2026-11-30",
+   "veiculo": "GPS Brasília",
    "confiavel": false
   },
   {
-   "texto": "A operação apura suspeitas de organização criminosa, lavagem de dinheiro e crimes contra o sistema financeiro nacional ligados ao Banco Master.",
-   "fonte_url": "https://www.opovo.com.br/noticias/politica/2026/11/29/pf-prende-investigado-em-11-fase-da-operacao-compliance-zero.html",
-   "data": "2026-11-28",
-   "veiculo": "O Povo",
+   "texto": "Estão entre os indiciados o pai, Henrique Vorcaro, e o cunhado, Fabiano Zettel, que a PF diz operar os repasses. Também foram indiciados cinco policiais federais ou aposentados, entre eles uma delegada. Segundo a Tribuna de Minas, quatro casos foram arquivados por falta de provas.",
+   "fonte_url": "https://www.nsctotal.com.br/justica/vorcaro-matinha-relacao-com-delegada-e-agentes-da-pf-para-vigiar-desafetos-aponta-investigacao",
+   "data": "2026-11-30",
+   "veiculo": "NSC Total",
    "confiavel": false
   },
   {
-   "texto": "A Reuters informou que duas fontes da PF disseram que o preso é Augusto Lima, ex-sócio de Daniel Vorcaro e ex-CEO do Banco Master. A agência diz que os informes da PF e da Secretaria de Comunicação do STF não citaram o nome dele.",
-   "fonte_url": "https://forbes.com.br/forbes-money/2026/11/pf-prende-augusto-lima-ex-ceo-do-banco-master-indicado-por-vorcaro/",
-   "data": "2026-11-29",
-   "veiculo": "Forbes (Reuters)",
+   "texto": "Os 14 foram indiciados por suspeita de integrar organização criminosa, com agravantes pelo uso de armas de fogo e pela participação de funcionário público. Segundo a PF, o grupo usava fuzis e carros blindados e agiu contra desafetos, incluindo jornalistas. São acusações da PF, sem decisão da Justiça.",
+   "fonte_url": "https://mt24h.com.br/noticias/pf-indicia-vorcaro-e-pai-em-inquerito-da-turma-monitoramento-de-adversarios-rodrigo-nogueira-30-de-novembro-de-2026-c/",
+   "data": "2026-11-30",
+   "veiculo": "MT24h",
    "confiavel": false
   },
   {
-   "texto": "O Metrópoles também nomeou Augusto Lima. Segundo fontes ouvidas pela coluna, ele teria mantido de forma indireta o comando dos negócios do Credcesta, cartão consignado (desconto direto na folha) ligado ao Master. Isso vem de fontes da imprensa, não de nota oficial.",
-   "fonte_url": "https://www.metropoles.com/colunas/manoela-alcantara/pf-prende-ex-socio-de-vorcaro-em-nova-fase-da-compliance-zero",
-   "data": "2026-11-28",
-   "veiculo": "Metrópoles",
+   "texto": "É o segundo inquérito em que a PF indicia Vorcaro. O primeiro, em 28/10, tratou de fraudes em vendas de carteiras de crédito do Master ao BRB, com prejuízo de cerca de R$ 2,7 bilhões apontado pela PF. Vorcaro está preso desde março, na Papudinha (DF).",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/pf-indicia-vorcaro-e-mais-14-investigados-no-caso-master",
+   "data": "2026-10-28",
+   "veiculo": "Agência Brasil",
    "confiavel": true
   },
   {
-   "texto": "O Diário do Nordeste informa que a prisão ocorreu em Brasília e que, segundo a PF, a restrição descumprida incluía a proibição de administrar empresas ligadas aos fatos investigados.",
-   "fonte_url": "https://diariodonordeste.verdesmares.com.br/pontopoder/ex-diretor-do-banco-master-augusto-lima-e-preso-pela-pf-em-nova-fase-da-operacao-compliance-zero-1.3808823",
-   "data": "2026-11-28",
-   "veiculo": "Diário do Nordeste",
+   "texto": "O advogado de Vorcaro, Sérgio Leonardo, disse ao Consultor Jurídico que o cliente não cometeu fraude e que o Master pode quitar suas dívidas. Disse também que não há denúncia oferecida. Em 30/9, Vorcaro afirmou à PF que não conhece \"A Turma\".",
+   "fonte_url": "https://conjur.com.br/2026-nov-30/daniel-vorcaro-nao-cometeu-fraude-e-master-quitara-dividas-diz-advogado/",
+   "data": "2026-11-30",
+   "veiculo": "Conjur",
    "confiavel": false
   },
   {
-   "texto": "Segundo o Portal AZ, foi a primeira prisão determinada por Fachin desde que ele assumiu, de forma temporária, a relatoria do caso Master no STF.",
-   "fonte_url": "https://www.portalaz.com.br/noticia/politica/100203/fachin-determina-primeira-prisao-como-relator-do-caso-banco-master/",
+   "texto": "No sábado (28/11), a PF cumpriu em Brasília uma prisão preventiva (sem prazo definido, antes de condenação) na 11ª fase da Compliance Zero, por ordem de Edson Fachin, presidente do STF. O motivo é o descumprimento de medidas alternativas fixadas pelo TRF1 em dezembro de 2025. A defesa do preso não comentou, segundo O Globo.",
+   "fonte_url": "https://www.ocafezinho.com/2026-11-29/pf-prende-ex-socio-de-vorcaro-que-ignorou-proibicao-de-gerir-empresas",
    "data": "2026-11-28",
-   "veiculo": "Portal AZ",
+   "veiculo": "O Cafezinho (cita O Globo)",
    "confiavel": false
   },
   {
-   "texto": "Procurada, a defesa de Lima não quis comentar, segundo a Reuters.",
-   "fonte_url": "https://forbes.com.br/forbes-money/2026/11/pf-prende-augusto-lima-ex-ceo-do-banco-master-indicado-por-vorcaro/",
-   "data": "2026-11-29",
-   "veiculo": "Forbes (Reuters)",
+   "texto": "Vários veículos identificam o preso como Augusto Lima, ex-sócio de Vorcaro. Segundo a coluna de Manoela Alcântara, com investigadores da PF, ele controlaria de forma indireta o Credcesta, cartão consignado (desconto na folha) do Master. É informação de imprensa, não de nota oficial.",
+   "fonte_url": "https://fatoamazonico.com.br/pf-prende-augusto-lima-ex-socio-de-vorcaro-na-11a-fase-da-compliance-zero/",
+   "data": "2026-11-28",
+   "veiculo": "Fato Amazônico",
    "confiavel": false
   }
  ],
  "linha_do_tempo": [
   {
-   "texto": "Augusto Lima é preso pela primeira vez, na primeira fase da Compliance Zero. Depois é solto sob medidas cautelares, entre elas a tornozeleira eletrônica.",
-   "fonte_url": "https://fatoamazonico.com.br/pf-prende-augusto-lima-ex-socio-de-vorcaro-na-11a-fase-da-compliance-zero/",
+   "texto": "1ª fase da Compliance Zero: PF prende Vorcaro e o Banco Central decreta a liquidação do Master.",
+   "fonte_url": "https://jornalgrandebahia.com.br/2026/11/pf-prende-novamente-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master-e-investiga-atuacao-no-credcesta/",
    "data": "2025-11-18",
-   "veiculo": "Fato Amazônico",
+   "veiculo": "Jornal Grande Bahia",
    "confiavel": false
   },
   {
-   "texto": "A 2ª fase da operação cumpre mandados em endereços ligados a Vorcaro, e o STF manda bloquear mais de R$ 5,7 bilhões.",
-   "fonte_url": "https://tagteam.harvard.edu/hub_feeds/3884/feed_items/17183860/content",
-   "data": "2026-01-14",
-   "veiculo": "JOTA",
+   "texto": "Em depoimento à PF, Vorcaro nega conhecer o grupo \"A Turma\".",
+   "fonte_url": "https://jovempan.com.br/politica/pf-indicia-vorcaro-e-outras-13-pessoas-por-atuacao-de-grupo-de-espionagem-do-master/",
+   "data": "2026-09-30",
+   "veiculo": "Jovem Pan",
    "confiavel": false
   },
   {
-   "texto": "A PF cumpre a prisão preventiva na 11ª fase, por ordem de Fachin, por descumprimento de medidas do TRF1 de dezembro de 2025.",
-   "fonte_url": "https://www.opovo.com.br/noticias/politica/2026/11/29/pf-prende-investigado-em-11-fase-da-operacao-compliance-zero.html",
+   "texto": "PF indicia Vorcaro e mais 14 pessoas por fraudes nas operações do Master com o BRB.",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/pf-indicia-vorcaro-e-mais-14-investigados-no-caso-master",
+   "data": "2026-10-28",
+   "veiculo": "Agência Brasil",
+   "confiavel": true
+  },
+  {
+   "texto": "PF prende em Brasília, na 11ª fase, preso por ordem de Fachin por descumprir medidas do TRF1.",
+   "fonte_url": "https://www.ocafezinho.com/2026-11-29/pf-prende-ex-socio-de-vorcaro-que-ignorou-proibicao-de-gerir-empresas",
    "data": "2026-11-28",
-   "veiculo": "O Povo",
+   "veiculo": "O Cafezinho",
    "confiavel": false
   },
   {
-   "texto": "A Reuters publica que duas fontes da PF apontam Augusto Lima como o preso. PF e STF seguem sem citar o nome nas notas.",
-   "fonte_url": "https://forbes.com.br/forbes-money/2026/11/pf-prende-augusto-lima-ex-ceo-do-banco-master-indicado-por-vorcaro/",
-   "data": "2026-11-29",
-   "veiculo": "Forbes (Reuters)",
+   "texto": "PF indicia Vorcaro e outras 13 pessoas no inquérito de \"A Turma\" e envia o relatório ao STF.",
+   "fonte_url": "https://tribunademinas.com.br/noticias/brasil-e-mundo/30-11-2026/pf-indicia-dono-do-banco-master-daniel-vorcaro-e-outras-13-pessoas-por-organizacao-criminosa.html",
+   "data": "2026-11-30",
+   "veiculo": "Tribuna de Minas",
    "confiavel": false
   }
  ],
  "o_que_nao_se_sabe": [
-  "O nome do preso não foi confirmado oficialmente: as notas da PF e do STF não citam ninguém. A identificação como Augusto Lima vem de fontes da PF ouvidas pela Reuters e de outros veículos.",
-  "Quais medidas exatamente foram descumpridas e como: a nota da PF, segundo o Brasil 247, não detalha isso. A ligação com o Credcesta vem de fontes da imprensa e não foi confirmada em documento oficial divulgado.",
-  "O que a defesa de Lima pensa da prisão: a Reuters diz que ela não quis comentar, e outros veículos dizem que não houve manifestação. Não encontramos a decisão na íntegra.",
-  "Se haverá novas prisões ou novas fases: nenhuma nota oficial de 29/11 que tenhamos encontrado trata disso.",
-  "Se a prisão muda algo nos pagamentos do FGC ou na situação de quem tem investimentos em bancos liquidados: as reportagens consultadas não tratam do assunto."
+  "Não localizamos a nota oficial da PF sobre o indiciamento. Os dados vêm de vários veículos. O relatório foi enviado sob sigilo ao STF, segundo o 40graus.",
+  "Não há confirmação de que a PGR vá apresentar denúncia (acusação formal). As fontes consultadas não tratam disso.",
+  "As defesas de Daniel e Henrique Vorcaro não tinham se manifestado sobre este indiciamento nas primeiras informações, segundo o MT24h. Resposta não confirmada.",
+  "O valor de R$ 12,2 bilhões só aparece na Tribuna de Minas. O prejuízo de R$ 2,7 bilhões é do inquérito do BRB, e a defesa diz que nenhum prejuízo foi quantificado.",
+  "PF e STF não divulgaram oficialmente o nome do preso de sábado. O nome Augusto Lima vem de fontes ouvidas pela imprensa. Não há confirmação de ligação com o indiciamento de hoje."
  ],
  "o_que_muda_para_voce": [
-  "Na prática, nada muda hoje para quem tem CDB ou conta em banco pequeno em funcionamento. As notas sobre a prisão não citam mudança em regras, juros ou cobertura do FGC (Fundo Garantidor de Créditos).",
-  "A prisão trata de descumprimento de medidas judiciais. Ela não é uma nova liquidação nem um novo pagamento do FGC.",
-  "Quem tem dinheiro em instituição ligada ao caso deve seguir os avisos oficiais do banco, do Banco Central e do FGC.",
-  "A prisão ocorreu em 28/11 e foi noticiada até 29/11. Não é um fato novo de hoje, e novos desdobramentos dependem de PF, PGR e STF."
+  "O indiciamento é uma etapa da investigação criminal. As fontes consultadas não citam mudança em pagamentos a clientes do Master.",
+  "Se você tem CDB do Master, o banco está em liquidação (encerramento sob comando do Banco Central) desde 18/11/2025. Acompanhe os comunicados oficiais do liquidante e do FGC.",
+  "Para o BRB, o que a PF apontou foi o inquérito de 28/10, com prejuízo de cerca de R$ 2,7 bilhões. O indiciamento de hoje trata de espionagem e intimidação."
  ],
  "como_se_proteger": [],
  "slug": "operacao-compliance-zero-11a-fase-preso",
  "publicado_em": "2026-11-29T18:56:00.479762",
- "atualizado_em": "2026-11-29T18:56:00.479762",
+ "atualizado_em": "2026-11-30T18:44:36.010361",
  "assunto": "A Polícia Federal cumpriu em 28/11/2026 (sábado) um mandado de prisão preventiva na 11ª fase da Operação Compliance Zero, que apura fraudes ligadas ao Banco Master. A ordem foi autorizada pelo presidente do STF, Edson Fachin, depois que o investigado descumpriu medidas cautelares impostas pelo TRF1 em dezembro de 2025. O nome do preso não foi divulgado oficialmente; um único site cita Augusto Lima, ex-sócio de Daniel Vorcaro, e isso não foi confirmado por outra fonte.",
  "turno": "noite"
 }
