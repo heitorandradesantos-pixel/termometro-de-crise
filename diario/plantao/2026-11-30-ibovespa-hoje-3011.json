@@ -1,0 +1,113 @@
+{
+ "titulo": "Ibovespa hoje (30/11): o que se sabe",
+ "descricao": "Ibovespa fechou sexta em 176.573 pontos e o dólar caiu a R$ 5,516. Veja o que sobe no exterior hoje e a agenda do dia, sem previsão.",
+ "palavra_chave": "ibovespa hoje",
+ "lead": "O Ibovespa, principal índice da bolsa brasileira, fechou a sexta (27/11) em 176.573,35 pontos, queda de 0,13% no dia e alta de 6,13% na semana. O dólar caiu 3,97%, a R$ 5,516, e teve a maior queda semanal desde outubro de 2008, segundo a Agência Brasil e a Brasil 247. Nesta segunda (30/11), Nova York (nos futuros), Ásia e Europa sobem.",
+ "o_que_se_sabe": [
+  {
+   "texto": "O dólar comercial fechou a sexta (27/11) em R$ 5,516, queda de 3,97%. Na semana, a moeda caiu 7,07%. O petróleo Brent fechou a US$ 90,84 (-0,91%), segundo a Agência Brasil.",
+   "fonte_url": "https://www.hojeemdia.com.br/geral/dolar-cai-quase-4-e-fecha-em-r-5-51-apos-anuncio-de-trabuco-1.1142543",
+   "data": "2026-11-27",
+   "veiculo": "Agência Brasil (via Hoje em Dia)",
+   "confiavel": false
+  },
+  {
+   "texto": "O dólar teve a quinta queda seguida. A queda de mais de 7% na semana é a maior desde outubro de 2008, segundo a Brasil 247.",
+   "fonte_url": "https://brasil247.com/economia/escolha-de-trabuco-para-a-fazenda-reacende-expectativas-de-corte-nos-juros",
+   "data": "2026-11-28",
+   "veiculo": "Brasil 247",
+   "confiavel": false
+  },
+  {
+   "texto": "O Ibovespa fechou a sexta em 176.573,35 pontos (-0,13%). Na semana, subiu 6,13%.",
+   "fonte_url": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-trabuco-contas-publicas-e-semana-de-pib-e-payroll-2140053",
+   "data": "2026-11-30",
+   "veiculo": "Investing.com",
+   "confiavel": false
+  },
+  {
+   "texto": "Lula anunciou na quinta (26/11) a escolha de Luiz Carlos Trabuco para a Fazenda. Segundo a Agência Brasil, o dólar caiu na sexta após a confirmação do nome no próximo governo.",
+   "fonte_url": "https://brasil247.com/economia/escolha-de-trabuco-para-a-fazenda-reacende-expectativas-de-corte-nos-juros",
+   "data": "2026-11-26",
+   "veiculo": "Brasil 247",
+   "confiavel": false
+  },
+  {
+   "texto": "As bolsas da Ásia fecharam em forte alta nesta segunda (30/11): Kospi (Coreia do Sul) +6,21%, Taiex (Taiwan) +4,61% e Nikkei (Japão) +2,32%. O avanço veio com a volta das compras em ações de tecnologia.",
+   "fonte_url": "https://timesbrasil.com.br/mundo/bolsas-da-asia-saltam-com-recuperacao-das-acoes-de-tecnologia/",
+   "data": "2026-11-30",
+   "veiculo": "Times Brasil",
+   "confiavel": false
+  },
+  {
+   "texto": "Por volta das 8h13, os futuros do S&P 500 subiam 0,51% e os do Nasdaq 100, 1,06%. Futuros indicam o humor do mercado antes da abertura em Nova York.",
+   "fonte_url": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-trabuco-contas-publicas-e-semana-de-pib-e-payroll-2140053",
+   "data": "2026-11-30",
+   "veiculo": "Investing.com",
+   "confiavel": false
+  },
+  {
+   "texto": "Na Europa, o Stoxx 600 subia 0,6%, a 648 pontos, às 8h04 em Londres. A bolsa da Espanha subia 1,5% após a vitória do Partido Popular na eleição. A Reuters cita tecnologia e menos incerteza na Espanha.",
+   "fonte_url": "https://au.investing.com/news/stock-market-news/european-shares-gain-on-tech-boost-spain-election-optimism-4800484",
+   "data": "2026-11-30",
+   "veiculo": "Reuters (via Investing.com)",
+   "confiavel": false
+  },
+  {
+   "texto": "Hoje saem o Boletim Focus (projeções de economistas ouvidos pelo Banco Central), o Caged de outubro (empregos com carteira), a dívida pública e o resultado fiscal de outubro.",
+   "fonte_url": "https://www.moneytimes.com.br/tempo-real-30-11-2026-davs/",
+   "data": "2026-11-30",
+   "veiculo": "Money Times",
+   "confiavel": true
+  }
+ ],
+ "linha_do_tempo": [
+  {
+   "texto": "Lula anuncia Trabuco para a Fazenda.",
+   "fonte_url": "https://brasil247.com/economia/escolha-de-trabuco-para-a-fazenda-reacende-expectativas-de-corte-nos-juros",
+   "data": "2026-11-26",
+   "veiculo": "Brasil 247",
+   "confiavel": false
+  },
+  {
+   "texto": "Dólar fecha a R$ 5,516 (-3,97%) e Ibovespa a 176.573,35 pontos (-0,13%).",
+   "fonte_url": "https://www.hojeemdia.com.br/geral/dolar-cai-quase-4-e-fecha-em-r-5-51-apos-anuncio-de-trabuco-1.1142543",
+   "data": "2026-11-27",
+   "veiculo": "Agência Brasil (via Hoje em Dia)",
+   "confiavel": false
+  },
+  {
+   "texto": "O Ibovespa oscilou entre 175.899 e 183.626 pontos na sexta antes de fechar.",
+   "fonte_url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-30112026/",
+   "data": "2026-11-27",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  },
+  {
+   "texto": "Ásia fecha em forte alta e Europa abre em alta, com a eleição na Espanha.",
+   "fonte_url": "https://au.investing.com/news/stock-market-news/european-shares-gain-on-tech-boost-spain-election-optimism-4800484",
+   "data": "2026-11-30",
+   "veiculo": "Reuters (via Investing.com)",
+   "confiavel": false
+  }
+ ],
+ "o_que_nao_se_sabe": [
+  "Se a queda do dólar e a alta da bolsa continuam: ninguém confirmou, e esta nota não faz previsão.",
+  "A abertura de hoje do Ibovespa e do dólar: as fontes ainda mostram números de sexta ou diferentes entre si. Confira a cotação ao vivo.",
+  "Quanto da queda do dólar vem da escolha de Trabuco. A Remessa Online diz que boa parte veio antes do anúncio, quando o nome era especulação (não confirmado por fonte oficial).",
+  "Se a Selic, a taxa básica de juros, cai em 2027. O economista Felipe Tavares, da Monte Bravo, vê espaço para ao menos 1 ponto percentual, segundo a Brasil 247. É opinião, não decisão do Banco Central.",
+  "O tamanho da alta do Kospi: Times Brasil e Investing.com citam 6,21%; o KuCoin cita 4,95%. Não foi possível confirmar qual está certo. Os horários da agenda também não foram confirmados."
+ ],
+ "o_que_muda_para_voce": [
+  "Dólar mais baixo pode baratear viagens, importados e dívidas em dólar, se o preço se mantiver. US$ 1.000 custavam cerca de R$ 5.971 na segunda (23/11) e R$ 5.516 na sexta, diferença de cerca de R$ 455, segundo a Remessa Online.",
+  "Quem tem ações ou fundos de ações viu o Ibovespa subir 6,13% na semana. Um dia de queda ou alta não diz qual será o rumo, e os preços mudam durante o pregão.",
+  "Focus e Caged saem hoje e podem mexer com o mercado, porque mostram o que economistas esperam para inflação, juros e câmbio e como está o emprego formal.",
+  "IPCA (inflação oficial), decisão do Copom (que define a Selic) e payroll (emprego nos EUA) não saem hoje. O Investing.com cita o payroll na pauta da semana."
+ ],
+ "como_se_proteger": [],
+ "slug": "ibovespa-hoje-3011",
+ "publicado_em": "2026-11-30T09:16:43.665245",
+ "atualizado_em": "2026-11-30T09:16:43.665245",
+ "assunto": "Mercado do dia, 30/11: o Ibovespa fechou sexta (27) em 176.573,35 pontos (-0,13%, +6,13% na semana) e o dólar a R$ 5,516 (-3,97%, -7,07% na semana, maior queda semanal desde 2008). Nesta manhã, os futuros de NY sobem (S&P 500 +0,51% e Nasdaq 100 +1,06% às 8h13), a Ásia fechou em alta (Kospi +6,21%, Taiex +4,60%, Nikkei +2,32%) e a Europa opera em alta com a eleição na Espanha. Agenda do dia: Focus 8h30, estatísticas fiscais do BC 8h30, PMI de Chicago 11h45, Novo Caged 14h30. Observação para a pauta: IPCA, Copom e payroll NÃO saem hoje. O Copom é em 8 e 9/12 e o payroll é mais tarde na semana.",
+ "turno": "manha"
+}
