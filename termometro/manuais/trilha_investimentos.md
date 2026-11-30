@@ -43,8 +43,8 @@ fonte e pedido de voto. Continua valendo: sem recomendação de investimento e s
 - [x] Tesouro Selic: para que serve e para que não serve
 - [x] Tesouro prefixado: travar a taxa e o susto de vender antes da hora
 - [x] Tesouro IPCA+: proteger da inflação e a tal marcação a mercado
-- [ ] LCI e LCA: por que são isentas e a pegadinha da carência
-- [ ] FGC: o que cobre, quanto cobre e o que fica de fora
+- [x] LCI e LCA: por que são isentas e a pegadinha da carência
+- [x] FGC: o que cobre, quanto cobre e o que fica de fora
 - [x] Pós-fixado, prefixado e híbrido: os 3 jeitos de um título pagar
 ### 3. O que come o seu rendimento
 - [x] Imposto de Renda da renda fixa: a tabela que cai com o tempo
