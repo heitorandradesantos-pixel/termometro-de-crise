@@ -1,0 +1,120 @@
+{
+ "titulo": "Pix vai devolver dinheiro enviado por engano? O que se sabe",
+ "descricao": "BC anunciou para 2027 ferramenta para recuperar Pix enviado por engano, indicador de fraude e filtro de ofensas. Ainda não há data nem regra pronta.",
+ "palavra_chave": "pix vai devolver dinheiro enviado por engano",
+ "lead": "O Banco Central (BC) anunciou em 26 de novembro, no Fórum Pix, que vai criar em 2027 uma ferramenta para facilitar a recuperação de Pix enviado por engano. Também estão na agenda um indicador de fraude em tempo real e a opção de esconder mensagens ofensivas. Por enquanto, nada disso funciona nos aplicativos: não há data, e as regras ainda dependem de regulamentação.",
+ "o_que_se_sabe": [
+  {
+   "texto": "O BC fez a 29ª Reunião Plenária do Fórum Pix em 26/11. O encontro apresentou o balanço de 2026 e a agenda do Pix para 2027, que tem foco no Pix Automático (pagamentos recorrentes) e na segurança.",
+   "fonte_url": "https://agenciagov.ebc.com.br/noticias/202611/forum-pix-projeta-avancos-para-2027",
+   "data": "2026-11-26",
+   "veiculo": "Agência Gov",
+   "confiavel": false
+  },
+  {
+   "texto": "O BC prevê uma ferramenta para facilitar a recuperação de dinheiro enviado por engano pelo próprio pagador, como quem digita a chave errada.",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
+   "data": "2026-11-26",
+   "veiculo": "Agência Brasil",
+   "confiavel": true
+  },
+  {
+   "texto": "O BC vai criar um indicador de fraude, calculado por ele em tempo real para cada transação. O número será repassado a bancos e instituições de pagamento, que decidem se autorizam ou barram o Pix.",
+   "fonte_url": "https://www.bahianoticias.com.br/noticia/324047-bc-preve-regras-contra-mensagens-ofensivas-no-pix-e-indicador-de-fraude-em-tempo-real-em-2027",
+   "data": "2026-11-26",
+   "veiculo": "Bahia Notícias",
+   "confiavel": false
+  },
+  {
+   "texto": "Contra mensagens ofensivas, o BC prevê campanhas educativas e uma solução nos aplicativos dos bancos. Ela vai permitir que cada cliente esconda as mensagens recebidas, se quiser.",
+   "fonte_url": "https://www.bahianoticias.com.br/noticia/324047-bc-preve-regras-contra-mensagens-ofensivas-no-pix-e-indicador-de-fraude-em-tempo-real-em-2027",
+   "data": "2026-11-26",
+   "veiculo": "Bahia Notícias",
+   "confiavel": false
+  },
+  {
+   "texto": "A agenda de segurança também inclui critérios mínimos para rejeitar transações e bloquear dinheiro de forma preventiva, além de uma atuação mais ativa do BC na gestão das chaves Pix.",
+   "fonte_url": "https://infonet.com.br/noticias/economia/banco-central-projeta-novos-mecanismos-de-seguranca-para-o-pix-em-2027/",
+   "data": "2026-11-26",
+   "veiculo": "Infonet",
+   "confiavel": false
+  },
+  {
+   "texto": "Segundo o que foi divulgado, as medidas dependem de etapas de implementação e não estarão necessariamente disponíveis no início de 2027.",
+   "fonte_url": "https://www.mixvale.com.br/2026/11/27/banco-central-preve-mudancas-no-pix-em-2027-com-foco-em-seguranca/",
+   "data": "2026-11-27",
+   "veiculo": "Mix Vale",
+   "confiavel": false
+  },
+  {
+   "texto": "O Jota informou que a proposta final dos critérios de suspeita de fraude e do bloqueio cautelar está prevista para 31 de janeiro de 2027. As próximas reuniões plenárias do Fórum Pix serão em 25 de março e 25 de novembro de 2027.",
+   "fonte_url": "https://www.jota.info/executivo/bc-planeja-agenda-de-seguranca-do-pix-com-melhorias-em-bloqueio-e-identificacao-de-fraudes",
+   "data": "2026-11-26",
+   "veiculo": "Jota",
+   "confiavel": true
+  }
+ ],
+ "linha_do_tempo": [
+  {
+   "texto": "Em agosto, o Let's Money mostrou que o BC estudava barrar ofensas e ameaças no campo de mensagem do Pix e tinha criado um grupo de trabalho para isso.",
+   "fonte_url": "https://www.letsmoney.com.br/noticias/bc-regras-mensagens-intimidadoras-pix-2027/",
+   "data": "2026-08-01",
+   "veiculo": "Let's Money",
+   "confiavel": false
+  },
+  {
+   "texto": "26/11: o BC apresenta a agenda de 2027 no Fórum Pix e divulga nota sobre o plano.",
+   "fonte_url": "https://agenciagov.ebc.com.br/noticias/202611/forum-pix-projeta-avancos-para-2027",
+   "data": "2026-11-26",
+   "veiculo": "Agência Gov",
+   "confiavel": false
+  },
+  {
+   "texto": "26/11: a Agência Brasil informa que o BC prepara ferramenta para recuperar dinheiro enviado por engano, indicador de fraude e regras para mensagens.",
+   "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
+   "data": "2026-11-26",
+   "veiculo": "Agência Brasil",
+   "confiavel": true
+  },
+  {
+   "texto": "27/11: veículos reforçam que as medidas não têm data e dependem de etapas de implementação.",
+   "fonte_url": "https://www.mixvale.com.br/2026/11/27/banco-central-preve-mudancas-no-pix-em-2027-com-foco-em-seguranca/",
+   "data": "2026-11-27",
+   "veiculo": "Mix Vale",
+   "confiavel": false
+  },
+  {
+   "texto": "30/11: o Let's Money cita a nota do BC e diz que a futura norma deve mostrar se os bancos serão obrigados a oferecer o filtro de mensagens.",
+   "fonte_url": "https://www.letsmoney.com.br/noticias/bc-regras-mensagens-intimidadoras-pix-2027/",
+   "data": "2026-11-30",
+   "veiculo": "Let's Money",
+   "confiavel": false
+  }
+ ],
+ "o_que_nao_se_sabe": [
+  "Como a ferramenta de devolução vai funcionar, quais serão os critérios e quando ela estará disponível. O BC ainda não detalhou, segundo a Agência Brasil.",
+  "Se o dinheiro voltará automaticamente. Nada disso foi informado, e o anúncio fala em \"facilitar\" a recuperação, sem garantia de devolução.",
+  "Se bancos e instituições de pagamento serão obrigados a oferecer o recurso de esconder mensagens, e de que forma. Isso depende da futura norma, segundo o Let's Money.",
+  "Como o indicador do BC vai se somar aos modelos de risco que cada banco já usa. O Let's Money diz que isso resta ser visto.",
+  "Um site (Antihype) cita segundo semestre de 2027 para o filtro de mensagens. Não achei essa data na nota oficial nem em outros veículos, então ela não está confirmada.",
+  "Não achei fato novo de hoje (30/11). O fato oficial é de 26/11 e segue em cobertura."
+ ],
+ "o_que_muda_para_voce": [
+  "Hoje nada muda no seu aplicativo. O anúncio é um plano, e a ferramenta de devolução ainda não existe.",
+  "Se você enviar um Pix errado agora, o caminho continua sendo falar com quem recebeu e com o seu banco. O anúncio de 2027 não cria um direito novo desde já.",
+  "Se for golpe, e não engano, vale registrar boletim de ocorrência e pedir ao banco a abertura do MED, o mecanismo de devolução já em vigor para fraudes (segundo o portal Horams).",
+  "Quando o indicador de fraude existir, seu banco poderá barrar ou questionar mais Pix com sinais de risco. Isso depende de regulamentação."
+ ],
+ "como_se_proteger": [
+  "Não trate o anúncio como recurso já disponível: a ferramenta de devolução por engano ainda não existe.",
+  "Desconfie de mensagem, ligação ou site que ofereça \"devolver seu Pix errado\" ou \"ativar o novo recurso do BC\" e peça dados ou senha.",
+  "Se alguém disser que recebeu seu dinheiro por engano, não faça novo Pix para outra chave indicada por mensagem. Fale com o seu banco.",
+  "Confira no extrato do seu aplicativo se o dinheiro realmente entrou antes de devolver qualquer valor.",
+  "Se for golpe, registre boletim de ocorrência e peça ao banco a abertura do MED o quanto antes."
+ ],
+ "slug": "pix-vai-devolver-dinheiro-enviado-por-engano",
+ "publicado_em": "2026-11-30T16:15:04.329991",
+ "atualizado_em": "2026-11-30T16:15:04.329991",
+ "assunto": "Banco Central apresentou no Fórum Pix (26/11) a agenda de 2027: indicador de fraude em tempo real, ferramenta para recuperar Pix enviado por engano e opção de esconder mensagens ofensivas; tudo ainda depende de regulamentação e sem data.",
+ "turno": "viral"
+}
