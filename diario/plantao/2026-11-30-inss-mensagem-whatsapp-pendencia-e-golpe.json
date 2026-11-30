@@ -1,0 +1,113 @@
+{
+ "titulo": "INSS: mensagem no WhatsApp sobre pendência é golpe? O que se sabe",
+ "descricao": "Governo enviou 2,2 milhões de avisos no WhatsApp a quem tem pedido no INSS com pendência. Veja como saber se é verdadeiro, o prazo de 30 dias e como evitar golp",
+ "palavra_chave": "inss mensagem whatsapp pendência é golpe",
+ "lead": "A mensagem existe e é do governo: o Governo do Brasil enviou 2,2 milhões de avisos pelo WhatsApp a quem pediu benefício ao INSS e tem documento pendente, segundo o próprio INSS. O envio foi feito na semana de 26 e 27 de novembro, e a imprensa seguiu repercutindo até 30/11. Quem não resolver a pendência no prazo, em geral de 30 dias, pode ter o pedido encerrado. Golpistas costumam copiar esse tipo de aviso, então vale saber como reconhecer o verdadeiro.",
+ "o_que_se_sabe": [
+  {
+   "texto": "O INSS confirma em nota que o Governo do Brasil enviou 2,2 milhões de mensagens diretamente pelo WhatsApp a quem precisa enviar ou reenviar documentos. A etapa se chama 'cumprimento de exigência' e ocorre quando falta documento ou o arquivo está ilegível, desfocado ou incompleto.",
+   "fonte_url": "https://www.gov.br/inss/pt-br/noticias/governo-orienta-cidadaos-sobre-entrega-de-documentos-ao-inss",
+   "data": "2026-11-26",
+   "veiculo": "INSS (gov.br)",
+   "confiavel": true
+  },
+  {
+   "texto": "Segundo o governo, o aviso verdadeiro vem da conta do Governo do Brasil com selo azul de verificação do WhatsApp. O governo diz que não pede dados pessoais, como CPF e endereço, nem faz cobrança ou pedido de pagamento pelo aplicativo.",
+   "fonte_url": "https://www.gov.br/inss/pt-br/noticias/governo-orienta-cidadaos-sobre-entrega-de-documentos-ao-inss",
+   "data": "2026-11-26",
+   "veiculo": "INSS (gov.br)",
+   "confiavel": true
+  },
+  {
+   "texto": "O prazo geral para resolver a pendência é de 30 dias, contados do recebimento da notificação, mas pode variar conforme o caso. Se o prazo passar sem resposta, o INSS pode encerrar o processo.",
+   "fonte_url": "https://www.tribunadosertao.com.br/financas/2026/11/27/1031738-inss-envia-22-milhoes-de-mensagens-pelo-whatsapp-sobre-documentos-pendentes-em-pedidos-de-beneficios",
+   "data": "2026-11-27",
+   "veiculo": "Tribuna do Sertão",
+   "confiavel": false
+  },
+  {
+   "texto": "Os documentos não vão pelo WhatsApp. O caminho é o site ou aplicativo Meu INSS, com a conta Gov.br, na opção 'Cumprir Exigência'. Os arquivos podem ser PDF ou imagem, com até 5 MB cada, segundo o Radiocorredor, que cita nota do INSS.",
+   "fonte_url": "https://radiocorredor.com.br/posts/inss-whatsapp-cumprimento-exigencia-documentos-golpe",
+   "data": "2026-11-27",
+   "veiculo": "Radiocorredor",
+   "confiavel": false
+  },
+  {
+   "texto": "A mensagem oficial não pede resposta na conversa. Ela apenas orienta a consultar a pendência nos canais oficiais, e o segurado não deve enviar fotos ou arquivos pelo WhatsApp.",
+   "fonte_url": "https://viva.com.br/cidadania-e-direitos/inss-envia-22-milhoes-de-alertas-no-whatsapp-veja-como-evitar-golpes.html",
+   "data": "2026-11-30",
+   "veiculo": "Viva",
+   "confiavel": false
+  },
+  {
+   "texto": "Segundo o Terra, criminosos costumam se aproveitar de disparos do governo para aplicar golpes. A orientação é não clicar em mensagens com link externo, tom de ameaça, pedido de dados sensíveis ou cobrança.",
+   "fonte_url": "https://www.terra.com.br/economia/recebeu-mensagem-do-inss-governo-emite-alerta-pelo-whatsapp-e-da-30-dias-para-segurados-regularizarem-situacao-saiba-o-que-fazer,df6b61f141c92eb1987f351ae9147f81jp5txzpc.html",
+   "data": "2026-11-27",
+   "veiculo": "Terra",
+   "confiavel": false
+  },
+  {
+   "texto": "Antes do disparo, golpes no WhatsApp já usavam o nome do INSS, como uma falsa exigência de biometria para aposentados e pensionistas. Os canais oficiais para conferir são o Meu INSS, a Central 135 e o site gov.br.",
+   "fonte_url": "https://agenciagbc.com/2026/11/07/golpes-no-whatsapp-usam-auxilio-reconstrucao-e-biometria-do-inss-para-roubar-dados-veja-como-se-proteger/",
+   "data": "2026-11-07",
+   "veiculo": "Agência GBC",
+   "confiavel": false
+  }
+ ],
+ "linha_do_tempo": [
+  {
+   "texto": "Veículos alertam para golpes no WhatsApp que usam o nome do INSS, como falsa exigência de biometria para aposentados.",
+   "fonte_url": "https://agenciagbc.com/2026/11/07/golpes-no-whatsapp-usam-auxilio-reconstrucao-e-biometria-do-inss-para-roubar-dados-veja-como-se-proteger/",
+   "data": "2026-11-07",
+   "veiculo": "Agência GBC",
+   "confiavel": false
+  },
+  {
+   "texto": "O INSS publica nota dizendo que o Governo do Brasil enviou 2,2 milhões de mensagens pelo WhatsApp sobre documentos pendentes. Mixvale, Radiocorredor e Antihype dão 26/11 como data do envio.",
+   "fonte_url": "https://www.gov.br/inss/pt-br/noticias/governo-orienta-cidadaos-sobre-entrega-de-documentos-ao-inss",
+   "data": "2026-11-26",
+   "veiculo": "INSS (gov.br)",
+   "confiavel": true
+  },
+  {
+   "texto": "O Terra publica que o lote de 2,2 milhões de mensagens foi enviado em 27/11 e traz orientações contra golpes. A data diverge de outras fontes.",
+   "fonte_url": "https://www.terra.com.br/economia/recebeu-mensagem-do-inss-governo-emite-alerta-pelo-whatsapp-e-da-30-dias-para-segurados-regularizarem-situacao-saiba-o-que-fazer,df6b61f141c92eb1987f351ae9147f81jp5txzpc.html",
+   "data": "2026-11-27",
+   "veiculo": "Terra",
+   "confiavel": false
+  },
+  {
+   "texto": "A Viva publica que o governo disparou 2,2 milhões de notificações e explica como evitar golpes.",
+   "fonte_url": "https://viva.com.br/cidadania-e-direitos/inss-envia-22-milhoes-de-alertas-no-whatsapp-veja-como-evitar-golpes.html",
+   "data": "2026-11-30",
+   "veiculo": "Viva",
+   "confiavel": false
+  }
+ ],
+ "o_que_nao_se_sabe": [
+  "A data exata do envio não está clara. Mixvale, Radiocorredor e Antihype falam em 26/11; o Terra fala em 27/11. O texto da página do INSS que a busca devolveu traz a data em branco. A Viva noticiou em 30/11.",
+  "Não foi confirmado, por fonte oficial, que já circulam mensagens falsas copiando especificamente este aviso. Veículos apenas alertam que isso é provável ou costuma acontecer.",
+  "O prazo exato de cada pessoa não foi confirmado de forma geral. As fontes dizem que 30 dias é o padrão e que pode variar. A data limite certa aparece no próprio pedido, dentro do Meu INSS.",
+  "A Viva diz que cerca de 300 mil pedidos estavam parados por exigências não cumpridas. Esse número aparece só nessa fonte e não foi confirmado por nota oficial.",
+  "O Mixvale afirma que o prazo caiu de 75 para 30 dias em 2026. Não encontrei outra fonte para essa informação, então ela não está confirmada."
+ ],
+ "o_que_muda_para_voce": [
+  "Se você pediu aposentadoria ou outro benefício, abra o Meu INSS e veja se há exigência aberta no seu pedido, mesmo que não tenha recebido mensagem.",
+  "Se houver pendência, anexe os documentos pelo Meu INSS dentro do prazo mostrado no pedido. Passado o prazo, o INSS pode encerrar o processo, e o Antihype diz que seria preciso abrir um novo pedido.",
+  "Receber o aviso não significa que o benefício foi negado. Significa que falta documento ou que algum arquivo não ficou legível.",
+  "Quem tem dificuldade com o aplicativo pode ligar para a Central 135 e agendar atendimento presencial em agência, segundo o Correio 24 Horas."
+ ],
+ "como_se_proteger": [
+  "Confira se a mensagem vem da conta Governo do Brasil com selo azul de verificação.",
+  "Não clique em links. O aviso verdadeiro, segundo o governo, não traz link.",
+  "Não envie documentos, fotos, CPF, endereço, senha ou códigos pelo WhatsApp.",
+  "Desconfie de qualquer cobrança, taxa, Pix ou ameaça de cortar o benefício. O INSS diz que não faz isso por mensagem.",
+  "Em caso de dúvida, abra você mesmo o Meu INSS ou ligue para a Central 135, sem usar links recebidos.",
+  "Se passou dados ou fez pagamento a um golpista, fale com o banco pelos canais oficiais."
+ ],
+ "slug": "inss-mensagem-whatsapp-pendencia-e-golpe",
+ "publicado_em": "2026-11-30T13:15:14.997801",
+ "atualizado_em": "2026-11-30T13:15:14.997801",
+ "assunto": "O INSS disparou 2,2 milhões de notificações pelo WhatsApp (divulgado em 30/11) a quem pediu benefício e tem pendência na documentação; quem não resolver em até 30 dias pode ter o pedido arquivado.",
+ "turno": "tarde"
+}
