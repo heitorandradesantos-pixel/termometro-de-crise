@@ -1,0 +1,205 @@
+{
+ "gancho": {
+  "formula": "Antes e depois (hoje x semana)",
+  "texto": "O dólar subiu 0,99% hoje, mas na semana ele caiu 7,07%.",
+  "na_tela": "Dólar subiu hoje, mas caiu na semana",
+  "nota": {
+   "especifico": 2,
+   "tensao": 2,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Antes e depois (hoje x semana)",
+   "texto": "O dólar subiu 0,99% hoje, mas na semana ele caiu 7,07%.",
+   "na_tela": "Dólar subiu hoje, mas caiu na semana",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Cena no meio",
+   "texto": "Fim de tarde, e o Ibovespa fecha em 178.356 pontos, alta de 1,01%.",
+   "na_tela": "Ibovespa fecha em 178.356 pontos",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 0,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Número + porquê",
+   "texto": "O Ibovespa subiu 1,01% hoje e ainda está 14,7% abaixo do recorde.",
+   "na_tela": "Bolsa sobe, mas falta muito",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 0,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  }
+ ],
+ "linhas": [
+  "O dólar subiu 0,99% hoje, mas na semana ele caiu 7,07%.",
+  "Fechou a R$ 5,57: um tranco pequeno numa semana de queda.",
+  "Já a bolsa, o Ibovespa, subiu 1,01% e fechou em 178.356 pontos.",
+  "Pelo termômetro, o Brasil está em 73, na faixa de Tensão.",
+  "E o detalhe: já são 11 dias úteis seguidos nessa faixa.",
+  "Lá fora, o mundo marca 63, também em Tensão.",
+  "Tensão é como febre moderada: não é doença, é sinal de atenção.",
+  "Amanhã a gente confere de novo. Olha a semana, não o susto do dia.",
+  "Dólar caindo na semana: alívio ou só respiro? Comenta aí.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "O dólar subiu 0,99% hoje, mas na semana ele caiu 7,07%. Fechou a R$ 5,57: um tranco pequeno numa semana de queda. Já a bolsa, o Ibovespa, subiu 1,01% e fechou em 178.356 pontos. Pelo termômetro, o Brasil está em 73, na faixa de Tensão. E o detalhe: já são 11 dias úteis seguidos nessa faixa. Lá fora, o mundo marca 63, também em Tensão. Tensão é como febre moderada: não é doença, é sinal de atenção. Amanhã a gente confere de novo. Olha a semana, não o susto do dia. Dólar caindo na semana: alívio ou só respiro? Comenta aí. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 108,
+ "segundos": 43,
+ "na_tela": [
+  {
+   "texto": "Dólar subiu hoje, mas caiu na semana",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Dólar R$ 5,57 (▲0,99% hoje)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 1,
+   "texto": "Na semana: dólar ▼7,07%",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 2,
+   "texto": "Ibovespa 178.356 pontos (▲1,01%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 3,
+   "texto": "Brasil 73 · Tensão",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 4,
+   "texto": "11 dias úteis em Tensão",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 5,
+   "texto": "Mundo 63 · Tensão",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 6,
+   "texto": "Tensão = sinal amarelo",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 4,
+ "busca": "dólar hoje e Ibovespa hoje: fechamento de 30/11",
+ "legenda": "Dólar hoje e Ibovespa hoje: o fechamento de 30/11.\n\nO dólar fechou a R$ 5,57, alta de 0,99% no dia, mas na semana ele caiu 7,07%. O Ibovespa subiu 1,01% e fechou em 178.356 pontos.\n\nNo Termômetro de Crise, o Brasil está em 73 (Tensão) e o mundo em 63 (Tensão). O Brasil está há 11 dias úteis seguidos nessa faixa.\n\nSou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#dolarhoje #ibovespa #economia #termometrodecrise",
+ "hashtags": [
+  "#dolarhoje",
+  "#ibovespa",
+  "#economia",
+  "#termometrodecrise"
+ ],
+ "rua": {
+  "gancho": "Cara, o dólar subiu hoje, mas caiu 7,07% na semana.",
+  "topicos": [
+   "Dólar fechou a R$ 5,57, alta de 0,99% hoje, segundo o Yahoo Finance.",
+   "Ibovespa subiu 1,01% e fechou em 178.356 pontos, segundo o Yahoo Finance.",
+   "Termômetro de Crise: Brasil em 73, Tensão, há 11 dias úteis seguidos.",
+   "O que fazer: olhar a semana toda, não só o susto de um dia."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "Fechamento reúne dólar, bolsa e termômetro, vários números que pedem explicação calma.",
+ "tipo": "fechamento",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 5,
+  "notas": {
+   "persona": 0,
+   "arquetipo": 1,
+   "temperamentos": 1,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase \"O dólar subiu 0,99% hoje, mas na semana ele caiu 7,07%\": são dois números numa fala e o gancho soa como manchete lida. Abra com reação, tipo \"Cara, o dólar subiu hoje, mas na semana caiu bastante. Parece contraditório, né?\". Deixe os números exatos no cartão da tela.",
+   "Frase \"Já a bolsa, o Ibovespa, subiu 1,01% e fechou em 178.356 pontos\": tem dois números e o nome técnico. Use uma ideia e um número redondo por fala (\"a bolsa subiu uns 1%\"). Depois de \"Fechou a R$ 5,57\", ligue ao bolso só com o que a fonte sustenta, para responder \"isso mexe no meu bolso?\".",
+   "Frase \"Amanhã a gente confere de novo. Olha a semana, não o susto do dia.\": o passo simples está bom, mas o fecho não traz a apresentação do manual. Antes do bordão, coloque \"Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\" Diga também de onde vem o dado, como \"segundo o Banco Central\", se a fonte confirmar."
+  ],
+  "veredito": "A peça tem a comparação viva da febre, um gatilho de comentário fácil e uma curiosidade que ela paga (sobe no dia, cai na semana). Mas ela lê números em excesso, como um boletim, e falta dizer o que isso muda no bolso e a fala solta do Heitor, com a apresentação no fecho."
+ },
+ "viral": {
+  "nota": 5,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 2,
+   "retencao": 1,
+   "envio": 0,
+   "conversa": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"O dólar subiu 0,99% hoje, mas na semana ele caiu 7,07%.\" tem dois números e soa como boletim, sem a pessoa se reconhecer. Reescrita: \"Se você viu o dólar subir hoje, olha a semana: ele caiu 7%. Fechou a R$ 5,57.\"",
+   "Retenção e Teste do CLT: \"Já a bolsa, o Ibovespa, subiu 1,01% e fechou em 178.356 pontos\" e \"E o detalhe: já são 11 dias úteis seguidos\" têm número demais e a virada é fraca. Reescrita: \"A bolsa subiu 1%. Fechou em uns 178 mil pontos.\" Depois: \"O termômetro do Brasil marca 73: Tensão. E aí vem a parte que pouca gente viu: são 11 dias seguidos nessa faixa.\"",
+   "Envio: não há pedido de envio. Antes da pergunta final, acrescente: \"Manda pra quem acompanha o dólar todo dia.\" Para soltar o comentário também no meio, depois do número da semana: \"Você achou que o dólar tinha subido a semana toda? Comenta SIM ou NÃO.\""
+  ],
+  "veredito": "Roteiro claro, bem pago e com um bom fim de duas saídas, mas parece boletim: o gancho não tem identificação, há número demais nas falas e não existe pedido de envio, então falta motivo para parar de rolar e mandar para alguém."
+ },
+ "apoios": [
+  {
+   "fala": 1,
+   "visual": "Vertical shot, : a busy Brazilian container port at dawn, rows of colorful blank containers with no markings, a gantry crane slowly lifting a container, slow dolly-in along the quay, golden light on calm water, no people in focus, no text or logos",
+   "texto_da_fala": "Fechou a R$ 5,57: um tranco pequeno numa semana de queda.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical shot, : a busy Brazilian container port at dawn, rows of colorful blank containers with no markings, a gantry crane slowly lifting a container, slow dolly-in along the quay, golden light on calm water, no people in focus, no text or logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 2,
+   "visual": "Vertical shot, : aerial view gliding slowly upward along a cluster of modern glass skyscrapers in a Brazilian financial district at golden hour, reflections of the sky on the windows, gentle upward tilt of the camera, no people, no signs, no text, no logos",
+   "texto_da_fala": "Já a bolsa, o Ibovespa, subiu 1,01% e fechou em 178.356 pontos.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical shot, : aerial view gliding slowly upward along a cluster of modern glass skyscrapers in a Brazilian financial district at golden hour, reflections of the sky on the windows, gentle upward tilt of the camera, no people, no signs, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 5,
+   "visual": "Vertical shot, : a slowly rotating Earth globe seen from space, night side with glowing city lights across continents, soft warm orange glow along the horizon, smooth orbiting camera movement, no text, no flags, no labels",
+   "texto_da_fala": "Lá fora, o mundo marca 63, também em Tensão.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical shot, : a slowly rotating Earth globe seen from space, night side with glowing city lights across continents, soft warm orange glow along the horizon, smooth orbiting camera movement, no text, no flags, no labels. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "O dólar subiu 0,99% hoje, mas na semana ele caiu 7,07%.\n\nFechou a R$ 5,57: um tranco pequeno numa semana de queda.\n\nJá a bolsa, o Ibovespa, subiu 1,01% e fechou em 178.356 pontos.\n\nPelo termômetro, o Brasil está em 73, na faixa de Tensão.\n\nE o detalhe: já são 11 dias úteis seguidos nessa faixa.\n\nLá fora, o mundo marca 63, também em Tensão.\n\nTensão é como febre moderada: não é doença, é sinal de atenção.\n\nAmanhã a gente confere de novo. Olha a semana, não o susto do dia.\n\nDólar caindo na semana: alívio ou só respiro? Comenta aí.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-11-30",
+ "gerado_em": "2026-11-30T18:34:34.958035-03:00",
+ "enviado_whatsapp": "2026-11-30T18:35:35.093737-03:00"
+}
