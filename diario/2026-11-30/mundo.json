@@ -29,13 +29,13 @@
     {
      "nome": "EUA",
      "slug": "eua",
-     "valor": 84,
+     "valor": 83,
      "nivel": "Crise",
      "cor": "#E5554A",
      "referencia": "2026-11",
      "mes_anterior": 45,
      "sinais": {
-      "bolsa": 71,
+      "bolsa": 70,
       "volatilidade": 96
      },
      "brutos": {
@@ -83,7 +83,7 @@
       "moeda": 49
      },
      "brutos": {
-      "bolsa_queda_pct": 5.6,
+      "bolsa_queda_pct": 5.4,
       "bolsa_ultimo_dia": "2026-11-30",
       "bolsa_pico": 36957.6,
       "bolsa_pico_dia": "2026-08-25",
@@ -121,7 +121,7 @@
   {
    "nome": "América Latina",
    "slug": "america-latina",
-   "valor": 58,
+   "valor": 57,
    "nivel": "Alerta",
    "cor": "#F2C14E",
    "referencia": "2026-11",
@@ -153,12 +153,12 @@
      "referencia": "2026-11",
      "mes_anterior": 44,
      "sinais": {
-      "bolsa": 11,
+      "bolsa": 8,
       "volatilidade": 58,
       "moeda": 95
      },
      "brutos": {
-      "bolsa_queda_pct": 0.7,
+      "bolsa_queda_pct": 0.1,
       "bolsa_ultimo_dia": "2026-11-30",
       "bolsa_pico": 72006.05,
       "bolsa_pico_dia": "2026-11-11",
@@ -200,12 +200,12 @@
      "referencia": "2026-11",
      "mes_anterior": 60,
      "sinais": {
-      "bolsa": 68,
-      "volatilidade": 65,
+      "bolsa": 67,
+      "volatilidade": 66,
       "moeda": 85
      },
      "brutos": {
-      "bolsa_queda_pct": 15.0,
+      "bolsa_queda_pct": 14.7,
       "bolsa_ultimo_dia": "2026-11-30",
       "bolsa_pico": 209067.0,
       "bolsa_pico_dia": "2026-10-09",
@@ -899,22 +899,22 @@
     {
      "nome": "Turquia",
      "slug": "turquia",
-     "valor": 67,
+     "valor": 68,
      "nivel": "Tensão",
      "cor": "#EE8A3C",
      "referencia": "2026-11",
      "mes_anterior": 69,
      "sinais": {
       "bolsa": 87,
-      "volatilidade": 56,
+      "volatilidade": 58,
       "moeda": 58
      },
      "brutos": {
-      "bolsa_queda_pct": 27.7,
-      "bolsa_ultimo_dia": "2026-11-30",
+      "bolsa_queda_pct": 27.5,
+      "bolsa_ultimo_dia": "2026-11-27",
       "bolsa_pico": 15133.5,
       "bolsa_pico_dia": "2026-05-11",
-      "oscilacao_diaria_pct": 1.66,
+      "oscilacao_diaria_pct": 1.7,
       "moeda_variacao_3m_pct": 5.2,
       "moeda_ultimo_dia": "2026-11-30",
       "desde": {
@@ -1031,21 +1031,21 @@
     {
      "nome": "Arábia Saudita",
      "slug": "arabia-saudita",
-     "valor": 55,
+     "valor": 54,
      "nivel": "Alerta",
      "cor": "#F2C14E",
      "referencia": "2026-11",
      "mes_anterior": 67,
      "sinais": {
       "bolsa": 72,
-      "volatilidade": 38
+      "volatilidade": 37
      },
      "brutos": {
-      "bolsa_queda_pct": 12.7,
+      "bolsa_queda_pct": 12.8,
       "bolsa_ultimo_dia": "2026-11-30",
       "bolsa_pico": 40.63,
       "bolsa_pico_dia": "2026-04-15",
-      "oscilacao_diaria_pct": 0.87,
+      "oscilacao_diaria_pct": 0.86,
       "desde": {
        "bolsa": 2015,
        "volatilidade": 2015
@@ -1102,7 +1102,7 @@
     {
      "nome": "África do Sul",
      "slug": "africa-do-sul",
-     "valor": 85,
+     "valor": 84,
      "nivel": "Crise",
      "cor": "#E5554A",
      "referencia": "2026-11",
@@ -1110,7 +1110,7 @@
      "sinais": {
       "bolsa": 97,
       "volatilidade": 96,
-      "moeda": 61
+      "moeda": 60
      },
      "brutos": {
       "bolsa_queda_pct": 15.3,
@@ -1158,7 +1158,7 @@
       "moeda": 17
      },
      "brutos": {
-      "moeda_variacao_3m_pct": -0.3,
+      "moeda_variacao_3m_pct": -0.4,
       "moeda_ultimo_dia": "2026-11-30",
       "desde": {
        "moeda": 2004
@@ -1265,7 +1265,7 @@
   {
    "nome": "Ásia e Pacífico",
    "slug": "asia-e-pacifico",
-   "valor": 66,
+   "valor": 67,
    "nivel": "Tensão",
    "cor": "#EE8A3C",
    "referencia": "2026-11",
@@ -1428,22 +1428,22 @@
     {
      "nome": "Índia",
      "slug": "india",
-     "valor": 45,
+     "valor": 51,
      "nivel": "Alerta",
      "cor": "#F2C14E",
      "referencia": "2026-11",
      "mes_anterior": 52,
      "sinais": {
-      "bolsa": 18,
-      "volatilidade": 70,
+      "bolsa": 37,
+      "volatilidade": 68,
       "moeda": 48
      },
      "brutos": {
-      "bolsa_queda_pct": 0.7,
-      "bolsa_ultimo_dia": "2026-11-30",
+      "bolsa_queda_pct": 2.7,
+      "bolsa_ultimo_dia": "2026-11-27",
       "bolsa_pico": 26328.55,
       "bolsa_pico_dia": "2026-01-02",
-      "oscilacao_diaria_pct": 1.14,
+      "oscilacao_diaria_pct": 1.12,
       "moeda_variacao_3m_pct": -1.8,
       "moeda_ultimo_dia": "2026-11-30",
       "desde": {
@@ -1624,7 +1624,7 @@
      "sinais": {
       "bolsa": 83,
       "volatilidade": 100,
-      "moeda": 75
+      "moeda": 74
      },
      "brutos": {
       "bolsa_queda_pct": 21.1,
@@ -1671,7 +1671,7 @@
      "sinais": {
       "bolsa": 77,
       "volatilidade": 70,
-      "moeda": 24
+      "moeda": 23
      },
      "brutos": {
       "bolsa_queda_pct": 13.9,
@@ -1717,8 +1717,8 @@
   "referencia": "2026-11",
   "mes_anterior": 60,
   "sinais": {
-   "bolsa": 68,
-   "volatilidade": 65,
+   "bolsa": 67,
+   "volatilidade": 66,
    "moeda": 85
   }
  },
@@ -1732,74 +1732,74 @@
  "cotacoes": [
   {
    "nome": "Ibovespa",
-   "ultimo": 177630.27,
+   "ultimo": 178356.39,
    "tipo": "pontos",
    "serie": "brasil_bolsa",
-   "variacao_pct": 0.6,
+   "variacao_pct": 1.01,
    "data": "2026-11-30"
   },
   {
    "nome": "Dólar",
-   "ultimo": 5.5661,
+   "ultimo": 5.5688,
    "tipo": "brl",
    "serie": "extra_dolar",
-   "variacao_pct": 0.94,
+   "variacao_pct": 0.99,
    "data": "2026-11-30"
   },
   {
    "nome": "Euro",
-   "ultimo": 6.0561,
+   "ultimo": 6.0622,
    "tipo": "brl",
    "serie": "extra_euro",
-   "variacao_pct": 0.52,
+   "variacao_pct": 0.62,
    "data": "2026-11-30"
   },
   {
    "nome": "Dow Jones",
-   "ultimo": 50843.33,
+   "ultimo": 50823.73,
    "tipo": "pontos",
    "serie": "extra_dow_jones",
-   "variacao_pct": 0.13,
+   "variacao_pct": 0.1,
    "data": "2026-11-30"
   },
   {
    "nome": "S&P 500",
-   "ultimo": 7340.27,
+   "ultimo": 7344.73,
    "tipo": "pontos",
    "serie": "eua_bolsa",
-   "variacao_pct": 0.59,
+   "variacao_pct": 0.65,
    "data": "2026-11-30"
   },
   {
    "nome": "Nasdaq",
-   "ultimo": 24417.24,
+   "ultimo": 24479.21,
    "tipo": "pontos",
    "serie": "extra_nasdaq",
-   "variacao_pct": 1.19,
+   "variacao_pct": 1.45,
    "data": "2026-11-30"
   },
   {
    "nome": "Bitcoin",
-   "ultimo": 58838.6602,
+   "ultimo": 58602.3203,
    "tipo": "usd",
    "serie": "extra_bitcoin",
-   "variacao_pct": -1.87,
+   "variacao_pct": -2.26,
    "data": "2026-11-30"
   },
   {
    "nome": "Petróleo Brent",
-   "ultimo": 89.08,
+   "ultimo": 88.23,
    "tipo": "usd",
    "serie": "extra_petroleo",
-   "variacao_pct": -6.66,
+   "variacao_pct": -7.55,
    "data": "2026-11-30"
   },
   {
    "nome": "Ouro",
-   "ultimo": 3655.8,
+   "ultimo": 3654.3999,
    "tipo": "usd",
    "serie": "extra_ouro",
-   "variacao_pct": 0.45,
+   "variacao_pct": 0.41,
    "data": "2026-11-30"
   },
   {
@@ -1900,8 +1900,5 @@
    "maximo": 53,
    "mes": "2017-07"
   }
- ],
- "parcial": {
-  "hora": "14h09"
- }
+ ]
 }

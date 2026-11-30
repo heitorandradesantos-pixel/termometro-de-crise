@@ -1,0 +1,1025 @@
+{
+ "regioes": {
+  "América do Norte": {
+   "resumo": "A região está em Tensão (75, contra 44 um mês atrás) por causa de novembro agitado nas bolsas. Uma forte queda das ações de tecnologia e de inteligência artificial levou as bolsas dos EUA e do Canadá a oscilar muito.",
+   "paises": {
+    "EUA": "O termômetro está em 83 (Crise) porque a bolsa oscila muito: cerca de 2,0% por dia, mais tenso que em 96% dos meses da história do país. Em novembro, as três principais bolsas americanas chegaram a ficar mais de 10% abaixo dos recordes. Depois vieram altas fortes: o S&P 500 subiu mais de 5% na semana até 27/11 e mais 0,65% em 30/11. A bolsa está 6,1% abaixo do topo de 12 meses, mais tenso que em 70% dos meses.",
+    "Canadá": "O termômetro está em 67 (Tensão) por três motivos. A bolsa de Toronto caiu forte em 19/11 e 20/11 e chegou a uma mínima de seis meses. As oscilações diárias (cerca de 1,4%) são maiores que em 92% dos meses. O dólar canadense perdeu 2,1% em 3 meses e ficou abaixo de 70 centavos de dólar americano em 19/11. A moeda pesa menos que os outros sinais, em 49. Em 27/11, a bolsa subiu 1,2% com a alta de ouro e cobre, o que deu algum alívio."
+   },
+   "noticias": [
+    {
+     "titulo": "As três principais bolsas dos EUA entraram em correção em novembro",
+     "resumo": "Em algum momento do mês, Dow Jones, S&P 500 e Nasdaq fecharam mais de 10% abaixo de seus recordes. Todas terminaram novembro no vermelho, apesar da recuperação da última semana.",
+     "data": "2026-11-30",
+     "status": "fato confirmado",
+     "regiao": "América do Norte",
+     "paises": [
+      "EUA"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "CNBC",
+       "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+       "data": "2026-11-30",
+       "confiavel": true
+      }
+     ],
+     "fonte_de_primeira_linha": true
+    },
+    {
+     "titulo": "S&P 500 tem a melhor semana desde abril de 2025, com alta de mais de 5%",
+     "resumo": "As ações de inteligência artificial se recuperaram na semana até 27/11, depois de uma forte queda na semana anterior. O Dow Jones teve o maior ganho semanal desde outubro de 2022.",
+     "data": "2026-11-27",
+     "status": "fato confirmado",
+     "regiao": "América do Norte",
+     "paises": [
+      "EUA"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce"
+     ],
+     "direcao": "alivia",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "CNBC",
+       "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+       "data": "2026-11-30",
+       "confiavel": true
+      },
+      {
+       "veiculo": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-p-500-131105513.html",
+       "data": "2026-11-30",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": true
+    },
+    {
+     "titulo": "Bolsa de Toronto cai 1,59% em 19/11 e 2,47% em 20/11 e chega a mínima de seis meses",
+     "resumo": "O índice S&P/TSX caiu dois dias seguidos, com perdas em tecnologia, mineração e tecnologia limpa. Nas duas sessões, as ações em queda foram muito mais numerosas que as em alta.",
+     "data": "2026-11-20",
+     "status": "fato confirmado",
+     "regiao": "América do Norte",
+     "paises": [
+      "Canadá"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "Investing.com (Reuters)",
+       "url": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-247-5042668",
+       "data": "2026-11-20",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Investing.com (Reuters)",
+       "url": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-159-5040068",
+       "data": "2026-11-19",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "S&P 500 sobe 0,65% em 30/11 e fecha em 7.344,73 pontos",
+     "resumo": "A bolsa americana subiu no último pregão de novembro, e o Nasdaq avançou 1,45%. Mesmo assim, o S&P 500 fechou o mês com queda de 3,1%.",
+     "data": "2026-11-30",
+     "status": "fato confirmado",
+     "regiao": "América do Norte",
+     "paises": [
+      "EUA"
+     ],
+     "mexe_em": [
+      "bolsa"
+     ],
+     "direcao": "alivia",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "CNBC",
+       "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+       "data": "2026-11-30",
+       "confiavel": true
+      }
+     ],
+     "fonte_de_primeira_linha": true
+    },
+    {
+     "titulo": "Bolsa de Toronto sobe 1,2% em 27/11 com alta de ouro e cobre",
+     "resumo": "O S&P/TSX fechou em 34.840 pontos, puxado pelas ações de mineração. Segue abaixo do recorde de 37.069 pontos, de agosto.",
+     "data": "2026-11-27",
+     "status": "fato confirmado",
+     "regiao": "América do Norte",
+     "paises": [
+      "Canadá"
+     ],
+     "mexe_em": [
+      "bolsa"
+     ],
+     "direcao": "alivia",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "Investing.com (Reuters)",
+       "url": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-120-5053880",
+       "data": "2026-11-27",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Trading Economics",
+       "url": "https://tradingeconomics.com/canada/stock-market",
+       "data": "2026-11-30",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    }
+   ],
+   "observar": [
+    {
+     "data": "2026-12",
+     "evento": "Decisões de juros do Banco do Canadá e do Fed (banco central dos EUA) em dezembro",
+     "por_que_importa": "Juros mais altos nos EUA do que no Canadá pesam sobre o dólar canadense. Analistas citam essa diferença como um dos motivos da queda da moeda.",
+     "url": "https://www.theglobeandmail.com/business/article-loonie-testing-two-year-lows-against-us-dollar/"
+    },
+    {
+     "data": "2026-12",
+     "evento": "Ações de tecnologia e inteligência artificial nas bolsas dos EUA e do Canadá",
+     "por_que_importa": "A queda do setor em novembro foi o principal motor das oscilações. A recuperação da última semana ainda precisa se confirmar.",
+     "url": ""
+    }
+   ],
+   "descartados": [
+    {
+     "onde": "Dólar canadense cai abaixo de 70 centavos de dólar americano",
+     "motivo": "data fora da janela (2026-11-19)"
+    }
+   ]
+  },
+  "América Latina": {
+   "resumo": "O termômetro da América Latina subiu de 48 para 57 (Alerta) porque as moedas perderam valor frente ao dólar em quase toda a região. Chile (90) e Colômbia (75) pesam mais, e o Brasil está em 73. O dólar mais forte no mundo aparece como pano de fundo, mas as notícias só explicam bem Chile, México e Brasil.",
+   "paises": {
+    "México": "O termômetro foi de 44 para 54 por causa da moeda. O peso mexicano perdeu 10,7% em 3 meses, algo mais tenso que em 95% dos meses da história do país. Em 26/11, o peso fechou o sétimo dia seguido de queda e chegou ao pior nível desde abril de 2025. A bolsa segura o nível: o índice IPC está só 0,1% abaixo do topo de 12 meses, mais calmo que em 92% dos meses.",
+    "Brasil": "Está em 73 (Tensão), contra 60 no mês anterior. Os três sinais estão acima do normal: o real perdeu 9,9% em 3 meses, o Ibovespa está 14,7% abaixo do topo de 12 meses e a bolsa oscila cerca de 1,8% por dia. Na semana até 27/11, porém, o dólar caiu 7,07% e o Ibovespa subiu 6,13%. As notícias não mostram uma causa única para a queda dos três meses anteriores.",
+    "Argentina": "Subiu de 36 para 52. Só o sinal da moeda está nos dados: o peso argentino perdeu 4,2% em 3 meses, em nível comum para o histórico do país. As notícias da semana não mostram uma causa única para essa alta do termômetro.",
+    "Chile": "É o país mais tenso da região: 90 (Crise), contra 67 no mês anterior. O peso chileno perdeu 8,4% em 3 meses, mais tenso que em 90% dos meses. O dólar fechou a 1.038 pesos em 25/11 e chegou ao maior nível desde julho de 2022 em 26/11. A presidente do Banco Central, Rosanna Costa, ligou o movimento à queda do cobre, ao dólar mais forte no mundo e à economia local mais fraca. Ela descartou, por ora, intervir no câmbio.",
+    "Colômbia": "Saltou de 33 para 75 (Tensão). O peso colombiano perdeu 6,4% em 3 meses, mais tenso que em 75% dos meses. As notícias da semana não mostram uma causa única para o salto. O dólar forte no mundo, que também atinge Chile e México, é um canal possível, mas não há fonte que confirme esse elo para a Colômbia.",
+    "Peru": "Subiu de 28 para 42, no limite inferior do Alerta. O sol, a moeda do Peru, perdeu só 1,4% em 3 meses. É uma perda pequena perto de Chile e México. As notícias da semana não mostram uma causa única para a alta.",
+    "Paraguai": "Caiu de 84 para 53, saindo da faixa de Crise. O guarani perdeu 3,0% em 3 meses, bem menos que antes. As notícias da semana não mostram uma causa única para esse alívio.",
+    "Uruguai": "É o país mais calmo da região: 21 (Atenção), contra 34 no mês anterior. O peso uruguaio ganhou 1,0% contra o dólar em 3 meses, ao contrário da maioria dos vizinhos. As notícias da semana não apontam um fato que explique essa calma. O que o termômetro mostra é uma moeda estável."
+   },
+   "noticias": [
+    {
+     "titulo": "Dólar cai 7,07% na semana e Ibovespa sobe 6,13%; em 30/11 o dólar volta a R$ 5,57",
+     "resumo": "Na semana encerrada em 27/11, o dólar acumulou queda de 7,07% e o Ibovespa subiu 6,13%. Em 30/11, o dólar subiu e o Ibovespa chegou perto de 178 mil pontos.",
+     "data": "2026-11-27",
+     "status": "fato confirmado",
+     "regiao": "América Latina",
+     "paises": [
+      "Brasil"
+     ],
+     "mexe_em": [
+      "moeda",
+      "bolsa"
+     ],
+     "direcao": "alivia",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "Portal do Agronegócio",
+       "url": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-hoje-sobe-a-r-5-56-apos-cair-7-na-semana-e-ibovespa-supera-177-mil-pontos",
+       "data": "2026-11-30",
+       "confiavel": false
+      },
+      {
+       "veiculo": "InfoMoney",
+       "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30112026/",
+       "data": "2026-11-30",
+       "confiavel": true
+      }
+     ],
+     "fonte_de_primeira_linha": true
+    },
+    {
+     "titulo": "Peso mexicano soma sete quedas seguidas e fecha no pior nível desde abril de 2025",
+     "resumo": "Em 26/11, o peso mexicano chegou a 19,72 por dólar, o pior nível desde 16/04/2025. Em 27/11, a sequência foi interrompida, com alta de 0,22%.",
+     "data": "2026-11-26",
+     "status": "fato confirmado",
+     "regiao": "América Latina",
+     "paises": [
+      "México"
+     ],
+     "mexe_em": [
+      "moeda"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "El CEO",
+       "url": "https://elceo.com/mercados/tipo-de-cambio-peso-dolar-hoy-26-de-noviembre-de-2026-2/",
+       "data": "2026-11-26",
+       "confiavel": false
+      },
+      {
+       "veiculo": "El CEO",
+       "url": "https://elceo.com/mercados/tipo-de-cambio-peso-dolar-hoy-27-de-noviembre-de-2026/",
+       "data": "2026-11-27",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Dólar chega a 1.038 pesos no Chile e Banco Central descarta intervir por ora",
+     "resumo": "O dólar fechou a 1.038 pesos chilenos em 25/11, e o peso foi a quarta moeda que mais perdeu valor no mundo no dia. A presidente do Banco Central, Rosanna Costa, disse que não vai intervir no câmbio por ora.",
+     "data": "2026-11-25",
+     "status": "fato confirmado",
+     "regiao": "América Latina",
+     "paises": [
+      "Chile"
+     ],
+     "mexe_em": [
+      "moeda",
+      "juros"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "BioBioChile",
+       "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/26/peso-chileno-fue-el-cuarto-mas-devaluado-por-alza-del-dolar-y-banco-central-descarta-intervenir.shtml",
+       "data": "2026-11-26",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Los Andes",
+       "url": "https://www.losandes.com.ar/mundo/preocupacion-chile-el-dolar-no-subir-y-se-deprecia-el-peso-habra-intervencion-el-mercado-n6015676",
+       "data": "2026-11-25",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Dólar forte no mundo: índice DXY sobe a 104,3, perto do maior nível desde março de 2025",
+     "resumo": "Em 30/11, o índice DXY, que mede o dólar contra seis moedas, subiu 0,30% e chegou a 104,3 pontos. Segundo o Bloomberg Línea, uma onda de perdas de valor atinge as moedas da América Latina em 2026.",
+     "data": "2026-11-30",
+     "status": "fato confirmado",
+     "regiao": "América Latina",
+     "paises": [
+      "México",
+      "Brasil",
+      "Chile"
+     ],
+     "mexe_em": [
+      "moeda"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "Portal do Agronegócio",
+       "url": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-hoje-sobe-a-r-5-56-apos-cair-7-na-semana-e-ibovespa-supera-177-mil-pontos",
+       "data": "2026-11-30",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Bloomberg Línea",
+       "url": "https://www.bloomberglinea.com/latinoamerica/chile/por-que-esta-subiendo-el-precio-del-dolar-en-chile-las-razones-de-la-caida-del-peso-segun-scotiabank/",
+       "data": "2026-11-26",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Análise vê decisão de juros do Chile em dezembro como possível freio ou reforço da queda do peso",
+     "resumo": "A XTB diz que, se o Banco Central do Chile mantiver os juros em 4,50%, a saída de operações de carry trade pode continuar. Uma alta para 4,75% poderia frear a queda do peso. É um cenário de analista, não uma decisão.",
+     "data": "2026-11-25",
+     "status": "hipótese ou cenário",
+     "regiao": "América Latina",
+     "paises": [
+      "Chile",
+      "México"
+     ],
+     "mexe_em": [
+      "juros",
+      "moeda"
+     ],
+     "direcao": "incerto",
+     "relevancia": 2,
+     "fontes": [
+      {
+       "veiculo": "XTB",
+       "url": "https://www.xtb.com/lat/analisis-y-noticias/analisis-de-mercado/dolar-al-alza-en-mexico-y-chile-hasta-donde-puede-llegar",
+       "data": "2026-11-25",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    }
+   ],
+   "observar": [
+    {
+     "data": "2026-12-01",
+     "evento": "Dólar no Chile e no México perto das máximas recentes",
+     "por_que_importa": "O dólar a 1.038 pesos no Chile e perto de 19,70 pesos no México mostra se a pressão sobre as moedas continua ou perde força.",
+     "url": "https://www.milenio.com/negocios/precio-del-dolar-hoy-30-noviembre-2026-a-cuanto-cotiza-en-vivo-atm"
+    }
+   ],
+   "descartados": [
+    {
+     "onde": "Banxico corta juros para 6,25% e operações de carry trade com o peso perdem atrativo",
+     "motivo": "data fora da janela (2026-11-05)"
+    }
+   ]
+  },
+  "Europa": {
+   "resumo": "A Europa está em 53 (Alerta), acima dos 44 do mês anterior. Pesaram a queda forte das bolsas na semana até 20/11, ligada à venda de ações ligadas à inteligência artificial, e o euro mais fraco: perdeu 4,8% contra o dólar em 3 meses. Na última semana as bolsas recuperaram parte das perdas, mas ainda oscilam mais que o normal.",
+   "paises": {
+    "Alemanha": "A Alemanha está em 67 (Tensão), a nota mais alta da região junto com a Itália. O DAX, índice das maiores empresas do país, caiu 7,29% na semana até 20/11, a pior desde março de 2025, e voltou a subir 2,6% na semana seguinte. Hoje está 5,2% abaixo do topo de 12 meses e oscila cerca de 1,4% por dia, mais que em 75% dos meses. O euro, que perdeu 4,8% contra o dólar em 3 meses, também pesa: está mais tenso que em 76% dos meses.",
+    "França": "A França está em 59 (Alerta). O CAC 40 caiu 5,27% na semana até 20/11 e subiu na semana seguinte, mas segue 6,6% abaixo do topo de 12 meses. A oscilação diária, de cerca de 1,0%, é a mais moderada entre os grandes países do euro. O euro mais fraco (menos 4,8% contra o dólar) é o sinal mais pesado.",
+    "Reino Unido": "O Reino Unido está em 50 (Alerta), bem acima dos 26 do mês anterior. O FTSE 100 caiu 5,1% na semana até 20/11 e subiu 3,4% na seguinte, o que explica a oscilação maior da bolsa. Ele está só 2,0% abaixo do topo de 12 meses. A libra esterlina perdeu 2,2% contra o dólar em 3 meses, mas as notícias não mostram uma causa única para isso.",
+    "Itália": "A Itália está em 67 (Tensão). O FTSE MIB caiu 6,08% na semana até 20/11 e subiu 1,89% em 27/11, fechando em 49.275,60. Está 8,2% abaixo do topo de 12 meses, a maior distância entre os países do euro, e oscila cerca de 1,4% por dia. O euro mais fraco (menos 4,8% contra o dólar) soma pontos ao termômetro.",
+    "Espanha": "A Espanha está em 62 (Tensão). A bolsa, o IBEX 35, caiu 5,73% na semana até 20/11 e oscila cerca de 1,4% por dia. A eleição de 29/11 deu mais cadeiras ao Partido Popular, que precisa de aliados para governar. Em 30/11 os bancos subiram na bolsa com a perspectiva de impostos menores. O euro mais fraco (menos 4,8% contra o dólar) pesa.",
+    "Portugal": "Portugal está em 50 (Alerta). A bolsa quase não pesa: o PSI está só 1,7% abaixo do topo de 12 meses. O sinal mais forte é o euro, que perdeu 4,8% contra o dólar em 3 meses e está mais tenso que em 76% dos meses. As notícias não mostram um fato específico de Portugal; o termômetro acompanha o movimento europeu.",
+    "Suíça": "A Suíça está em 49 (Alerta), acima dos 30 do mês anterior. O SMI está 2,2% abaixo do topo de 12 meses e oscila cerca de 0,9% por dia, a menor oscilação da região. O franco suíço perdeu 3,0% contra o dólar em 3 meses. As notícias não mostram uma causa única para essa queda; o euro e a libra também perderam valor contra o dólar no período.",
+    "Rússia": "A Rússia está em 21 (Atenção), muito abaixo dos 71 do mês anterior. Hoje só a moeda entra na conta: o rublo ganhou 1,1% contra o dólar em 3 meses, uma variação pequena. As notícias não mostram uma causa única para a queda do termômetro; a calma vem de um rublo que se mexeu pouco e subiu um pouco."
+   },
+   "noticias": [
+    {
+     "titulo": "Bolsas europeias têm a pior semana desde março; DAX cai 7,29%",
+     "resumo": "Na semana até 20/11, o DAX caiu 7,29%, o FTSE MIB 6,08%, o IBEX 35 5,73% e o CAC 40 5,27%. O FTSE 100 do Reino Unido perdeu mais de 5%. A venda de ações ligadas à inteligência artificial puxou as quedas.",
+     "data": "2026-11-20",
+     "status": "fato confirmado",
+     "regiao": "Europa",
+     "paises": [
+      "Alemanha",
+      "França",
+      "Reino Unido",
+      "Itália",
+      "Espanha"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "InvestingLive",
+       "url": "https://investinglive.com/news/european-stocks-end-a-bruising-week-german-dax-falls-7-29/",
+       "data": "2026-11-20",
+       "confiavel": false
+      },
+      {
+       "veiculo": "CEO Economy (dados Reuters/MLQ.ai)",
+       "url": "https://ceoeconomy.com/article/european-stocks-rebound-week-stoxx-600-dax-ftse-ecb-hike",
+       "data": "2026-11-27",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Euro cai a 1,0887 dólar; Lagarde diz que juros mais altos vão frear o crescimento",
+     "resumo": "A presidente do Banco Central Europeu, Christine Lagarde, disse que o custo maior do crédito vai pesar no crescimento. O euro recuou cerca de 0,4% e foi a 1,0887 dólar em 30/11.",
+     "data": "2026-11-30",
+     "status": "ameaça ou declaração",
+     "regiao": "Europa",
+     "paises": [
+      "Alemanha",
+      "França",
+      "Itália",
+      "Espanha",
+      "Portugal"
+     ],
+     "mexe_em": [
+      "moeda",
+      "juros"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "FinScans",
+       "url": "https://finscans.com/news/2026/11/30/eurusd-slips-to-10887-as-lagarde-signals-measured-ecb",
+       "data": "2026-11-30",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Banco Central Europeu (taxas de referência)",
+       "url": "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf",
+       "data": "2026-11-27",
+       "confiavel": true
+      }
+     ],
+     "fonte_de_primeira_linha": true
+    },
+    {
+     "titulo": "Bolsas da Europa sobem quase 3% na semana e recuperam parte das perdas",
+     "resumo": "O índice STOXX 600 fechou em 643,85 pontos em 27/11, com alta de cerca de 3% na semana, a maior desde meados de maio. Ainda assim, deve fechar novembro em queda.",
+     "data": "2026-11-27",
+     "status": "fato confirmado",
+     "regiao": "Europa",
+     "paises": [
+      "Alemanha",
+      "França",
+      "Reino Unido",
+      "Itália",
+      "Espanha"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce"
+     ],
+     "direcao": "alivia",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "Business Recorder (Reuters)",
+       "url": "https://www.brecorder.com/news/40451347/european-shares-log-strong-weekly-gains-markets-await-spanish-election",
+       "data": "2026-11-27",
+       "confiavel": false
+      },
+      {
+       "veiculo": "MLQ.ai",
+       "url": "https://mlq.ai/news/european-stocks-close-up-11-as-chipmakers-and-miners-extend-rebound/",
+       "data": "2026-11-27",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Inflação da Alemanha cai a 2,6% em novembro, abaixo do previsto",
+     "resumo": "Segundo dados preliminares do instituto de estatística alemão, a inflação anual foi de 2,6% em novembro, contra 2,8% em outubro. O resultado ficou abaixo do que analistas esperavam.",
+     "data": "2026-11-30",
+     "status": "fato confirmado",
+     "regiao": "Europa",
+     "paises": [
+      "Alemanha"
+     ],
+     "mexe_em": [
+      "juros"
+     ],
+     "direcao": "alivia",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "Finimize (dados do Destatis)",
+       "url": "https://finimize.com/content/dax-dips-as-germanys-inflation-cools-and-spain-shifts-right",
+       "data": "2026-11-30",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Eleição na Espanha dá mais cadeiras ao Partido Popular, que precisa de aliados",
+     "resumo": "O Partido Popular teve mais cadeiras em 29/11, mas precisa de parceiros para governar. Em 30/11 os bancos espanhóis subiram, com a perspectiva de impostos menores.",
+     "data": "2026-11-29",
+     "status": "fato confirmado",
+     "regiao": "Europa",
+     "paises": [
+      "Espanha"
+     ],
+     "mexe_em": [
+      "bolsa"
+     ],
+     "direcao": "incerto",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "Finimize",
+       "url": "https://finimize.com/content/dax-dips-as-germanys-inflation-cools-and-spain-shifts-right",
+       "data": "2026-11-30",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Trading Economics",
+       "url": "https://tradingeconomics.com/euro-area/stock-market/news/605396",
+       "data": "2026-11-30",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Dados dos EUA reforçam apostas em juros mais altos lá",
+     "resumo": "A inflação americana subiu de novo e a economia cresceu mais que o esperado, o que reforçou apostas em alta de juros nos EUA. Esse pode ser um canal para o dólar mais forte contra o euro, mas as fontes não confirmam a ligação direta.",
+     "data": "2026-11-27",
+     "status": "hipótese ou cenário",
+     "regiao": "Europa",
+     "paises": [
+      "Alemanha",
+      "França",
+      "Reino Unido",
+      "Itália",
+      "Espanha",
+      "Portugal",
+      "Suíça"
+     ],
+     "mexe_em": [
+      "moeda",
+      "juros"
+     ],
+     "direcao": "incerto",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "Business Recorder (Reuters)",
+       "url": "https://www.brecorder.com/news/40451347/european-shares-log-strong-weekly-gains-markets-await-spanish-election",
+       "data": "2026-11-27",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    }
+   ],
+   "observar": [],
+   "descartados": []
+  },
+  "Oriente Médio": {
+   "resumo": "O Oriente Médio sobe a 74 (Tensão, era 71), puxado por Israel, que foi de 59 para 85. O shekel, a moeda de Israel, caiu mais de 8% desde a eleição de 27/10, com medo de impasse político. A Arábia Saudita alivia (de 67 para 54). Turquia e Egito ficam quase onde estavam.",
+   "paises": {
+    "Turquia": "A Turquia está em Tensão, com 68 (era 69). O BIST 100, índice da bolsa de Istambul, está 27,5% abaixo do topo de 12 meses, mais tenso que em 87% dos meses da história. A lira turca perdeu 5,2% contra o dólar em 3 meses. As notícias da semana não mostram uma causa única para essas quedas. Nos últimos dias, o índice subiu 2,18% na sexta (27/11) e recuou 0,29% na segunda (30/11).",
+    "Israel": "Israel está em Crise, com 85 (era 59). O sinal mais forte é o do shekel, a moeda de Israel: perdeu 8,1% contra o dólar em 3 meses, mais tenso que em 97% dos meses. A imprensa israelense liga a queda ao medo de que o impasse para formar governo após a eleição de 27/10 atrase decisões do orçamento. A bolsa de Tel Aviv, o TA-125, está 12,8% abaixo do topo de 12 meses e oscila cerca de 1,6% por dia.",
+    "Egito": "O Egito segue em Crise, com 89 (igual ao mês anterior). O termômetro do país hoje usa só a moeda: a libra egípcia perdeu 7,7% contra o dólar em 3 meses, mais tenso que em 89% dos meses. Em novembro, o dólar caiu até 53,38 libras (13/11) e voltou a subir, para cerca de 54,8 libras em 29/11. As notícias da semana não mostram uma causa única para essa fraqueza.",
+    "Arábia Saudita": "A Arábia Saudita está em Alerta, com 54 (era 67). O índice MSCI Arábia Saudita está 12,8% abaixo do topo de 12 meses, mais tenso que em 72% dos meses. As oscilações diárias são de cerca de 0,9%, um nível mais calmo que na maior parte da história do país. As notícias da semana não mostram uma causa única para a queda de 67 para 54."
+   },
+   "noticias": [
+    {
+     "titulo": "Shekel cai mais de 8% desde a eleição de 27/10, com medo de impasse político",
+     "resumo": "O shekel, a moeda de Israel, perdeu mais de 8% contra o dólar desde a véspera da eleição de 27/10. Foi a 3ª pior queda entre 31 moedas, e investidores temem coalizão travada, nova eleição e atraso em decisões do orçamento.",
+     "data": "2026-11-23",
+     "status": "fato confirmado",
+     "regiao": "Oriente Médio",
+     "paises": [
+      "Israel"
+     ],
+     "mexe_em": [
+      "moeda",
+      "bolsa"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/shekel-is-worlds-3rd-worst-performer-as-investors-fret-over-israels-political-paralysis/",
+       "data": "2026-11-23",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Shekel fecha perto de 3,34 por dólar, o mais fraco desde setembro de 2025",
+     "resumo": "Na semana anterior, o shekel perdeu 4,5% contra o dólar e fechou perto de 3,34 shekels por dólar, o pior fechamento desde setembro de 2025.",
+     "data": "2026-11-23",
+     "status": "fato confirmado",
+     "regiao": "Oriente Médio",
+     "paises": [
+      "Israel"
+     ],
+     "mexe_em": [
+      "moeda",
+      "sobe e desce"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/shekel-is-worlds-3rd-worst-performer-as-investors-fret-over-israels-political-paralysis/",
+       "data": "2026-11-23",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Bolsa de Istambul sobe 2,18% na sexta e cai 0,29% na segunda",
+     "resumo": "O BIST 100 fechou a sexta (27/11) em 10.977,01 pontos, alta de 2,18%. Na segunda (30/11), fechou em 10.944,88 pontos, queda de 0,29%.",
+     "data": "2026-11-30",
+     "status": "fato confirmado",
+     "regiao": "Oriente Médio",
+     "paises": [
+      "Turquia"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce"
+     ],
+     "direcao": "incerto",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "Bigpara (Hürriyet)",
+       "url": "https://bigpara.hurriyet.com.tr/haberler/borsa-istanbul-haberleri/borsa-istanbul-yukseliste_ID102296475/",
+       "data": "2026-11-27",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Habertürk",
+       "url": "https://haberturk.com/ekonomi/borsa-gunu-dususle-tamamladi-3931304",
+       "data": "2026-11-30",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Libra egípcia volta a perder valor: dólar sobe de 53,38 para cerca de 54,8 libras",
+     "resumo": "O dólar custava 53,38 libras egípcias no Banco Central do Egito em 13/11, depois de cair 2,63 libras nos primeiros 12 dias do mês. Em 29/11, o Banco Central cotava 54,77 libras para compra.",
+     "data": "2026-11-29",
+     "status": "fato confirmado",
+     "regiao": "Oriente Médio",
+     "paises": [
+      "Egito"
+     ],
+     "mexe_em": [
+      "moeda"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "See News (dados do Banco Central do Egito)",
+       "url": "https://see.news/egyptian-pound-strengthens-by-egp-263-against-dollar-in-two-weeks",
+       "data": "2026-11-13",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Newsminimalist (Youm7)",
+       "url": "https://newsminimalist.com/articles/dollar-stable-at-5475-pounds-in-credit-agricole-5477-at-major-egyptian-banks-981dab4b",
+       "data": "2026-11-29",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Bolsa de Tel Aviv cai 4,7% no mês, mas ainda sobe 2,4% no ano",
+     "resumo": "O TA-125, principal índice de Tel Aviv, caiu 4,7% em novembro até a data da reportagem. Desde o começo de 2026, ainda tem alta de 2,4%.",
+     "data": "2026-11-23",
+     "status": "fato confirmado",
+     "regiao": "Oriente Médio",
+     "paises": [
+      "Israel"
+     ],
+     "mexe_em": [
+      "bolsa"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/shekel-is-worlds-3rd-worst-performer-as-investors-fret-over-israels-political-paralysis/",
+       "data": "2026-11-23",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Libra egípcia fica estável na segunda (30/11), com dólar perto de 54,5 libras",
+     "resumo": "No fechamento de 30/11, o dólar teve média de 54,43 libras para compra e 54,53 para venda em seis bancos egípcios, com oscilação estreita.",
+     "data": "2026-11-30",
+     "status": "fato confirmado",
+     "regiao": "Oriente Médio",
+     "paises": [
+      "Egito"
+     ],
+     "mexe_em": [
+      "moeda"
+     ],
+     "direcao": "alivia",
+     "relevancia": 2,
+     "fontes": [
+      {
+       "veiculo": "Amwal Al Ghad English",
+       "url": "https://en.amwalalghad.com/egyptian-pound-at-54-43-54-53-against-dollar-at-mondays-close-30-nov-2026/",
+       "data": "2026-11-30",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Analistas veem como quase certa alta dos juros nos EUA em dezembro",
+     "resumo": "Segundo analistas citados pela imprensa turca, o mercado trata como certa uma alta de 0,25 ponto percentual nos juros do Fed, o banco central dos EUA, na reunião de dezembro. Isso veio depois de dados de crescimento e de inflação mais fortes que o esperado.",
+     "data": "2026-11-27",
+     "status": "hipótese ou cenário",
+     "regiao": "Oriente Médio",
+     "paises": [
+      "Turquia"
+     ],
+     "mexe_em": [
+      "juros",
+      "moeda"
+     ],
+     "direcao": "incerto",
+     "relevancia": 2,
+     "fontes": [
+      {
+       "veiculo": "Bigpara (Hürriyet)",
+       "url": "https://bigpara.hurriyet.com.tr/haberler/borsa-istanbul-haberleri/borsa-istanbul-yukseliste_ID102296475/",
+       "data": "2026-11-27",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    }
+   ],
+   "observar": [],
+   "descartados": []
+  },
+  "África": {
+   "resumo": "O termômetro da África está em 51 (Alerta), abaixo dos 55 do mês anterior. Dois países pesam: a África do Sul (84, Crise) e o Marrocos (91, Crise). A Nigéria (17) e o Quênia (12) estão em Calmaria, com a moeda quase estável contra o dólar.",
+   "paises": {
+    "África do Sul": "O termômetro subiu de 57 para 84 (Crise). A bolsa de Joanesburgo (JSE All Share) está 15,3% abaixo do topo de 12 meses, pior que em 97% dos meses da história do país. As oscilações diárias, de cerca de 1,6%, são maiores que em 96% dos meses. O rand, a moeda sul-africana, perdeu 4,8% contra o dólar em 3 meses, o que pesa menos (mais tenso que em 60% dos meses). As notícias dos últimos 7 dias não mostram uma causa única para a queda da bolsa e para a alta das oscilações.",
+    "Nigéria": "O termômetro caiu de 67 para 17 (Calmaria). O único sinal é a moeda: a naira, a moeda da Nigéria, ganhou 0,4% contra o dólar em 3 meses. Na semana até 27/11, a naira subiu cerca de 1,8% no câmbio oficial, com mais dólares vendidos pelo Banco Central e mais entrada de capital estrangeiro. Antes disso, a naira teve a pior cotação oficial desde março (27₦1.397 por dólar em 25/11), então a calma ainda é recente.",
+    "Quênia": "O termômetro está em 12 (Calmaria), contra 14 no mês anterior. O xelim queniano perdeu só 0,2% contra o dólar em 3 meses, uma variação pequena para o histórico do país. As notícias dos últimos dias não mostram um fato específico que explique essa calma nem um risco novo para a moeda.",
+    "Marrocos": "O termômetro subiu de 83 para 91 (Crise), só pelo sinal da moeda. O dirham, a moeda do Marrocos, perdeu 6,1% contra o dólar em 3 meses, mais do que na maioria dos meses da história do país (mais tenso que 91% deles). Entre 12 e 17/11, o dirham caiu 1,7% contra o dólar e 0,6% contra o euro, segundo o Banco Central do Marrocos. O valor do dirham segue uma cesta de 60% euro e 40% dólar, e as reservas do país estão 18,4% maiores que um ano atrás."
+   },
+   "noticias": [
+    {
+     "titulo": "Naira sobe 1,8% na semana com mais dólares vendidos pelo Banco Central da Nigéria",
+     "resumo": "A naira fechou a semana em ₦1.367,45 por dólar em 27/11. O Banco Central vendeu cerca de US$ 1,4 bilhão na semana e entrou mais capital estrangeiro.",
+     "data": "2026-11-27",
+     "status": "fato confirmado",
+     "regiao": "África",
+     "paises": [
+      "Nigéria"
+     ],
+     "mexe_em": [
+      "moeda"
+     ],
+     "direcao": "alivia",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "QNC News (dados do CBN)",
+       "url": "https://qncnews.com/2026/11/28/naira-rallies-1-8-per-cent-in-the-week-to-1367-45-per-dollar-as-central-bank-dollar-sales-ease-supply-pressure/",
+       "data": "2026-11-28",
+       "confiavel": false
+      },
+      {
+       "veiculo": "PM News Nigeria",
+       "url": "https://pmnewsnigeria.com/2026/11/28/naira-rebounds-to-n1376-as-cbn-steps-up-dollar-interventions/",
+       "data": "2026-11-28",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Reservas externas da Nigéria recuam para US$ 53,99 bilhões",
+     "resumo": "As reservas brutas em moeda estrangeira caíram para US$ 53,99 bilhões na semana até 27/11. Ao mesmo tempo, o governador do Banco Central disse que as remessas de nigerianos no exterior chegaram a US$ 1 bilhão por mês.",
+     "data": "2026-11-27",
+     "status": "fato confirmado",
+     "regiao": "África",
+     "paises": [
+      "Nigéria"
+     ],
+     "mexe_em": [
+      "moeda"
+     ],
+     "direcao": "incerto",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "QNC News (dados do CBN)",
+       "url": "https://qncnews.com/2026/11/28/naira-rallies-1-8-per-cent-in-the-week-to-1367-45-per-dollar-as-central-bank-dollar-sales-ease-supply-pressure/",
+       "data": "2026-11-28",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Pen Agency News",
+       "url": "https://www.penagencynews.com/naira-gains-naira20-to-naira1367-as-cbn-says-remittances-hit-dollar1bn-a-month/",
+       "data": "2026-11-28",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Naira chega à pior cotação oficial desde março antes de reagir",
+     "resumo": "A naira fechou em ₦1.397 por dólar em 25/11, a pior cotação desde março. No dia seguinte, ganhou ₦19, o maior avanço diário em mais de três meses. No câmbio paralelo, chegou a cerca de ₦1.470 em 19/11, o pior nível desde janeiro.",
+     "data": "2026-11-25",
+     "status": "fato confirmado",
+     "regiao": "África",
+     "paises": [
+      "Nigéria"
+     ],
+     "mexe_em": [
+      "moeda"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "The City Celeb (dados do mercado de câmbio)",
+       "url": "https://thecityceleb.com/business/aboki-naira-to-dollar-black-market-exchange-rate-today-29th-november-2026",
+       "data": "2026-11-29",
+       "confiavel": false
+      },
+      {
+       "veiculo": "The City Celeb",
+       "url": "https://thecityceleb.com/business/aboki-naira-to-dollar-black-market-exchange-rate-today-28th-november-2026",
+       "data": "2026-11-28",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    }
+   ],
+   "observar": [],
+   "descartados": [
+    {
+     "onde": "Dirham marroquino cai 1,7% contra o dólar entre 12 e 17 de novembro",
+     "motivo": "data fora da janela (2026-11-17)"
+    },
+    {
+     "onde": "Reservas do Marrocos somam 512 bilhões de dirhams, 18,4% a mais que há um ano",
+     "motivo": "data fora da janela (2026-11-13)"
+    }
+   ]
+  },
+  "Ásia e Pacífico": {
+   "resumo": "A região está em Tensão (67, contra 58 no mês anterior). O fator mais claro é a queda forte das ações de chips e tecnologia, por dúvidas sobre os investimentos em inteligência artificial. Ela atingiu Taiwan e Coreia do Sul. Em 30/11 as bolsas subiram, mas o mês de oscilações grandes ainda pesa nos termômetros.",
+   "paises": {
+    "Japão": "Alerta (59, contra 69 no mês anterior). O Nikkei 225 está 18,9% abaixo do topo de 12 meses. A bolsa oscila cerca de 2,6% por dia, mais do que em 96% dos meses do país. A moeda segura o termômetro: o iene perdeu só 0,1% contra o dólar em 3 meses. Em 30/11 o Nikkei subiu 2,32%, para 60.070,75 pontos, com a volta das ações de chips.",
+    "China": "Alerta (59, contra 51 no mês anterior). O Xangai Composto está 15,0% abaixo do topo de 12 meses. A oscilação diária, de 1,2%, e a moeda estão em nível médio: o yuan ganhou 1,0% contra o dólar em 3 meses. As notícias não mostram uma causa única para a alta do termômetro. Em 30/11 Xangai subiu 0,25% no pregão da manhã, para 3.615,54 pontos.",
+    "Hong Kong": "Tensão (72, contra 62 no mês anterior). O Hang Seng está 18,9% abaixo do topo de 12 meses, e a bolsa pesa mais que a oscilação diária de 1,4%. As notícias não mostram uma causa única para a alta do termômetro. A região toda sofreu com a queda das ações de tecnologia. Em 30/11 o índice subiu 0,14% no pregão da manhã, para 22.727 pontos.",
+    "Índia": "Alerta (51, contra 52 no mês anterior), no limite entre Alerta e Atenção. O Nifty 50 está só 2,7% abaixo do topo de 12 meses, e a rupia ganhou 1,8% contra o dólar em 3 meses. A bolsa quase não caiu, e isso sustenta o nível mais baixo da região. A oscilação diária (1,1%) é o sinal mais alto. As notícias não mostram uma causa única para ele. Os indicadores apontavam abertura em alta em 30/11.",
+    "Coreia do Sul": "Crise (89, contra 95 no mês anterior), mas o termômetro baixou. O Kospi está 46,1% abaixo do topo de 12 meses e oscila cerca de 3,7% por dia, mais do que em 97% dos meses do país. Ele depende muito de Samsung e SK hynix, e as duas caíram com as dúvidas sobre inteligência artificial. Em 27/11 o Kospi subiu 4,34%. Em 30/11 subiu 6,21%, para 5.221,17 pontos, com o governo ampliando o fundo de estabilização. O won, a moeda do país, ganhou 4,6% contra o dólar em 3 meses.",
+    "Austrália": "Tensão (68, contra 31 no mês anterior). A bolsa pesa pouco: o ASX 200 está 3,7% abaixo do topo de 12 meses. A moeda pesa mais: o dólar australiano perdeu 4,6% contra o dólar americano em 3 meses, mais do que em 71% dos meses da história do país. As notícias não mostram uma causa única para essa queda. Em 30/11 o ASX 200 subiu 1,13% no pregão da manhã, para 8.933,50 pontos.",
+    "Indonésia": "Tensão (61, contra 66 no mês anterior). O Jakarta Composite está 41,6% abaixo do topo de 12 meses, queda maior que em 95% dos meses do país. A moeda está calma: a rupia indonésia perdeu só 0,5% contra o dólar em 3 meses. As notícias não mostram uma causa única para a queda da bolsa.",
+    "Taiwan": "Crise (86, contra 44 no mês anterior), a maior alta da região. A bolsa oscila cerca de 4,0% por dia, mais do que em 100% dos meses do país. O Taiex caiu 6,03% em 16/11 e 4,80% em 25/11, com dúvidas sobre inteligência artificial e uma ameaça de tarifas de Donald Trump, o presidente dos EUA. Os investidores estrangeiros venderam ações, e o dólar taiwanês perdeu 2,7% contra o dólar em 3 meses. Em 30/11 o índice subiu 2,33% no pregão da manhã.",
+    "Singapura": "Alerta (57, contra 49 no mês anterior). O Straits Times está 13,9% abaixo do topo de 12 meses e oscila cerca de 1,0% por dia. A moeda está calma: o dólar de Singapura perdeu só 0,7% contra o dólar americano em 3 meses. As notícias não mostram uma causa única para a alta do termômetro. Em 30/11 o índice subiu 0,35%, para 5.012,56 pontos."
+   },
+   "noticias": [
+    {
+     "titulo": "Kospi sobe 6,21% e fecha em 5.221 pontos após fundo de estabilização ser ampliado",
+     "resumo": "A Comissão de Serviços Financeiros da Coreia do Sul fez reunião de emergência e decidiu começar a aportar dinheiro no fundo de estabilização do mercado, que será ampliado. Investidores estrangeiros compraram 2,88 trilhões de wons em ações.",
+     "data": "2026-11-30",
+     "status": "fato confirmado",
+     "regiao": "Ásia e Pacífico",
+     "paises": [
+      "Coreia do Sul"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce"
+     ],
+     "direcao": "alivia",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "Seoul Economic Daily",
+       "url": "https://en.sedaily.com/market/2026/11/30/foreign-investors-buy-28-trillion-won-kospi-jumps-6-percent",
+       "data": "2026-11-30",
+       "confiavel": false
+      },
+      {
+       "veiculo": "BigGo Finance",
+       "url": "https://finance.biggo.com/news/bd1d06bd-d212-4b4c-82ed-7ee354e71f9f",
+       "data": "2026-11-30",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Bolsas da Ásia sobem com a volta das ações de inteligência artificial e chips",
+     "resumo": "Em 30/11 o Nikkei subiu 1,3% no pregão da manhã, o Kospi 3,6% e o índice de Taiwan 2,3%. A alta seguiu a recuperação de Wall Street na semana anterior.",
+     "data": "2026-11-30",
+     "status": "fato confirmado",
+     "regiao": "Ásia e Pacífico",
+     "paises": [
+      "Japão",
+      "Coreia do Sul",
+      "Taiwan",
+      "Hong Kong",
+      "China",
+      "Austrália",
+      "Singapura"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce"
+     ],
+     "direcao": "alivia",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "AP",
+       "url": "https://sitkasentinel.com/stories/asian-markets-advance-following-last-weeks-rally-on-wall-street,189722",
+       "data": "2026-11-30",
+       "confiavel": false
+      },
+      {
+       "veiculo": "HDFC Sky",
+       "url": "https://hdfcsky.com/news/gift-nifty-signals-higher-open-for-sensex-nifty-on-monday-as-asia-rises-on-ai-rebound-november-30-2026",
+       "data": "2026-11-30",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Taiex cai 4,80% e fecha em 38.195 pontos com dúvidas sobre IA e ameaça de tarifa",
+     "resumo": "O índice de Taiwan chegou a perder 3.440 pontos de manhã, a segunda maior queda intradiária da história. Investidores estrangeiros lideraram as vendas.",
+     "data": "2026-11-25",
+     "status": "fato confirmado",
+     "regiao": "Ásia e Pacífico",
+     "paises": [
+      "Taiwan"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce",
+      "comércio"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "Asia Daily",
+       "url": "https://asiadaily.org/news/20508/",
+       "data": "2026-11-25",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Guerra dos EUA com o Irã, no 10º mês, segue agitando o mercado de energia",
+     "resumo": "A agência AP diz que a guerra dos EUA com o Irã e a guerra da Rússia na Ucrânia causaram turbulência nos mercados de energia neste ano. A AP não detalha o efeito em cada país.",
+     "data": "2026-11-30",
+     "status": "operação em curso",
+     "regiao": "Ásia e Pacífico",
+     "paises": [
+      "Japão",
+      "Coreia do Sul",
+      "Índia",
+      "China"
+     ],
+     "mexe_em": [
+      "energia"
+     ],
+     "direcao": "incerto",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "AP",
+       "url": "https://sitkasentinel.com/stories/asian-markets-advance-following-last-weeks-rally-on-wall-street,189722",
+       "data": "2026-11-30",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    }
+   ],
+   "observar": [
+    {
+     "data": "2026-11-30",
+     "evento": "Ampliação do fundo de estabilização do mercado de ações da Coreia do Sul",
+     "por_que_importa": "O governo sul-coreano começou a aportar dinheiro no fundo e vai aumentá-lo. O fundo é uma resposta direta às oscilações fortes do Kospi.",
+     "url": "https://finance.biggo.com/news/bd1d06bd-d212-4b4c-82ed-7ee354e71f9f"
+    }
+   ],
+   "descartados": [
+    {
+     "onde": "Dólar taiwanês chega à mínima em mais de 19 meses com saída de estrangeiros",
+     "motivo": "data fora da janela (2026-11-18)"
+    },
+    {
+     "onde": "Taiex despenca 6,03% em 16/11, a segunda maior queda em pontos da história",
+     "motivo": "data fora da janela (2026-11-16)"
+    }
+   ]
+  }
+ },
+ "modo": "claude (claude-sonnet-5-5)"
+}
