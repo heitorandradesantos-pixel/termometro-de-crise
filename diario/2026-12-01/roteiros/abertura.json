@@ -1,0 +1,202 @@
+{
+ "gancho": {
+  "formula": "Número + custo no bolso (reação do Heitor)",
+  "texto": "Cara, o petróleo subiu 2,71% hoje. Quem enche o tanque, presta atenção.",
+  "na_tela": "Petróleo ▲2,71% hoje",
+  "nota": {
+   "especifico": 2,
+   "tensao": 1,
+   "espectador": 2,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Número + custo no bolso (reação do Heitor)",
+   "texto": "Cara, o petróleo subiu 2,71% hoje. Quem enche o tanque, presta atenção.",
+   "na_tela": "Petróleo ▲2,71% hoje",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "Quanto o petróleo a US$ 90,34 pesa no seu tanque?",
+   "na_tela": "Petróleo a US$ 90,34",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  },
+  {
+   "formula": "Cena no meio",
+   "texto": "Dez e sete da manhã: a Bolsa abriu em alta e o dólar caiu.",
+   "na_tela": "10h07: Bolsa sobe, dólar cai",
+   "nota": {
+    "especifico": 2,
+    "tensao": 0,
+    "espectador": 0,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "Cara, o petróleo subiu 2,71% hoje. Quem enche o tanque, presta atenção.",
+  "Lá fora, as bolsas amanheceram em alta.",
+  "E aqui? A Bolsa abriu em alta de 0,21%.",
+  "O dólar recuou e tá em R$ 5,55.",
+  "Agora vem a parte que pesa no tanque.",
+  "O petróleo Brent, referência lá fora, tá a US$ 90,34.",
+  "É como na feira: o frete sobe, a banana pode subir.",
+  "Olha o preço na bomba nos próximos dias e compara com o de hoje.",
+  "Manda pra quem enche o tanque. Esse número eles vão querer ver.",
+  "Petróleo ou dólar: qual pesa mais no seu bolso? Comenta aí.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Cara, o petróleo subiu 2,71% hoje. Quem enche o tanque, presta atenção. Lá fora, as bolsas amanheceram em alta. E aqui? A Bolsa abriu em alta de 0,21%. O dólar recuou e tá em R$ 5,55. Agora vem a parte que pesa no tanque. O petróleo Brent, referência lá fora, tá a US$ 90,34. É como na feira: o frete sobe, a banana pode subir. Olha o preço na bomba nos próximos dias e compara com o de hoje. Manda pra quem enche o tanque. Esse número eles vão querer ver. Petróleo ou dólar: qual pesa mais no seu bolso? Comenta aí. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 109,
+ "segundos": 44,
+ "na_tela": [
+  {
+   "texto": "Petróleo ▲2,71% hoje",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Europa em alta · DAX ▲0,69%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "Ibovespa 178.727 pontos (▲0,21%) · 10h07",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 3,
+   "texto": "Dólar R$ 5,55 (▼0,27%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 5,
+   "texto": "Brent US$ 90,34 (▲2,71%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 7,
+   "texto": "Compare o preço na bomba",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 8,
+   "texto": "Fechamento 30/11: Brasil 73 · Mundo 63",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 4,
+ "busca": "Ibovespa e dólar hoje: petróleo sobe e pesa na gasolina?",
+ "legenda": "Ibovespa e dólar hoje (01/12): como o mundo amanheceu e como o Brasil abriu.\n\nLá fora, as bolsas amanheceram em alta. Aqui, às 10h07, o Ibovespa estava em 178.727 pontos (▲0,21%) e o dólar em R$ 5,55 (▼0,27%).\n\nO destaque da manhã é o petróleo: o Brent está a US$ 90,34, alta de 2,71%, segundo as cotações do Yahoo Finance. Quem enche o tanque pode ficar de olho no preço na bomba nos próximos dias e comparar com o de hoje.\n\nNo último fechamento (30/11), o Termômetro marcou Brasil em 73 e Mundo em 63.\n\nPetróleo ou dólar: qual pesa mais no seu bolso? Comenta aí.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#ibovespa #dolar #petroleo #economia #termometrodecrise",
+ "hashtags": [
+  "#ibovespa",
+  "#dolar",
+  "#petroleo",
+  "#economia",
+  "#termometrodecrise"
+ ],
+ "rua": {
+  "gancho": "Cara, o petróleo subiu 2,71% hoje. Quem enche o tanque, presta atenção.",
+  "topicos": [
+   "Lá fora as bolsas amanheceram em alta, segundo as cotações do Yahoo Finance.",
+   "A Bolsa abriu em alta de 0,21% e o dólar caiu pra R$ 5,55.",
+   "O petróleo Brent tá a US$ 90,34, alta de 2,71%, segundo o Yahoo Finance.",
+   "Olha o preço na bomba nos próximos dias e compara com o de hoje."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "É a abertura do dia, com vários números e um contexto a explicar, então pede a calma da bancada.",
+ "tipo": "abertura",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 6,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 1,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase \"Cara, o petróleo subiu 2,71% hoje. Quem enche o tanque, presta atenção.\" e o bloco seguinte: a fala empilha números (2,71%, 0,21%, R$ 5,55, US$ 90,34) e quebra o Teste do CLT de \"uma ideia e no máximo um número por fala\". Deixe na fala só o petróleo (\"subiu uns 3%\") e mande Ibovespa, dólar e o valor exato do Brent para o cartão da tela. Corte também as falas sobre a Bolsa e as bolsas lá fora, que não respondem à pergunta \"isso mexe no meu bolso?\".",
+   "Frase \"O petróleo Brent, referência lá fora, tá a US$ 90,34.\": \"Brent\" e \"referência\" ficam sem tradução, e o dólar a 5,55 não vira efeito no bolso. Reescreva na ordem direta, por exemplo: \"O petróleo que vale de base no mundo todo subiu. Ele serve de régua pro preço da gasolina\". Se quiser, ligue o dólar ao tema (\"petróleo é cotado em dólar\") apenas se isso estiver no material. Não invente quanto a gasolina vai subir.",
+   "Frases \"É como na feira: o frete sobe, a banana pode subir.\" e \"Olha o preço na bomba...\": a comparação da feira é boa, mas falta o passo calmo e a ressalva do melancólico. Antes de mandar olhar a bomba, diga que o preço na bomba não sobe na hora nem na mesma proporção e que ainda não se sabe se vai subir. Assim o aviso de \"quem enche o tanque, presta atenção\" tem saída e não vira alarme. A abertura também pode ganhar mais espanto do Heitor, sem aumentar o fato."
+  ],
+  "veredito": "A peça tem o gancho do tanque, a comparação da feira, o gatilho de comentário e o bordão certo, mas empilha números e termos de mercado na fala e não explica com calma o que o petróleo significa pro preço da gasolina."
+ },
+ "viral": {
+  "nota": 7,
+  "notas": {
+   "gancho": 2,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 1,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase: 'Lá fora, as bolsas amanheceram em alta. E aqui? A Bolsa abriu em alta de 0,21%. O dólar recuou e tá em R$ 5,55.' Entre o gancho do tanque e o petróleo vêm 3 números e 2 assuntos que não são o tanque, e quem queria o tanque pode sair. Reescrita: 'Cara, o petróleo subiu 2,71% hoje. Quem enche o tanque, presta atenção. O Brent, que é o preço de referência lá fora, tá a US$ 90,34. É esse preço que mexe no que você paga na bomba. Já a Bolsa abriu em alta e o dólar recuou pra R$ 5,55.' O gancho é pago em até 10 s e o dólar vira fecho rápido.",
+   "Frase: 'É como na feira: o frete sobe, a banana pode subir.' Ela fica no lugar da virada, que hoje é fraca porque o número mais forte (o petróleo) já foi dito no gancho. Reescrita, com gatilho no meio: 'Quem aqui enche o tanque toda semana? Comenta EU. Agora olha o preço na bomba nos próximos dias e compara com o de hoje.' Isso segura quem ia sair e dá um comentário fácil.",
+   "Frase: 'Manda pra quem enche o tanque. Esse número eles vão querer ver.' O pedido já tem situação concreta, mas 'esse número' não diz qual. Reescrita: 'Manda pra quem enche o tanque: o petróleo subiu 2,71% hoje e eles vão querer ver.' Assim o número que vale mostrar fica claro."
+  ],
+  "veredito": "O gancho é forte (número e tanque na primeira frase) e o fim puxa comentário, mas a Bolsa e o dólar no meio atrasam o pagamento e o envio fica sem um número claro para mostrar."
+ },
+ "apoios": [
+  {
+   "fala": 5,
+   "visual": "Vertical aerial shot, slow upward crane move over an offshore oil platform in open ocean at golden hour, flare glowing, waves rolling below, no people, no text, no logos",
+   "texto_da_fala": "O petróleo Brent, referência lá fora, tá a US$ 90,34.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical aerial shot, slow upward crane move over an offshore oil platform in open ocean at golden hour, flare glowing, waves rolling below, no people, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "Vertical shot, slow dolly-in along a busy open-air street market stall with crates of ripe bananas and fresh vegetables, a delivery truck being unloaded in the soft background, warm morning light, no people in focus, no text or signs",
+   "texto_da_fala": "É como na feira: o frete sobe, a banana pode subir.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical shot, slow dolly-in along a busy open-air street market stall with crates of ripe bananas and fresh vegetables, a delivery truck being unloaded in the soft background, warm morning light, no people in focus, no text or signs. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 7,
+   "visual": "Vertical shot, slow push-in toward a fuel pump nozzle resting in its holder at a gas station, fuel hose in the foreground, soft morning light, cars blurred in background, no faces, no text, no logos, no numbers on the display",
+   "texto_da_fala": "Olha o preço na bomba nos próximos dias e compara com o de hoje.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical shot, slow push-in toward a fuel pump nozzle resting in its holder at a gas station, fuel hose in the foreground, soft morning light, cars blurred in background, no faces, no text, no logos, no numbers on the display. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Cara, o petróleo subiu 2,71% hoje. Quem enche o tanque, presta atenção.\n\nLá fora, as bolsas amanheceram em alta.\n\nE aqui? A Bolsa abriu em alta de 0,21%.\n\nO dólar recuou e tá em R$ 5,55.\n\nAgora vem a parte que pesa no tanque.\n\nO petróleo Brent, referência lá fora, tá a US$ 90,34.\n\nÉ como na feira: o frete sobe, a banana pode subir.\n\nOlha o preço na bomba nos próximos dias e compara com o de hoje.\n\nManda pra quem enche o tanque. Esse número eles vão querer ver.\n\nPetróleo ou dólar: qual pesa mais no seu bolso? Comenta aí.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-01",
+ "gerado_em": "2026-12-01T10:26:59.976697-03:00",
+ "enviado_whatsapp": "2026-12-01T10:27:50.041155-03:00"
+}
