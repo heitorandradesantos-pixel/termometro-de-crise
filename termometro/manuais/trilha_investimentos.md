@@ -24,10 +24,37 @@ O Heitor quer poder "bater um pouquinho no governo". Vale assim: criticar **a de
 fato, número e fonte, de qualquer governo. Não entra na cola: xingamento a pessoa, a partido ou a eleitor, boato sem
 fonte e pedido de voto. Continua valendo: sem recomendação de investimento e sem promessa de ganho.
 
-## A pauta do dia (5 colas)
-- **3 de mercado nacional do momento**, com consequência (fatos dos últimos 3 dias, conferidos em veículo confiável).
-- **2 de educação**, puxadas da trilha abaixo, de preferência ligadas ao que está acontecendo no mercado.
+## A pauta do dia (5 colas, nova divisão desde 01/12/2026)
+- **2 de mercado nacional do momento**, com consequência (fatos dos últimos 3 dias, conferidos em veículo confiável).
+- **1 de educação**, puxada da trilha abaixo, de preferência ligada ao que está acontecendo no mercado.
+- **2 da linha "Sem guru"** (lista abaixo): desmontar uma promessa com a conta real, sinal de golpe, recomeço depois de
+  perder dinheiro, como checar quem te indica investimento. Gancho de identificação ("se você já caiu em...") e fim com
+  pergunta que convida a contar a própria história nos comentários.
 - Sem repetir assunto dos últimos 10 dias (ver `diario/*/colas.md` e `diario/*/roteiros/*.json`).
+
+## Linha "Sem guru" (comunidade de quem já caiu em promessa; regras em marca.md, "Posicionamento")
+Sempre: a promessa vira conta com número oficial (Selic, CDI, poupança, IPCA); nunca nome de guru, curso ou empresa;
+nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha com o passo seguro.
+- [x] Manifesto: se você já perdeu dinheiro seguindo guru, este perfil é pra você
+- [x] 3 frases que todo guru fala antes de te vender alguma coisa
+- [x] "Dobre seu dinheiro em 30 dias": a conta que desmonta a promessa
+- [x] Perdi dinheiro, e agora? Os 3 primeiros passos
+- [x] Como checar se a pessoa pode te indicar investimento (CVM)
+- [ ] "Renda passiva de R$ 10 mil por mês": quanto precisaria ter aplicado de verdade
+- [ ] Pirâmide: por que quem entra por último sempre paga a conta
+- [ ] "Robô que opera sozinho" e "trader que ganha todo dia": o que a CVM já disse
+- [ ] Print de lucro: por que ninguém posta o print do prejuízo
+- [ ] Dica quente de grupo de WhatsApp e Telegram: quem ganha com ela
+- [ ] "Só hoje, vagas limitadas": a pressa que te impede de pensar
+- [ ] Day trade: o que os estudos mostram sobre quem tenta viver disso
+- [ ] Cripto milagrosa e "a nova bitcoin": como reconhecer
+- [ ] Tigrinho e aposta não são investimento: a conta da casa
+- [ ] Caí num golpe pelo Pix: avisar o banco na hora e o pedido de devolução (MED)
+- [ ] Vergonha de ter caído: por que tanta gente esperta cai (sem julgar)
+- [ ] Retorno garantido acima da renda fixa: o primeiro sinal de alerta
+- [ ] Curso de R$ 2 mil para "aprender a investir": o que dá para aprender de graça (Tesouro, B3, Anbima)
+- [ ] Recomeçar com R$ 100: reserva antes de qualquer outra coisa
+- [ ] Como falar com um parente que está caindo numa promessa
 
 ## Trilha
 ### 1. Antes de investir

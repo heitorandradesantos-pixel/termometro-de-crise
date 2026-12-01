@@ -1,5 +1,19 @@
 # Plataforma de marca do Termômetro de Crise (público, arquétipo, temperamento e voz)
 
+## Posicionamento (decisão do Heitor em 01/12/2026)
+- Além de informar, o Instagram passa a juntar uma comunidade: **quem já caiu em promessa de dinheiro fácil (guru,
+  curso milagroso, "renda passiva garantida", pirâmide, robô) e quer recomeçar sem cair de novo.** Frase-guia: "Aqui é
+  sem guru." O Heitor é o cara do lado da pessoa, contra a promessa, nunca o novo guru.
+- Por quê: informação sozinha não cria fã; quem perdeu dinheiro carrega vergonha, raiva e desconfiança, e se une em
+  torno de quem fala a verdade sem julgar. Anbima (Raio X 2026): 1 em cada 3 brasileiros passou por tentativa de golpe
+  ou fraude financeira em 2025.
+- Regras dessa linha: atacar a PROMESSA, nunca a pessoa (nenhum guru, curso, corretora ou empresa citado pelo nome);
+  nunca prometer recuperar o que a pessoa perdeu; sem humor com quem perdeu dinheiro; história de seguidor só com
+  autorização e sem expor quem contou; continua educativo, sem recomendação de investimento.
+- O grupo do WhatsApp continua como está (informativo). A mudança é no Instagram, nos Reels e no YouTube.
+- Planos do Heitor: tirar certificação para poder recomendar investimento (a CNPI, da APIMEC, é a que permite análise
+  de ação com opinião; até lá, nada de "essa ação tende a subir").
+
 ## Para quem falamos
 - Principal: quem sente a economia no bolso. 25 a 45 anos, classe C e parte da B, CLT, autônomo ou MEI. Usa Pix e
   banco digital, tem cartão de crédito e às vezes dívida, pouca ou nenhuma reserva; quando guarda, é na poupança ou
@@ -8,6 +22,8 @@
   bolso? o que eu faço?". Está no Instagram, no TikTok e no WhatsApp.
 - Secundário: o iniciante curioso. 22 a 40 anos, já aplica um pouco (CDB, Tesouro, um pouco de cripto), acompanha
   dólar e bolsa, cansou de guru. Pergunta: "por que isso aconteceu e o que pode vir agora?".
+- Comunidade (desde 01/12/2026): quem já perdeu dinheiro seguindo guru, curso, dica de grupo, pirâmide ou "robô".
+  Sente vergonha e desconfia de tudo. Pergunta: "em quem eu confio agora? como recomeço sem cair de novo?".
 - Não é para: trader profissional, quem quer dica de ação ou promessa de ficar rico.
 - Contexto (ANBIMA, Raio X do Investidor 2026): 107,7 milhões de brasileiros não investem; 31% não têm reserva de
   emergência (48% nas classes D e E); 47% vivem com estresse financeiro alto. Serasa: 83,98 milhões de negativados
