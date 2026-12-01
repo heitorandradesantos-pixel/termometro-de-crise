@@ -1,0 +1,212 @@
+{
+ "gancho": {
+  "formula": "Identidade + custo escondido",
+  "texto": "Se você viaja ou compra importado, olha o que o dólar fez hoje: R$ 5,59.",
+  "na_tela": "Dólar hoje: R$ 5,59",
+  "nota": {
+   "especifico": 2,
+   "tensao": 1,
+   "espectador": 2,
+   "rapido": 1,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Identidade + custo escondido",
+   "texto": "Se você viaja ou compra importado, olha o que o dólar fez hoje: R$ 5,59.",
+   "na_tela": "Dólar hoje: R$ 5,59",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Número + porquê",
+   "texto": "Cara, a bolsa caiu 2,06% hoje, e o motivo foi uma espera.",
+   "na_tela": "Bolsa cai 2,06%",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 0,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Antes e depois (comparação com o recorde)",
+   "texto": "16,4% abaixo do recorde de outubro. Dá pra ver o tamanho disso?",
+   "na_tela": "16,4% abaixo do recorde",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "Se você viaja ou compra importado, olha o que o dólar fez hoje: R$ 5,59.",
+  "A bolsa, que mede as maiores empresas do país, caiu 2,06%.",
+  "O mercado esperava sinais do governo sobre as contas.",
+  "É igual esperar o resultado do exame antes de decidir.",
+  "Tá 16,4% abaixo do recorde de outubro.",
+  "E aí vem a parte que pouca gente olha: o termômetro.",
+  "Brasil em 77, na faixa de Tensão.",
+  "O mundo também: 66, Tensão.",
+  "Esse dólar pesa pra quem não investe: importado e viagem.",
+  "Pra amanhã, calma: não decide nada no susto.",
+  "Manda pra quem vai viajar ou comprar importado. Susto ou exagero?",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Se você viaja ou compra importado, olha o que o dólar fez hoje: R$ 5,59. A bolsa, que mede as maiores empresas do país, caiu 2,06%. O mercado esperava sinais do governo sobre as contas. É igual esperar o resultado do exame antes de decidir. Tá 16,4% abaixo do recorde de outubro. E aí vem a parte que pouca gente olha: o termômetro. Brasil em 77, na faixa de Tensão. O mundo também: 66, Tensão. Esse dólar pesa pra quem não investe: importado e viagem. Pra amanhã, calma: não decide nada no susto. Manda pra quem vai viajar ou comprar importado. Susto ou exagero? Sem alarde. Eu sou só o termômetro!",
+ "palavras": 111,
+ "segundos": 44,
+ "na_tela": [
+  {
+   "texto": "Dólar hoje: R$ 5,59",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Ibovespa: 174.680 pontos (▼2,06%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "Mercado aguardava sinais sobre o ajuste fiscal",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 4,
+   "texto": "16,4% abaixo do recorde de 09/10",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 5,
+   "texto": "O termômetro",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 6,
+   "texto": "Brasil: 77 (Tensão)",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 7,
+   "texto": "Mundo: 66 (Tensão)",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 8,
+   "texto": "Dólar: R$ 5,59 (▲0,30%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 9,
+   "texto": "Sem decidir no susto",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 5,
+ "busca": "dólar hoje",
+ "legenda": "Dólar hoje: fechou a R$ 5,59, e a bolsa caiu 2,06% com o mercado esperando sinais do governo sobre as contas.\n\nPra quem não investe, a bolsa pesa pouco no dia a dia. O dólar pesa mais: importado e viagem. O Termômetro de Crise marcou Brasil em 77 e mundo em 66, os dois em Tensão. A bolsa está 16,4% abaixo do recorde de 09/10.\n\nO passo calmo: não decide nada no susto e confere a fonte.\n\nEu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#dolarhoje #ibovespa #educacaofinanceira #termometrodecrise",
+ "hashtags": [
+  "#dolarhoje",
+  "#ibovespa",
+  "#educacaofinanceira",
+  "#termometrodecrise"
+ ],
+ "rua": {
+  "gancho": "Cara, olha o que o dólar fez hoje: R$ 5,59.",
+  "topicos": [
+   "A bolsa caiu 2,06% hoje, com o mercado esperando sinais sobre o ajuste fiscal.",
+   "Está 16,4% abaixo do recorde de 09/10, segundo o Termômetro de Crise.",
+   "Termômetro: Brasil em 77 e mundo em 66, os dois em Tensão.",
+   "Dólar pesa em importado e viagem: não decide no susto, confere a fonte."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "Fechamento do dia, com vários números e contexto: pede a calma da bancada, não a urgência da rua.",
+ "tipo": "fechamento",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 8,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 2,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": true,
+  "sugestoes": [
+   "\"Tá 16,4% abaixo do recorde de outubro.\" – a fala fica sem sujeito e solta (\"tá\" o quê?) e traz um número exato logo depois de outros dois. Reescreva: \"Desde o recorde de outubro, a bolsa já perdeu uns 16%.\" O 16,4% exato fica no cartão da tela.",
+   "\"Brasil em 77, na faixa de Tensão. O mundo também: 66, Tensão.\" – são dois números em falas seguidas, e ninguém de fora sabe o que é a escala. Traduza e simplifique: \"No nosso termômetro, o Brasil tá em 77. Isso é Tensão: sinal amarelo.\" Deixe o mundo (66) no cartão da tela ou numa fala própria.",
+   "Abertura e fecho com cara de teleprompter: troque \"olha o que o dólar fez hoje\" por uma reação do Heitor (\"Cara, o dólar fechou a 5,59. Cinco e cinquenta e nove!\"). Em \"Susto ou exagero?\", deixe a resposta fácil: \"Comenta SUSTO ou EXAGERO.\" Troque também \"o que mede as maiores empresas\" por algo como \"a bolsa, onde ficam as maiores empresas do país\"."
+  ],
+  "veredito": "A peça acerta o público de quem não investe, com comparação, passo calmo e fecho da casa, mas fica pesada para o Teste do CLT, com números demais em falas seguidas, e soa mais como boletim lido do que como o Heitor falando."
+ },
+ "viral": {
+  "nota": 5,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 1,
+   "conversa": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"Se você viaja ou compra importado, olha o que o dólar fez hoje: R$ 5,59.\" Identifica o grupo, mas entrega o número de cara e soa como boletim. Reescrita: \"Cara, o dólar fechou a R$ 5,59. E a bolsa caiu 2,06% no mesmo dia. Quem viaja ou compra importado, presta atenção.\"",
+   "Retenção: \"Tá 16,4% abaixo do recorde de outubro.\" não diz que é a bolsa, e \"Brasil em 77\" e \"mundo: 66\" chegam sem escala. Reescrita: \"A bolsa está 16,4% abaixo do recorde de outubro.\" e \"No nosso termômetro, o Brasil marca 77: faixa de Tensão. O mundo, 66: também Tensão.\" Se houver escala (ex.: 0 a 100), dizê-la na fala.",
+   "Conversa: \"Susto ou exagero?\" vem sem dizer como responder. Reescrita: \"Manda pra quem vai viajar ou comprar importado. E você: esse dólar foi susto ou exagero? Comenta SUSTO ou EXAGERO.\""
+  ],
+  "veredito": "Roteiro limpo e fácil de entender, mas com cara de boletim: o gancho já entrega o número em vez de abrir uma lacuna, e o termômetro 77/66 aparece sem referência, então falta motivo para quem não conhece o perfil ficar e mandar."
+ },
+ "apoios": [
+  {
+   "fala": 1,
+   "visual": "Slow upward tilt along mirrored glass skyscrapers of a big Brazilian city financial district at dusk, heavy grey clouds moving fast above, cool desaturated tones with a faint red glow reflected in the windows. No people, no signs, no text, no logos",
+   "texto_da_fala": "A bolsa, que mede as maiores empresas do país, caiu 2,06%.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow upward tilt along mirrored glass skyscrapers of a big Brazilian city financial district at dusk, heavy grey clouds moving fast above, cool desaturated tones with a faint red glow reflected in the windows. No people, no signs, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 3,
+   "visual": "Quiet, empty clinic waiting room with soft daylight from a window. Slow dolly-in toward a sealed blank white envelope resting on a plastic chair, shallow depth of field, a wall clock softly out of focus in the background with no readable numbers. No people, no text, no logos",
+   "texto_da_fala": "É igual esperar o resultado do exame antes de decidir.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Quiet, empty clinic waiting room with soft daylight from a window. Slow dolly-in toward a sealed blank white envelope resting on a plastic chair, shallow depth of field, a wall clock softly out of focus in the background with no readable numbers. No people, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 8,
+   "visual": "Smooth lateral tracking shot over a wooden table with a closed travel suitcase, a plain unmarked cardboard parcel and a few generic gadgets such as headphones and a small camera, warm natural light from a window. No people, no faces, no text, no logos, no brands",
+   "texto_da_fala": "Esse dólar pesa pra quem não investe: importado e viagem.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Smooth lateral tracking shot over a wooden table with a closed travel suitcase, a plain unmarked cardboard parcel and a few generic gadgets such as headphones and a small camera, warm natural light from a window. No people, no faces, no text, no logos, no brands. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Se você viaja ou compra importado, olha o que o dólar fez hoje: R$ 5,59.\n\nA bolsa, que mede as maiores empresas do país, caiu 2,06%.\n\nO mercado esperava sinais do governo sobre as contas.\n\nÉ igual esperar o resultado do exame antes de decidir.\n\nTá 16,4% abaixo do recorde de outubro.\n\nE aí vem a parte que pouca gente olha: o termômetro.\n\nBrasil em 77, na faixa de Tensão.\n\nO mundo também: 66, Tensão.\n\nEsse dólar pesa pra quem não investe: importado e viagem.\n\nPra amanhã, calma: não decide nada no susto.\n\nManda pra quem vai viajar ou comprar importado. Susto ou exagero?\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-01",
+ "gerado_em": "2026-12-01T18:32:27.682108-03:00",
+ "enviado_whatsapp": "2026-12-01T18:32:58.960961-03:00"
+}
