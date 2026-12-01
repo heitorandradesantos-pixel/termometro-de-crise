@@ -1,0 +1,78 @@
+{
+ "aprovado": true,
+ "panorama": {
+  "aprovado": true,
+  "problemas": []
+ },
+ "series_que_falharam": [],
+ "noticias": 28,
+ "descartes": [
+  {
+   "onde": "Atas do Fed mostram que quase todos esperam alta de juros em dezembro",
+   "motivo": "data fora da janela (2026-11-19)"
+  },
+  {
+   "onde": "Peso mexicano cai após atas do Banxico; perda passa de 10% desde setembro",
+   "motivo": "data fora da janela (2026-11-19)"
+  },
+  {
+   "onde": "Eleição em Israel indica impasse; bolsa cai e shekel perde 2,2%",
+   "motivo": "data fora da janela (2026-10-28)"
+  },
+  {
+   "onde": "Bolsa sul-africana cai 3,66% em um dia e rand chega ao pior nível do ano",
+   "motivo": "data fora da janela (2026-11-18)"
+  },
+  {
+   "onde": "Xelim queniano passa de 130 por dólar pela primeira vez em mais de dois anos",
+   "motivo": "data fora da janela (2026-11-20)"
+  },
+  {
+   "onde": "Bolsa de Taiwan cai 1.768 pontos e o dólar taiwanês passa de 33 por dólar",
+   "motivo": "data fora da janela (2026-11-19)"
+  },
+  {
+   "onde": "Banco central de Taiwan vende dólares e reservas caem abaixo de US$ 600 bilhões",
+   "motivo": "data fora da janela (2026-11-06)"
+  }
+ ],
+ "modo_correspondente": "claude (claude-sonnet-5-5)",
+ "agentes": [
+  {
+   "agente": "Coletor mundial",
+   "segundos": 200.1,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Analista mundial",
+   "segundos": 3.9,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Banco Central",
+   "segundos": 2.4,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Cotações das empresas",
+   "segundos": 11.2,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Correspondente",
+   "segundos": 279.9,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Panorama",
+   "segundos": 0.0,
+   "ok": true,
+   "erro": null
+  }
+ ]
+}
