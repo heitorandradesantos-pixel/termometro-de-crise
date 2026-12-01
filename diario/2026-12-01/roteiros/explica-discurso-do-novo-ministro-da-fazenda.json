@@ -1,0 +1,199 @@
+{
+ "gancho": {
+  "formula": "Não foi o que você pensa",
+  "texto": "A bolsa caiu 2,08% na terça, e o discurso não explica tudo.",
+  "na_tela": "O discurso não explica tudo",
+  "nota": {
+   "especifico": 2,
+   "tensao": 2,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Número + porquê",
+   "texto": "A bolsa caiu 2,08% depois do discurso do novo ministro da Fazenda.",
+   "na_tela": "Bolsa caiu 2,08%",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Antes e depois",
+   "texto": "Antes do discurso, a queda era de cerca de 1%. Depois, 2,08%.",
+   "na_tela": "De 1% para 2,08%",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Não foi o que você pensa",
+   "texto": "A bolsa caiu 2,08% na terça, e o discurso não explica tudo.",
+   "na_tela": "O discurso não explica tudo",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "A bolsa caiu 2,08% na terça, e o discurso não explica tudo.",
+  "O futuro ministro da Fazenda prometeu arrumar as contas públicas, segundo a InvestNews.",
+  "Antes do discurso, a queda era de cerca de 1%. Fechou em 2,08%.",
+  "Segundo o Exame, o mercado ficou desapontado: faltaram medidas concretas e prazos.",
+  "Mas a bolsa vinha de alta de 6,21% em novembro.",
+  "É como revender o que valorizou: muita gente embolsou o lucro.",
+  "Na prática, nada muda hoje: ele só assume em 2027.",
+  "Sinal amarelo: um dia só não define um investimento de longo prazo.",
+  "Foi o discurso ou foi lucro embolsado? Comenta DISCURSO ou LUCRO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "A bolsa caiu 2,08% na terça, e o discurso não explica tudo. O futuro ministro da Fazenda prometeu arrumar as contas públicas, segundo a InvestNews. Antes do discurso, a queda era de cerca de 1%. Fechou em 2,08%. Segundo o Exame, o mercado ficou desapontado: faltaram medidas concretas e prazos. Mas a bolsa vinha de alta de 6,21% em novembro. É como revender o que valorizou: muita gente embolsou o lucro. Na prática, nada muda hoje: ele só assume em 2027. Sinal amarelo: um dia só não define um investimento de longo prazo. Foi o discurso ou foi lucro embolsado? Comenta DISCURSO ou LUCRO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 111,
+ "segundos": 44,
+ "na_tela": [
+  {
+   "texto": "O discurso não explica tudo",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Promessa: contas públicas em ordem",
+   "fonte": "InvestNews"
+  },
+  {
+   "fala": 2,
+   "texto": "Queda de cerca de 1% → 2,08%",
+   "fonte": "InfoMoney"
+  },
+  {
+   "fala": 3,
+   "texto": "Faltaram medidas e prazos",
+   "fonte": "Exame"
+  },
+  {
+   "fala": 4,
+   "texto": "Alta de 6,21% em novembro",
+   "fonte": "Money Times"
+  },
+  {
+   "fala": 6,
+   "texto": "Assume em 2027",
+   "fonte": "Planalto (gov.br)"
+  }
+ ],
+ "retomada": 4,
+ "busca": "bolsa hoje: por que o Ibovespa caiu depois do discurso do novo ministro da Fazenda",
+ "legenda": "Bolsa hoje: por que o Ibovespa caiu depois do discurso do novo ministro da Fazenda?\n\nSegundo o InfoMoney, a bolsa fechou em queda de 2,08% nesta terça. Antes do discurso, a queda era de cerca de 1%. O Exame diz que o mercado ficou desapontado: faltaram medidas concretas e prazos. O Money Times lembra que a bolsa vinha de alta de 6,21% em novembro, então teve lucro embolsado também.\n\nNa prática, nada muda hoje: o novo ministro só assume em 2027. Um dia de queda não define o resultado de um investimento de longo prazo.\n\nE você: foi o discurso ou foi lucro embolsado? Comenta DISCURSO ou LUCRO.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#ibovespa #bolsadevalores #economia #educacaofinanceira",
+ "hashtags": [
+  "#ibovespa",
+  "#bolsadevalores",
+  "#economia",
+  "#educacaofinanceira"
+ ],
+ "rua": {
+  "gancho": "A bolsa caiu 2,08% depois do discurso do futuro ministro.",
+  "topicos": [
+   "Trabuco prometeu arrumar as contas públicas, segundo a InvestNews; assume só em 2027.",
+   "Bolsa caía cerca de 1% antes do discurso e fechou em 2,08%, diz InfoMoney.",
+   "Exame: faltaram medidas e prazos. Money Times: lucro embolsado após alta de 6,21%.",
+   "Calma: um dia só não define investimento de longo prazo, e nada muda hoje."
+  ]
+ },
+ "formato": "rua",
+ "por_que_formato": "Notícia quente de terça, que acabou de acontecer e pede o \"tô aqui e preciso te contar\".",
+ "tipo": "explica",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 7,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "\"O futuro ministro da Fazenda prometeu arrumar as contas públicas, segundo a InvestNews.\" e \"Segundo o Exame, o mercado ficou desapontado\": nome de site não vai na fala (Teste do CLT). Reescreva como \"segundo a imprensa\" ou \"o mercado ficou desapontado\" e deixe InvestNews e Exame no cartão da tela e na legenda.",
+   "Falta responder \"isso mexe no meu bolso? o que eu faço?\" na linguagem de quem não investe. \"Na prática, nada muda hoje\" já ajuda, mas \"investimento de longo prazo\" e \"embolsar o lucro\" ficam no ar. Traduza na mesma frase (ex.: \"quem comprou antes e vendeu agora, garantiu o ganho\") e feche com um passo simples, como \"se o seu dinheiro está parado pra longo prazo, calma, um dia só não muda isso\".",
+   "O gancho e o miolo estão como manchete lida e com muitos números por bloco (2,08%, 1%, 6,21%). Abra com a reação do Heitor (\"Cara, a bolsa caiu 2%, e o discurso nem explica tudo\") e deixe um número por fala, com os exatos no cartão. A comparação \"É como revender o que valorizou\" é fraca. Troque por algo do dia a dia, como a promoção que sobe e todo mundo corre pra vender, e use \"Olha só\" ou \"agora vem a parte que pouca gente viu\" na virada."
+  ],
+  "veredito": "A peça é honesta e bem sustentada pelo arquétipo Sábio, com um bom gatilho de comentário (DISCURSO ou LUCRO) e o bordão certo, mas fala como boletim de mercado: tem nome de site na fala, jargão sem tradução, números demais por frase e pouco do jeito solto do Heitor e do passo prático para quem sente o bolso."
+ },
+ "viral": {
+  "nota": 5,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 0,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "GANCHO: \"A bolsa caiu 2,08% na terça, e o discurso não explica tudo.\" tem número, mas é notícia lida, sem o bolso de quem assiste e com decimal difícil de guardar. Reescrita: \"Cara, a bolsa caiu 2,08% na terça. E o discurso do futuro ministro não explica tudo.\" Ou, para puxar quem tem dinheiro lá: \"Se você tem dinheiro na bolsa, olha o que aconteceu na terça: caiu 2,08%. E não foi só o discurso.\" Com a mesma frase dita, escrita na tela e o gráfico no primeiro quadro.",
+   "RETENÇÃO: \"Mas a bolsa vinha de alta de 6,21% em novembro.\" é o número que explica o mistério, mas está no meio da lista de fatos e soa como mais uma frase. Segure a virada e dê peso a ela. Reescrita: \"E aí vem a parte que pouca gente viu: em novembro a bolsa tinha subido 6,21%.\" Troque também \"Segundo o Exame\" e \"InvestNews\" na fala por \"segundo a imprensa\" ou \"segundo o noticiário\", e deixe o nome do site no cartão da tela (Teste do CLT). \"Embolsou o lucro\" pode virar \"muita gente vendeu pra garantir o ganho\".",
+   "ENVIO: não há pedido de envio. Antes do bordão, acrescente uma situação concreta com a mesma informação: \"Manda pra quem tem dinheiro na bolsa e levou susto na terça.\" Mantenha o gatilho DISCURSO ou LUCRO logo depois, mas dito no meio também: \"Já me diz: foi o discurso ou foi lucro? Comenta DISCURSO ou LUCRO.\""
+  ],
+  "veredito": "O fim com a pergunta de duas saídas (DISCURSO ou LUCRO) é forte e o conteúdo se paga, mas o gancho é notícia lida sem o bolso de quem assiste, a virada dos 6,21% está enterrada e falta o pedido de envio para uma situação concreta."
+ },
+ "apoios": [
+  {
+   "fala": 1,
+   "visual": "Slow upward crane shot of a modernist government ministry building in Brasilia with long glass-and-concrete facade and sweeping curved columns, early morning golden light, empty plaza in the foreground, no people, no flags, no signage, no text. Gentle push-in toward the entrance, cinematic and calm",
+   "texto_da_fala": "O futuro ministro da Fazenda prometeu arrumar as contas públicas, segundo a InvestNews.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow upward crane shot of a modernist government ministry building in Brasilia with long glass-and-concrete facade and sweeping curved columns, early morning golden light, empty plaza in the foreground, no people, no flags, no signage, no text. Gentle push-in toward the entrance, cinematic and calm. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 3,
+   "visual": "Dim, empty financial trading room at dusk, rows of desks with large monitors glowing with abstract red downward line charts and candlesticks, no numbers, no letters, no readable text. Slow dolly forward along the desks, an abandoned coffee cup and a loosened chair in the foreground, a mood of disappointment, shallow depth of field, no faces",
+   "texto_da_fala": "Segundo o Exame, o mercado ficou desapontado: faltaram medidas concretas e prazos.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Dim, empty financial trading room at dusk, rows of desks with large monitors glowing with abstract red downward line charts and candlesticks, no numbers, no letters, no readable text. Slow dolly forward along the desks, an abandoned coffee cup and a loosened chair in the foreground, a mood of disappointment, shallow depth of field, no faces. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 5,
+   "visual": "Bright flea-market stall with neatly arranged resale items such as vintage sneakers, a camera and a small radio on a wooden table, a hand without a visible face picking up an item and handing it over to a buyer, anonymous and out of focus in the background. Smooth sideways tracking shot, warm daylight, no signs, no text, no price tags, no logos",
+   "texto_da_fala": "É como revender o que valorizou: muita gente embolsou o lucro.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Bright flea-market stall with neatly arranged resale items such as vintage sneakers, a camera and a small radio on a wooden table, a hand without a visible face picking up an item and handing it over to a buyer, anonymous and out of focus in the background. Smooth sideways tracking shot, warm daylight, no signs, no text, no price tags, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "A bolsa caiu 2,08% na terça, e o discurso não explica tudo.\n\nO futuro ministro da Fazenda prometeu arrumar as contas públicas, segundo a InvestNews.\n\nAntes do discurso, a queda era de cerca de 1%. Fechou em 2,08%.\n\nSegundo o Exame, o mercado ficou desapontado: faltaram medidas concretas e prazos.\n\nMas a bolsa vinha de alta de 6,21% em novembro.\n\nÉ como revender o que valorizou: muita gente embolsou o lucro.\n\nNa prática, nada muda hoje: ele só assume em 2027.\n\nSinal amarelo: um dia só não define um investimento de longo prazo.\n\nFoi o discurso ou foi lucro embolsado? Comenta DISCURSO ou LUCRO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Planalto (gov.br)",
+   "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/notas-oficiais/nota-a-imprensa",
+   "destaque": "Em 26 de novembro, o Palácio do Planalto informou que Luiz Carlos Trabuco aceitou o convite de Lula para comandar o Ministério da Fazenda a…"
+  },
+  {
+   "veiculo": "InfoMoney",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
+   "destaque": "Trabuco disse que pretende dar seguimento aos esforços de Fernando Haddad e do atual ministro, Dario Durigan, para restabelecer a confiança…"
+  },
+  {
+   "veiculo": "Money Times",
+   "url": "https://www.moneytimes.com.br/tempo-real-01-12-2026-davs-lils/",
+   "destaque": "O dólar à vista fechou em alta de 0,33%, a R$ 5,5865."
+  }
+ ],
+ "data": "2026-12-01",
+ "gerado_em": "2026-12-01T18:57:19.683478-03:00"
+}
