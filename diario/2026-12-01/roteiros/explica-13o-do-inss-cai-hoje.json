@@ -1,0 +1,189 @@
+{
+ "gancho": {
+  "formula": "Pergunta de bolso",
+  "texto": "Você recebe INSS? O 13º cai hoje, mas não para todo mundo.",
+  "na_tela": "13º do INSS cai HOJE",
+  "nota": {
+   "especifico": 2,
+   "tensao": 1,
+   "espectador": 2,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "Você recebe INSS? O 13º cai hoje, mas não para todo mundo.",
+   "na_tela": "13º do INSS cai HOJE",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Pergunta que todo mundo faz",
+   "texto": "O 13º do INSS cai hoje? Sim, mas depende de quando você começou a receber.",
+   "na_tela": "13º do INSS cai hoje?",
+   "nota": {
+    "especifico": 1,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Cena no meio",
+   "texto": "1º de dezembro: o INSS paga 13º só a quem começou em maio ou depois.",
+   "na_tela": "13º só para quem começou em MAIO",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "Você recebe INSS? O 13º cai hoje, mas não para todo mundo.",
+  "Segundo o INSS, quem começou a receber a partir de maio tem 13º.",
+  "Não precisa pedir nada, o depósito é automático.",
+  "Hoje recebe quem ganha até um salário mínimo e tem final 6.",
+  "Mas quem já recebia antes de maio não ganha 13º novo em dezembro.",
+  "É igual vale do salário: o seu já veio adiantado.",
+  "O BPC fica de fora, porque é assistência e não aposentadoria.",
+  "Abre o Meu INSS, vai em Extrato de Pagamento e vê o valor exato.",
+  "Conhece quem achou que ia receber de novo? Comenta SIM ou NÃO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Você recebe INSS? O 13º cai hoje, mas não para todo mundo. Segundo o INSS, quem começou a receber a partir de maio tem 13º. Não precisa pedir nada, o depósito é automático. Hoje recebe quem ganha até um salário mínimo e tem final 6. Mas quem já recebia antes de maio não ganha 13º novo em dezembro. É igual vale do salário: o seu já veio adiantado. O BPC fica de fora, porque é assistência e não aposentadoria. Abre o Meu INSS, vai em Extrato de Pagamento e vê o valor exato. Conhece quem achou que ia receber de novo? Comenta SIM ou NÃO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 112,
+ "segundos": 45,
+ "na_tela": [
+  {
+   "texto": "13º do INSS cai HOJE",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "A partir de maio: tem 13º",
+   "fonte": "INSS"
+  },
+  {
+   "fala": 3,
+   "texto": "Hoje: final 6, até 1 salário mínimo",
+   "fonte": "Meu Tudo"
+  },
+  {
+   "fala": 4,
+   "texto": "Antes de maio: sem novo 13º",
+   "fonte": "Mixvale"
+  },
+  {
+   "fala": 6,
+   "texto": "BPC: sem 13º",
+   "fonte": "Agência de Notícias das Favelas"
+  },
+  {
+   "fala": 7,
+   "texto": "Meu INSS > Extrato de Pagamento",
+   "fonte": "INSS"
+  }
+ ],
+ "retomada": 4,
+ "busca": "13º do INSS hoje: quem recebe e quem fica de fora",
+ "legenda": "13º do INSS hoje: quem recebe e quem fica de fora.\n\nSegundo o INSS, quem teve benefício concedido a partir de maio recebe o 13º conforme o calendário de novembro, de 24/11 a 7/12, pelo final do cartão. Não precisa pedir nada.\n\nQuem já recebia antes de maio teve o 13º antecipado e não ganha novo depósito em dezembro. Quem recebe BPC/Loas também fica de fora.\n\nO valor é proporcional aos meses pagos. Alguns resumos divergem sobre os finais de hoje, então confira o Extrato de Pagamento no Meu INSS ou ligue 135.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#inss #13inss #aposentadoria #educacaofinanceira",
+ "hashtags": [
+  "#inss",
+  "#13inss",
+  "#aposentadoria",
+  "#educacaofinanceira"
+ ],
+ "rua": {
+  "gancho": "O 13º do INSS cai hoje, mas não para todo mundo.",
+  "topicos": [
+   "Segundo o INSS, quem começou a receber a partir de maio recebe o 13º.",
+   "Hoje cai o final 6, para quem ganha até um salário mínimo.",
+   "Quem já recebia antes de maio e quem recebe BPC ficam sem novo 13º.",
+   "O que fazer: abra o Meu INSS e confira o Extrato de Pagamento."
+  ]
+ },
+ "formato": "rua",
+ "por_que_formato": "É notícia quente de hoje (1º/12), com poucos números, que pede urgência de quem está na rua.",
+ "tipo": "explica",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 8,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 2,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": true,
+  "sugestoes": [
+   "Na fala \"O BPC fica de fora, porque é assistência e não aposentadoria\": a sigla BPC não é explicada. Troque por \"Quem recebe o BPC, o benefício de assistência, fica de fora\", para quem ouve uma vez só entender de primeira.",
+   "Na fala \"tem final 6\": falta dizer final de quê. Reescreva como \"final 6 no cartão do benefício\", como a legenda já diz. Assim ninguém fica em dúvida na hora de conferir.",
+   "Antes do bordão, entre a assinatura da casa: \"Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\" Se quiser mais voz do Heitor, abra com uma reação, tipo \"Cara, o 13º do INSS cai hoje, mas não pra todo mundo\"."
+  ],
+  "veredito": "A peça fala com quem recebe INSS, dá o passo simples (Meu INSS, Extrato de Pagamento) e fecha com gatilho fácil de comentário; falta traduzir o BPC, esclarecer o \\\"final 6\\\" e incluir a assinatura e o aviso do Heitor antes do bordão."
+ },
+ "viral": {
+  "nota": 4,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 0,
+   "conversa": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: 'Você recebe INSS? O 13º cai hoje, mas não para todo mundo.' é vago, não diz quem fica de fora. Reescrita: 'Cara, o 13º do INSS cai hoje. Mas quem já recebia antes de maio não ganha esse 13º novo. Você está nesse grupo?'",
+   "Envio: falta pedido de envio para uma situação concreta. Antes do fecho, acrescente: 'Tem pai, mãe ou avó que recebe INSS aí? Manda pra ele conferir no Extrato de Pagamento, sério.'",
+   "Retenção: 'É igual vale do salário' confunde quem é CLT, e a virada vem seca. Reescrita: 'E aí vem a parte que muita gente confunde: quem já recebia antes de maio não ganha 13º novo em dezembro. O seu já veio adiantado, no meio do ano.'"
+  ],
+  "veredito": "Roteiro claro e útil, com bom passo final (Meu INSS) e fecho SIM ou NÃO, mas o gancho é genérico e falta pedir o envio para uma situação concreta, então tende a informar sem ser compartilhado."
+ },
+ "apoios": [
+  {
+   "fala": 3,
+   "visual": "Vertical shot, slow dolly-in on a bank ATM in a busy Brazilian neighborhood lottery shop/bank lobby: the screen glows softly, a hand-less close-up of a worn plastic bank card sliding into the slot, a few retirees' silhouettes blurred far behind in warm daylight, no readable text on screen, no faces in focus",
+   "texto_da_fala": "Hoje recebe quem ganha até um salário mínimo e tem final 6.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical shot, slow dolly-in on a bank ATM in a busy Brazilian neighborhood lottery shop/bank lobby: the screen glows softly, a hand-less close-up of a worn plastic bank card sliding into the slot, a few retirees' silhouettes blurred far behind in warm daylight, no readable text on screen, no faces in focus. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "Vertical shot, slow upward tilt over a modest Brazilian social assistance office waiting room: rows of empty plastic chairs, a closed service counter window with a ticket dispenser, soft morning light through windows, dust particles floating, no signs or text visible, no faces",
+   "texto_da_fala": "O BPC fica de fora, porque é assistência e não aposentadoria.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical shot, slow upward tilt over a modest Brazilian social assistance office waiting room: rows of empty plastic chairs, a closed service counter window with a ticket dispenser, soft morning light through windows, dust particles floating, no signs or text visible, no faces. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 7,
+   "visual": "Vertical close-up, handheld camera slowly pushing in on a smartphone resting on a wooden kitchen table beside a cup of coffee and reading glasses; the screen shows a blurred generic green app interface with abstract shapes only, no legible text or numbers, a finger gently scrolling, warm home light, no face visible",
+   "texto_da_fala": "Abre o Meu INSS, vai em Extrato de Pagamento e vê o valor exato.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical close-up, handheld camera slowly pushing in on a smartphone resting on a wooden kitchen table beside a cup of coffee and reading glasses; the screen shows a blurred generic green app interface with abstract shapes only, no legible text or numbers, a finger gently scrolling, warm home light, no face visible. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Você recebe INSS? O 13º cai hoje, mas não para todo mundo.\n\nSegundo o INSS, quem começou a receber a partir de maio tem 13º.\n\nNão precisa pedir nada, o depósito é automático.\n\nHoje recebe quem ganha até um salário mínimo e tem final 6.\n\nMas quem já recebia antes de maio não ganha 13º novo em dezembro.\n\nÉ igual vale do salário: o seu já veio adiantado.\n\nO BPC fica de fora, porque é assistência e não aposentadoria.\n\nAbre o Meu INSS, vai em Extrato de Pagamento e vê o valor exato.\n\nConhece quem achou que ia receber de novo? Comenta SIM ou NÃO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "gov.br/INSS",
+   "url": "https://www.gov.br/inss/pt-br/assuntos/noticias/beneficiarios-que-comecaram-a-receber-apos-maio-terao-13o-salario-pago-em-novembro",
+   "destaque": "O INSS informou, em nota, que quem teve benefício concedido a partir de maio recebe o 13º conforme o calendário de novembro, desde que o…"
+  }
+ ],
+ "data": "2026-12-01",
+ "gerado_em": "2026-12-01T13:19:39.157121-03:00"
+}
