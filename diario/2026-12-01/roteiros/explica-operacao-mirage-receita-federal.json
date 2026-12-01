@@ -1,0 +1,199 @@
+{
+ "gancho": {
+  "formula": "Cena no meio / pergunta de bolso",
+  "texto": "Pagou consultoria pra zerar dívida com a Receita, e a dívida voltou.",
+  "na_tela": "A dívida VOLTOU",
+  "nota": {
+   "especifico": 1,
+   "tensao": 2,
+   "espectador": 2,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Cena no meio / pergunta de bolso",
+   "texto": "Pagou consultoria pra zerar dívida com a Receita, e a dívida voltou.",
+   "na_tela": "A dívida VOLTOU",
+   "nota": {
+    "especifico": 1,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Número + porquê",
+   "texto": "R$ 282 milhões em imposto abatido com crédito que não existe, diz a Receita.",
+   "na_tela": "R$ 282 milhões que NÃO existiam",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 0,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Erro de todo mundo",
+   "texto": "Se sua empresa recebeu proposta de zerar dívida com a Receita, olha isso.",
+   "na_tela": "Zerar dívida com a Receita?",
+   "nota": {
+    "especifico": 1,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  }
+ ],
+ "linhas": [
+  "Pagou consultoria pra zerar dívida com a Receita, e a dívida voltou.",
+  "A Receita investiga na Operação Mirage um grupo que vendia crédito inexistente.",
+  "O cliente pagava comissão pra consultoria, achando que o imposto tava abatido.",
+  "Aí a Receita rejeitava, e a dívida voltava a ser cobrada.",
+  "Olha o tamanho: segundo a Receita, o prejuízo passa de R$ 282 milhões.",
+  "Pessoa física, calma: não tem regra nova.",
+  "Oferta de zerar dívida com crédito de terceiros? Segundo a Receita, a lei proíbe.",
+  "Confira sua dívida no e-CAC da Receita, nunca em link de consultoria.",
+  "Já ouviu oferta de zerar dívida com a Receita? Comenta SIM ou NÃO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Pagou consultoria pra zerar dívida com a Receita, e a dívida voltou. A Receita investiga na Operação Mirage um grupo que vendia crédito inexistente. O cliente pagava comissão pra consultoria, achando que o imposto tava abatido. Aí a Receita rejeitava, e a dívida voltava a ser cobrada. Olha o tamanho: segundo a Receita, o prejuízo passa de R$ 282 milhões. Pessoa física, calma: não tem regra nova. Oferta de zerar dívida com crédito de terceiros? Segundo a Receita, a lei proíbe. Confira sua dívida no e-CAC da Receita, nunca em link de consultoria. Já ouviu oferta de zerar dívida com a Receita? Comenta SIM ou NÃO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 114,
+ "segundos": 46,
+ "na_tela": [
+  {
+   "texto": "A dívida VOLTOU",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Operação Mirage",
+   "fonte": "Receita Federal"
+  },
+  {
+   "fala": 2,
+   "texto": "Comissão paga, dívida \"quitada\"",
+   "fonte": "CNN Brasil"
+  },
+  {
+   "fala": 3,
+   "texto": "Dívida volta a ser cobrada",
+   "fonte": "CNN Brasil"
+  },
+  {
+   "fala": 4,
+   "texto": "Prejuízo: mais de R$ 282 milhões",
+   "fonte": "Receita Federal"
+  },
+  {
+   "fala": 6,
+   "texto": "Crédito de terceiros: a lei proíbe",
+   "fonte": "Receita Federal"
+  },
+  {
+   "fala": 7,
+   "texto": "Confira no e-CAC",
+   "fonte": "Receita Federal"
+  }
+ ],
+ "retomada": 4,
+ "busca": "Operação Mirage da Receita Federal: o que se sabe",
+ "legenda": "Operação Mirage da Receita Federal: o que se sabe.\n\nNa terça (1º de dezembro), a Receita, a PF e o MPF fizeram a operação contra um grupo que vendia crédito tributário que não existe pra abater imposto federal. Segundo a Receita, o prejuízo passa de R$ 282 milhões.\n\nPelo que a CNN Brasil descreveu, os clientes pagavam comissão a uma consultoria e achavam que a dívida estava quitada. Quando a Receita rejeitava, a dívida voltava a ser cobrada.\n\nQuem é pessoa física não tem regra nova. Se você tem empresa ou MEI e recebeu proposta de \"zerar\" dívida com crédito de terceiros, desconfie: segundo a Receita, a lei proíbe. Confira sua situação no e-CAC, portal oficial da Receita, e peça a base legal por escrito a um contador ou advogado de confiança.\n\nSão suspeitas em apuração, não condenações. Os nomes dos investigados não apareceram nas fontes consultadas.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#receitafederal #dividas #educacaofinanceira #semguru",
+ "hashtags": [
+  "#receitafederal",
+  "#dividas",
+  "#educacaofinanceira",
+  "#semguru"
+ ],
+ "rua": {
+  "gancho": "Pagou consultoria pra zerar dívida com a Receita? A dívida voltou.",
+  "topicos": [
+   "Receita, PF e MPF fizeram a Operação Mirage em 1º de dezembro.",
+   "Segundo a Receita, o prejuízo passa de R$ 282 milhões.",
+   "Clientes pagavam comissão, achavam a dívida quitada, e ela voltava, segundo a CNN Brasil.",
+   "Desconfie de zerar dívida com crédito de terceiros; confira no e-CAC da Receita."
+  ]
+ },
+ "formato": "rua",
+ "por_que_formato": "É notícia quente, de terça (1º de dezembro), que pede o tom de \"tô aqui e preciso te contar\".",
+ "tipo": "explica",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 7,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase \"Pessoa física, calma: não tem regra nova.\": o público principal é CLT, autônomo e MEI e pode não saber se isso é com ele. Reescreva dizendo a quem a notícia serve: \"Se você tem MEI ou empresa e alguém ofereceu zerar sua dívida com a Receita, esse aviso é pra você. Se é só CLT, não muda nada pra você.\" Assim a pergunta \"isso mexe no meu bolso?\" é respondida logo.",
+   "Frase \"Oferta de zerar dívida com crédito de terceiros? Segundo a Receita, a lei proíbe.\": \"crédito de terceiros\" é jargão de contador e falha no Teste do CLT. Traduza na mesma frase: \"Se alguém oferece zerar sua dívida usando um crédito que é de outra pessoa ou empresa, a Receita diz que a lei proíbe.\" Em \"crédito inexistente\" e \"comissão\", use algo como \"um desconto que não existe\" e \"uma taxa\".",
+   "Abertura e meio do roteiro: faltam o jeito do Heitor e a comparação viva. Abra com reação (\"Cara, olha que loucura: pagou pra zerar a dívida e ela voltou.\") e ponha uma comparação do dia a dia, como pagar boleto num site falso que o banco não reconhece. Troque o \"Olha o tamanho\" por uma virada da casa (\"Agora vem a parte que pouca gente viu\"). Também falta a apresentação e o aviso \"Não recomendamos: só mostramos a temperatura do mundo\" antes do bordão final, e um tom mais acolhedor com quem pode ter caído, sem julgar."
+  ],
+  "veredito": "A peça acerta o arquétipo e os gatilhos éticos (fonte dita, perda com saída no e-CAC, sem nomes e sem conspiração), mas deixa o público principal em dúvida sobre quem é afetado, usa \\\"crédito de terceiros\\\" sem tradução e soa mais como texto lido do que como o Heitor falando, com pouca comparação viva e pouco acolhimento."
+ },
+ "viral": {
+  "nota": 6,
+  "notas": {
+   "gancho": 2,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 0,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "ENVIO (o ponto mais fraco): o vídeo não tem pedido de envio nem um número que a pessoa queira mostrar. Frase atual: \"Confira sua dívida no e-CAC da Receita, nunca em link de consultoria.\" Reescrita: \"Confira sua dívida no e-CAC da Receita, nunca em link de consultoria. E manda pra quem tem empresa ou MEI com dívida na Receita: é essa pessoa que recebe esse tipo de oferta.\" A frase final de comentário (\"Já ouviu oferta de zerar dívida com a Receita? Comenta SIM ou NÃO.\") fica como está.",
+   "RETENÇÃO: a virada está fraca e o número mais forte aparece no meio sem ser anunciado. Frase atual: \"Olha o tamanho: segundo a Receita, o prejuízo passa de R$ 282 milhões.\" Reescrita: \"E aí vem a parte que pouca gente viu. Segundo a Receita, o prejuízo passa de R$ 282 milhões. Duzentos e oitenta e dois milhões.\" Essa fala fica melhor com a repetição, no jeito do Heitor, e prende quem ia sair antes da parte de proteção.",
+   "PAGAMENTO e clareza: \"Operação Mirage\" e \"crédito inexistente\" são difíceis de entender de primeira (Teste do CLT), e a segunda fala só paga o gancho na terceira. Frase atual: \"A Receita investiga na Operação Mirage um grupo que vendia crédito inexistente.\" Reescrita: \"A Receita investiga um grupo que vendia um \\\"desconto\\\" de imposto que não existe. Chama Operação Mirage.\" Assim a primeira resposta vem em até 10 s, sem termo técnico, e o nome da operação fica como detalhe."
+  ],
+  "veredito": "O gancho é específico e do bolso (pagou, a dívida voltou), a explicação tem ordem e o fecho SIM ou NÃO puxa comentário, mas falta motivo para mandar e uma virada que segure no meio, e por isso ainda não viraliza."
+ },
+ "apoios": [
+  {
+   "fala": 2,
+   "visual": "Close-up of a desk in a small office: a hand-signed blank invoice, a calculator and a stack of generic unmarked envelopes, with a stamped blank document in the foreground. Slow dolly-in across the desk, warm lamp light, shallow depth of field. No faces, no text, no logos",
+   "texto_da_fala": "O cliente pagava comissão pra consultoria, achando que o imposto tava abatido.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Close-up of a desk in a small office: a hand-signed blank invoice, a calculator and a stack of generic unmarked envelopes, with a stamped blank document in the foreground. Slow dolly-in across the desk, warm lamp light, shallow depth of field. No faces, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 3,
+   "visual": "A blank rejection stamp slamming down on a sheet of paper with empty lines and no readable writing, then the camera tilts up to a pile of unopened envelopes growing on a wooden desk in a government office. Handheld slight push-in, cold fluorescent light. No people, no text, no numbers, no logos",
+   "texto_da_fala": "Aí a Receita rejeitava, e a dívida voltava a ser cobrada.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. A blank rejection stamp slamming down on a sheet of paper with empty lines and no readable writing, then the camera tilts up to a pile of unopened envelopes growing on a wooden desk in a government office. Handheld slight push-in, cold fluorescent light. No people, no text, no numbers, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 4,
+   "visual": "Aerial drone shot rising slowly over a vast stack of paper documents and archive boxes in a huge federal records warehouse, endless rows of shelves converging in perspective. Slow upward crane movement, neutral tones, dusty light beams. No people, no text, no numbers, no logos",
+   "texto_da_fala": "Olha o tamanho: segundo a Receita, o prejuízo passa de R$ 282 milhões.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Aerial drone shot rising slowly over a vast stack of paper documents and archive boxes in a huge federal records warehouse, endless rows of shelves converging in perspective. Slow upward crane movement, neutral tones, dusty light beams. No people, no text, no numbers, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Pagou consultoria pra zerar dívida com a Receita, e a dívida voltou.\n\nA Receita investiga na Operação Mirage um grupo que vendia crédito inexistente.\n\nO cliente pagava comissão pra consultoria, achando que o imposto tava abatido.\n\nAí a Receita rejeitava, e a dívida voltava a ser cobrada.\n\nOlha o tamanho: segundo a Receita, o prejuízo passa de R$ 282 milhões.\n\nPessoa física, calma: não tem regra nova.\n\nOferta de zerar dívida com crédito de terceiros? Segundo a Receita, a lei proíbe.\n\nConfira sua dívida no e-CAC da Receita, nunca em link de consultoria.\n\nJá ouviu oferta de zerar dívida com a Receita? Comenta SIM ou NÃO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Receita Federal (nota oficial)",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-de-compensacoes-fraudulentas-que-alcancou-22-estados-e-o-df",
+   "destaque": "A Receita Federal, a PF e o MPF deflagraram a Operação Mirage em 1º de dezembro."
+  },
+  {
+   "veiculo": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/nacional/centro-oeste/df/operacao-mira-fraude-tributaria-de-r-282-milhoes-em-22-estados-e-df/",
+   "destaque": "Os clientes pagavam comissão a uma consultoria e achavam que tinham quitado as dívidas."
+  }
+ ],
+ "data": "2026-12-01",
+ "gerado_em": "2026-12-01T16:19:11.182406-03:00"
+}
