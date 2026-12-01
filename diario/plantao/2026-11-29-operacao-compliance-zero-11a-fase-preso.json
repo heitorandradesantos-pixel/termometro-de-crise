@@ -1,119 +1,83 @@
 {
- "titulo": "Vorcaro indiciado pela PF no caso Banco Master: o que se sabe",
- "descricao": "PF indiciou Vorcaro e 13 pessoas no inquérito de \"A Turma\", enviado ao STF. Veja o que é confirmado, o que a defesa diz e o que ainda não se sabe.",
- "palavra_chave": "vorcaro indiciado pf banco master",
- "lead": "A Polícia Federal indiciou nesta segunda-feira (30/11) Daniel Vorcaro, dono do Banco Master, e outras 13 pessoas por organização criminosa. Vorcaro também responde por uso de documento falso, invasão de dispositivo informático e corrupção ativa, segundo a Tribuna de Minas. O caso é o do grupo \"A Turma\", e o relatório foi enviado ao STF. Indiciamento não é condenação.",
+ "titulo": "Vorcaro indiciado no caso A Turma do Banco Master: o que se sabe",
+ "descricao": "PF indiciou Vorcaro e mais 13 no caso A Turma, do Banco Master. A defesa nega. Veja o que se sabe, o que falta saber e o que muda para você.",
+ "palavra_chave": "vorcaro indiciado a turma banco master",
+ "lead": "Nesta terça-feira (1º/12), a defesa de Daniel Vorcaro criticou o segundo indiciamento do ex-dono do Banco Master e disse que o inquérito não tem provas, segundo a CNN Brasil. Na segunda (30/11), a Polícia Federal (PF) indiciou Vorcaro e outras 13 pessoas no inquérito sobre \"A Turma\", grupo suspeito de vigiar e intimidar desafetos dele. O relatório, de 430 páginas, foi enviado ao STF. Indiciamento é a conclusão da polícia; não é decisão da Justiça nem condenação.",
  "o_que_se_sabe": [
   {
-   "texto": "A PF indiciou Daniel Vorcaro e outras 13 pessoas em 30/11. Vorcaro responde por organização criminosa, uso de documento falso, invasão de dispositivo informático e corrupção ativa. A Tribuna de Minas liga o caso à Operação Compliance Zero, que ela descreve como apuração de fraude de R$ 12,2 bilhões. O relatório final foi enviado ao STF.",
-   "fonte_url": "https://tribunademinas.com.br/noticias/brasil-e-mundo/30-11-2026/pf-indicia-dono-do-banco-master-daniel-vorcaro-e-outras-13-pessoas-por-organizacao-criminosa.html",
-   "data": "2026-11-30",
-   "veiculo": "Tribuna de Minas",
-   "confiavel": false
-  },
-  {
-   "texto": "O indiciamento é no inquérito sobre \"A Turma\", grupo suspeito de monitorar e intimidar desafetos de Vorcaro e de obter dados sigilosos de órgãos públicos, inclusive da PF. Segundo a PF, Vorcaro encomendava os serviços, autorizava os pagamentos e recebia as informações. Não é o inquérito da fraude com o BRB.",
-   "fonte_url": "https://gpsbrasilia.com.br/pf-indicia-vorcaro-13-investigados-master",
-   "data": "2026-11-30",
-   "veiculo": "GPS Brasília",
-   "confiavel": false
-  },
-  {
-   "texto": "Estão entre os indiciados o pai, Henrique Vorcaro, e o cunhado, Fabiano Zettel, que a PF diz operar os repasses. Também foram indiciados cinco policiais federais ou aposentados, entre eles uma delegada. Segundo a Tribuna de Minas, quatro casos foram arquivados por falta de provas.",
-   "fonte_url": "https://www.nsctotal.com.br/justica/vorcaro-matinha-relacao-com-delegada-e-agentes-da-pf-para-vigiar-desafetos-aponta-investigacao",
-   "data": "2026-11-30",
-   "veiculo": "NSC Total",
-   "confiavel": false
-  },
-  {
-   "texto": "Os 14 foram indiciados por suspeita de integrar organização criminosa, com agravantes pelo uso de armas de fogo e pela participação de funcionário público. Segundo a PF, o grupo usava fuzis e carros blindados e agiu contra desafetos, incluindo jornalistas. São acusações da PF, sem decisão da Justiça.",
-   "fonte_url": "https://mt24h.com.br/noticias/pf-indicia-vorcaro-e-pai-em-inquerito-da-turma-monitoramento-de-adversarios-rodrigo-nogueira-30-de-novembro-de-2026-c/",
-   "data": "2026-11-30",
-   "veiculo": "MT24h",
-   "confiavel": false
-  },
-  {
-   "texto": "É o segundo inquérito em que a PF indicia Vorcaro. O primeiro, em 28/10, tratou de fraudes em vendas de carteiras de crédito do Master ao BRB, com prejuízo de cerca de R$ 2,7 bilhões apontado pela PF. Vorcaro está preso desde março, na Papudinha (DF).",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/pf-indicia-vorcaro-e-mais-14-investigados-no-caso-master",
-   "data": "2026-10-28",
-   "veiculo": "Agência Brasil",
+   "texto": "Em nota de 1º/12, a defesa de Vorcaro diz estar estarrecida e inconformada. Afirma que o inquérito não achou vítimas nem atos de ameaça ou violência. Diz que o relatório, enviado em caráter reservado ao STF, ainda não foi entregue a ela. Segundo a defesa, o empresário Luiz Phillipi Mourão, o \"Sicário\", foi contratado só para reagir a campanhas difamatórias e tentativas de extorsão.",
+   "fonte_url": "https://www.cnnbrasil.com.br/politica/apos-indiciamento-defesa-de-vorcaro-se-diz-inconformada-e-critica-pf/",
+   "data": "2026-12-01",
+   "veiculo": "CNN Brasil",
    "confiavel": true
   },
   {
-   "texto": "O advogado de Vorcaro, Sérgio Leonardo, disse ao Consultor Jurídico que o cliente não cometeu fraude e que o Master pode quitar suas dívidas. Disse também que não há denúncia oferecida. Em 30/9, Vorcaro afirmou à PF que não conhece \"A Turma\".",
-   "fonte_url": "https://conjur.com.br/2026-nov-30/daniel-vorcaro-nao-cometeu-fraude-e-master-quitara-dividas-diz-advogado/",
+   "texto": "Em 30/11, a PF enviou ao STF, sob sigilo, o relatório que indicia Vorcaro, o pai, Henrique Vorcaro, o cunhado, Fabiano Zettel, e outras 11 pessoas, 14 no total. O Metrópoles confirmou a informação com investigadores da PF.",
+   "fonte_url": "https://www.metropoles.com/colunas/manoela-alcantara/pf-indicia-vorcaro-milicia-turma",
    "data": "2026-11-30",
-   "veiculo": "Conjur",
+   "veiculo": "Metrópoles",
+   "confiavel": true
+  },
+  {
+   "texto": "Vorcaro foi indiciado por organização criminosa, corrupção ativa, uso de documento falso e invasão de dispositivo informático (acesso ilegal a aparelhos e sistemas). Entre os indiciados há cinco policiais federais: dois da ativa e três aposentados. O relatório tem 430 páginas.",
+   "fonte_url": "https://www.congressoemfoco.com.br/noticia/132028/pf-indicia-daniel-vorcaro-e-mais-13-em-inquerito-sobre-milicia-privada",
+   "data": "2026-11-30",
+   "veiculo": "Congresso em Foco",
    "confiavel": false
   },
   {
-   "texto": "No sábado (28/11), a PF cumpriu em Brasília uma prisão preventiva (sem prazo definido, antes de condenação) na 11ª fase da Compliance Zero, por ordem de Edson Fachin, presidente do STF. O motivo é o descumprimento de medidas alternativas fixadas pelo TRF1 em dezembro de 2025. A defesa do preso não comentou, segundo O Globo.",
-   "fonte_url": "https://www.ocafezinho.com/2026-11-29/pf-prende-ex-socio-de-vorcaro-que-ignorou-proibicao-de-gerir-empresas",
-   "data": "2026-11-28",
-   "veiculo": "O Cafezinho (cita O Globo)",
-   "confiavel": false
-  },
-  {
-   "texto": "Vários veículos identificam o preso como Augusto Lima, ex-sócio de Vorcaro. Segundo a coluna de Manoela Alcântara, com investigadores da PF, ele controlaria de forma indireta o Credcesta, cartão consignado (desconto na folha) do Master. É informação de imprensa, não de nota oficial.",
-   "fonte_url": "https://fatoamazonico.com.br/pf-prende-augusto-lima-ex-socio-de-vorcaro-na-11a-fase-da-compliance-zero/",
-   "data": "2026-11-28",
-   "veiculo": "Fato Amazônico",
-   "confiavel": false
-  }
- ],
- "linha_do_tempo": [
-  {
-   "texto": "1ª fase da Compliance Zero: PF prende Vorcaro e o Banco Central decreta a liquidação do Master.",
-   "fonte_url": "https://jornalgrandebahia.com.br/2026/11/pf-prende-novamente-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master-e-investiga-atuacao-no-credcesta/",
-   "data": "2025-11-18",
-   "veiculo": "Jornal Grande Bahia",
-   "confiavel": false
-  },
-  {
-   "texto": "Em depoimento à PF, Vorcaro nega conhecer o grupo \"A Turma\".",
+   "texto": "Segundo a PF, \"A Turma\" obtinha informações sigilosas e fazia vigilância e intimidação de desafetos de Vorcaro, incluindo jornalistas. Ainda segundo a PF, o grupo agia sob demanda dele e, depois da prisão, passou a receber ordens do pai. São acusações da PF, sem decisão da Justiça.",
    "fonte_url": "https://jovempan.com.br/politica/pf-indicia-vorcaro-e-outras-13-pessoas-por-atuacao-de-grupo-de-espionagem-do-master/",
-   "data": "2026-09-30",
+   "data": "2026-11-30",
    "veiculo": "Jovem Pan",
    "confiavel": false
   },
   {
-   "texto": "PF indicia Vorcaro e mais 14 pessoas por fraudes nas operações do Master com o BRB.",
-   "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/pf-indicia-vorcaro-e-mais-14-investigados-no-caso-master",
-   "data": "2026-10-28",
-   "veiculo": "Agência Brasil",
+   "texto": "A PF diz que Vorcaro pedia os serviços ao grupo, autorizava os pagamentos e recebia os resultados. Para a PF, o pai ajudava no custeio e o cunhado operava os repasses.",
+   "fonte_url": "https://bmcnews.com.br/caso-master/pf-indicia-daniel-vorcaro-pai-e-cunhado-por-organizacao-criminosa/",
+   "data": "2026-11-30",
+   "veiculo": "BM&C",
+   "confiavel": false
+  },
+  {
+   "texto": "A PF rastreou 38 transferências, que somaram R$ 42,5 milhões, de uma empresa ligada a Vorcaro (a Super Empreendimentos) para a empresa de Mourão (a King Participações), entre maio de 2023 e outubro de 2025. Segundo os investigadores, o gasto mensal era de cerca de R$ 1 milhão, dos quais cerca de R$ 400 mil iam para \"A Turma\". A Gazeta do Paraná cita agosto de 2023 como início dos repasses.",
+   "fonte_url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/drone-cachorro-perdido-e-helicoptero-os-bastidores-da-turma-de-vorcaro",
+   "data": "2026-11-30",
+   "veiculo": "Metrópoles",
    "confiavel": true
   },
   {
-   "texto": "PF prende em Brasília, na 11ª fase, preso por ordem de Fachin por descumprir medidas do TRF1.",
-   "fonte_url": "https://www.ocafezinho.com/2026-11-29/pf-prende-ex-socio-de-vorcaro-que-ignorou-proibicao-de-gerir-empresas",
-   "data": "2026-11-28",
-   "veiculo": "O Cafezinho",
+   "texto": "É o segundo indiciamento de Vorcaro no caso. O primeiro, em 28/10, tratou de operações de carteiras de crédito entre o Master e o BRB (Banco de Brasília), com prejuízo de cerca de R$ 2,7 bilhões apontado pela PF. A defesa contesta esse valor. O inquérito novo trata da estrutura de pressão, não das transações bancárias, segundo o InfoMoney.",
+   "fonte_url": "https://www.clmbrasil.com.br/policia-federal-indicia-vorcaro-e-mais-13-suspeitos-em-inquerito-sobre-a-turma",
+   "data": "2026-10-28",
+   "veiculo": "CLM Brasil",
    "confiavel": false
   },
   {
-   "texto": "PF indicia Vorcaro e outras 13 pessoas no inquérito de \"A Turma\" e envia o relatório ao STF.",
-   "fonte_url": "https://tribunademinas.com.br/noticias/brasil-e-mundo/30-11-2026/pf-indicia-dono-do-banco-master-daniel-vorcaro-e-outras-13-pessoas-por-organizacao-criminosa.html",
-   "data": "2026-11-30",
-   "veiculo": "Tribuna de Minas",
+   "texto": "Em depoimento à PF em 30/9, Vorcaro negou integrar ou conhecer grupos chamados \"A Turma\" ou \"Os Meninos\". Ele está em prisão preventiva (sem prazo definido, antes de condenação) desde 4/3. Está na Papudinha, em Brasília, onde chegou em 25/6. Em 19/11, o presidente do STF, Edson Fachin, manteve a prisão.",
+   "fonte_url": "https://www.diariodepernambuco.com.br/politica/2026/11/11729598-fachin-rejeita-pedido-de-liberdade-e-mantem-vorcaro-preso.html",
+   "data": "2026-09-30",
+   "veiculo": "Diário de Pernambuco",
    "confiavel": false
   }
  ],
+ "linha_do_tempo": [],
  "o_que_nao_se_sabe": [
-  "Não localizamos a nota oficial da PF sobre o indiciamento. Os dados vêm de vários veículos. O relatório foi enviado sob sigilo ao STF, segundo o 40graus.",
-  "Não há confirmação de que a PGR vá apresentar denúncia (acusação formal). As fontes consultadas não tratam disso.",
-  "As defesas de Daniel e Henrique Vorcaro não tinham se manifestado sobre este indiciamento nas primeiras informações, segundo o MT24h. Resposta não confirmada.",
-  "O valor de R$ 12,2 bilhões só aparece na Tribuna de Minas. O prejuízo de R$ 2,7 bilhões é do inquérito do BRB, e a defesa diz que nenhum prejuízo foi quantificado.",
-  "PF e STF não divulgaram oficialmente o nome do preso de sábado. O nome Augusto Lima vem de fontes ouvidas pela imprensa. Não há confirmação de ligação com o indiciamento de hoje."
+  "Se a PGR (Procuradoria-Geral da República) vai denunciar Vorcaro neste caso. A decisão cabe a ela; sem denúncia aceita pelo STF, ninguém vira réu.",
+  "O conteúdo integral do relatório. Ele é sigiloso, e a defesa diz não ter recebido o texto; as notícias se baseiam em trechos divulgados.",
+  "Quando o STF envia o relatório à PGR e qual prazo dará. O Juruá 24 Horas diz que a expectativa é repetir o rito do primeiro indiciamento, o que não foi confirmado.",
+  "Se haverá um terceiro indiciamento. Só o Juruá 24 Horas diz que a PF está na fase final de outro inquérito, previsto para meados de dezembro. Outras fontes não confirmaram.",
+  "A posição de outros indiciados. A defesa de Henrique Vorcaro disse não ter acesso ao relatório e não vai se manifestar, segundo o KioskNews."
  ],
  "o_que_muda_para_voce": [
-  "O indiciamento é uma etapa da investigação criminal. As fontes consultadas não citam mudança em pagamentos a clientes do Master.",
-  "Se você tem CDB do Master, o banco está em liquidação (encerramento sob comando do Banco Central) desde 18/11/2025. Acompanhe os comunicados oficiais do liquidante e do FGC.",
-  "Para o BRB, o que a PF apontou foi o inquérito de 28/10, com prejuízo de cerca de R$ 2,7 bilhões. O indiciamento de hoje trata de espionagem e intimidação."
+  "Indiciamento não é condenação. A PF acusa, a PGR decide se denuncia e o STF decide se abre ação penal.",
+  "Segundo o BM&C, a conclusão do inquérito não muda automaticamente as prisões preventivas nem cria procedimentos para antigos clientes e credores do Master.",
+  "Este inquérito trata de vigilância e intimidação, não das contas do banco. Para prazos e pagamentos a clientes do Master, vale olhar os comunicados oficiais do FGC e do Banco Central."
  ],
  "como_se_proteger": [],
  "slug": "operacao-compliance-zero-11a-fase-preso",
  "publicado_em": "2026-11-29T18:56:00.479762",
- "atualizado_em": "2026-11-30T18:44:36.010361",
+ "atualizado_em": "2026-12-01T18:44:08.507472",
  "assunto": "A Polícia Federal cumpriu em 28/11/2026 (sábado) um mandado de prisão preventiva na 11ª fase da Operação Compliance Zero, que apura fraudes ligadas ao Banco Master. A ordem foi autorizada pelo presidente do STF, Edson Fachin, depois que o investigado descumpriu medidas cautelares impostas pelo TRF1 em dezembro de 2025. O nome do preso não foi divulgado oficialmente; um único site cita Augusto Lima, ex-sócio de Daniel Vorcaro, e isso não foi confirmado por outra fonte.",
  "turno": "noite"
 }
