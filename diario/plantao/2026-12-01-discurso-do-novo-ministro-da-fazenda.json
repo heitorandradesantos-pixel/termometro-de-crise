@@ -1,0 +1,127 @@
+{
+ "titulo": "Discurso do novo ministro da Fazenda e bolsa: o que se sabe",
+ "descricao": "Trabuco prometeu metas fiscais no 1º discurso, sem medidas ou prazos. O Ibovespa fechou em queda de 2,08% e o dólar subiu 0,33%. Veja o que se sabe.",
+ "palavra_chave": "discurso do novo ministro da fazenda",
+ "lead": "Luiz Carlos Trabuco, que será ministro da Fazenda a partir de 2027, fez nesta terça-feira (1º/12) seu primeiro discurso público, em evento da Febraban. Ele prometeu cumprir metas fiscais, conter despesas e estabilizar a dívida pública. O Ibovespa, principal índice da bolsa, fechou em queda de 2,08%, aos 174.631 pontos, e analistas ouvidos pela imprensa ligam a queda à falta de medidas concretas e à realização de lucros.",
+ "o_que_se_sabe": [
+  {
+   "texto": "Em 26 de novembro, o Palácio do Planalto informou que Luiz Carlos Trabuco aceitou o convite de Lula para comandar o Ministério da Fazenda a partir de 2027. A confirmação ocorreu em reunião no Palácio da Alvorada.",
+   "fonte_url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/notas-oficiais/nota-a-imprensa",
+   "data": "2026-11-26",
+   "veiculo": "Planalto (gov.br)",
+   "confiavel": true
+  },
+  {
+   "texto": "No primeiro discurso público, em 1º de dezembro, no almoço da Febraban em São Paulo, Trabuco assumiu o compromisso de cumprir as metas fiscais, conter o crescimento das despesas e estabilizar a dívida pública, preservando as políticas sociais. Ele disse que responsabilidade fiscal não é 'escolha de ocasião'.",
+   "fonte_url": "https://investnews.com.br/economia/trabuco-promete-cumprir-metas-fiscais-conter-despesas-e-estabilizar-divida-publica/",
+   "data": "2026-12-01",
+   "veiculo": "InvestNews",
+   "confiavel": false
+  },
+  {
+   "texto": "Trabuco disse que pretende dar seguimento aos esforços de Fernando Haddad e do atual ministro, Dario Durigan, para restabelecer a confiança na gestão das contas públicas. Hoje ele preside o conselho de administração do Bradesco.",
+   "fonte_url": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
+   "data": "2026-12-01",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  },
+  {
+   "texto": "Ele também falou do Banco Central, do Congresso e do Judiciário. Disse que o presidente do BC, Gabriel Galípolo, sabe o que deve ser feito, e que Congresso e Judiciário, que chamou de árbitros de conflitos, serão parceiros no caminho.",
+   "fonte_url": "https://www.tribunadosertao.com.br/financas/2026/12/01/1034419-responsabilidade-fiscal-nao-e-uma-escolha-de-ocasiao-diz-trabuco",
+   "data": "2026-12-01",
+   "veiculo": "Agência O Globo (via Tribuna do Sertão)",
+   "confiavel": false
+  },
+  {
+   "texto": "O Ibovespa fechou em baixa de 2,08%, aos 174.631 pontos. Antes do discurso, a queda era de cerca de 1%. Mais cedo, o índice chegou a 178.968,67 pontos, a máxima do dia.",
+   "fonte_url": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
+   "data": "2026-12-01",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  },
+  {
+   "texto": "O dólar à vista fechou em alta de 0,33%, a R$ 5,5865. Segundo o Money Times, a alta acompanhou o dólar no mundo. Para Lucas Xavier, da AW Capital, o movimento mostra menos disposição dos investidores a correr risco com ativos brasileiros.",
+   "fonte_url": "https://www.moneytimes.com.br/tempo-real-01-12-2026-davs-lils/",
+   "data": "2026-12-01",
+   "veiculo": "Money Times",
+   "confiavel": true
+  },
+  {
+   "texto": "O Exame diz que o mercado ficou desapontado com a falta de medidas concretas e de prazos para o ajuste fiscal. A pressão veio de bancos e de empresas ligadas à economia doméstica. O Money Times aponta duas causas combinadas: realização de lucros, depois de o índice subir 6,21% em novembro, e frustração com o discurso.",
+   "fonte_url": "https://exame.com/invest/mercados/ibovespa-hoje-01-12-2026/",
+   "data": "2026-12-01",
+   "veiculo": "Exame",
+   "confiavel": true
+  },
+  {
+   "texto": "Há leitura diferente. Marcos Praça, da ZERO Markets Brasil, avalia que a sinalização de que Trabuco terá autonomia para montar a equipe econômica reforça a confiança do mercado.",
+   "fonte_url": "https://www.moneytimes.com.br/ibovespa-01-12-2026-davs/",
+   "data": "2026-12-01",
+   "veiculo": "Money Times",
+   "confiavel": true
+  }
+ ],
+ "linha_do_tempo": [
+  {
+   "texto": "Planalto informa que Trabuco aceitou o convite de Lula para a Fazenda a partir de 2027.",
+   "fonte_url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/notas-oficiais/nota-a-imprensa",
+   "data": "2026-11-26",
+   "veiculo": "Planalto (gov.br)",
+   "confiavel": true
+  },
+  {
+   "texto": "O dólar à vista fecha em queda de 4,03%, a R$ 5,515, após a confirmação do nome de Trabuco.",
+   "fonte_url": "https://www.infomoney.com.br/mercados/o-que-explica-a-alta-do-dolar-em-sessao-de-alta-do-ibovespa/",
+   "data": "2026-11-27",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  },
+  {
+   "texto": "O Ibovespa sobe 1,01%, a 178.348,24 pontos, e fecha novembro com alta de 6,21%, a maior desde janeiro.",
+   "fonte_url": "https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens/",
+   "data": "2026-11-30",
+   "veiculo": "Money Times",
+   "confiavel": true
+  },
+  {
+   "texto": "Pela manhã, o Ibovespa chega a 178.968,67 pontos e depois recua, à espera da fala de Trabuco na Febraban.",
+   "fonte_url": "https://brasilemfolhas.com.br/2026/12/ibovespa-recua-enquanto-investidores-aguardam-fala-de-novo-ministro-da-fazenda/",
+   "data": "2026-12-01",
+   "veiculo": "Brasil em Folhas",
+   "confiavel": false
+  },
+  {
+   "texto": "Trabuco faz o primeiro discurso público e promete metas fiscais, controle de despesas e estabilização da dívida.",
+   "fonte_url": "https://investnews.com.br/economia/trabuco-promete-cumprir-metas-fiscais-conter-despesas-e-estabilizar-divida-publica/",
+   "data": "2026-12-01",
+   "veiculo": "InvestNews",
+   "confiavel": false
+  },
+  {
+   "texto": "O Ibovespa fecha em queda de 2,08%, a 174.631 pontos, e o dólar sobe 0,33%, a R$ 5,5865.",
+   "fonte_url": "https://www.moneytimes.com.br/tempo-real-01-12-2026-davs-lils/",
+   "data": "2026-12-01",
+   "veiculo": "Money Times",
+   "confiavel": true
+  }
+ ],
+ "o_que_nao_se_sabe": [
+  "Quem fará parte da equipe econômica. Segundo o Misto Brasil, Trabuco não indicou nomes nem detalhou cortes de gastos no discurso. Isso não foi explicado oficialmente até agora.",
+  "Quais medidas fiscais concretas virão e em que prazo. O Exame e o InfoMoney relatam que o discurso não trouxe medidas nem datas.",
+  "Se a bancada do PT na Câmara prepara mesmo um pacote próprio de ajuste fiscal, separado do da Fazenda. A informação foi citada pelo Times Brasil como fator de incerteza, mas não foi confirmada por fonte oficial nesta apuração.",
+  "Quanto da queda se deve ao discurso e quanto se deve à realização de lucros ou ao dólar mais forte no mundo. Os veículos citam os três fatores, e ninguém mediu o peso de cada um.",
+  "Se a bolsa e o dólar mantêm esse movimento nos próximos dias. Não há confirmação, e uma sessão não define a tendência."
+ ],
+ "o_que_muda_para_voce": [
+  "Na prática, nada muda hoje: Trabuco assume a Fazenda só a partir de 2027, e Dario Durigan segue como ministro por enquanto.",
+  "Se você tem ações ou fundos de ações, o valor pode ter oscilado na terça. Uma queda de um dia, depois de uma alta de 6,21% em novembro, não define o resultado de um investimento de longo prazo.",
+  "O dólar a R$ 5,5865 subiu pouco no dia (0,33%). Dólar mais caro encarece produtos importados e viagens ao exterior.",
+  "Segundo o InfoMoney, Durigan disse no evento que a questão fiscal é central para a queda da Selic, hoje em 13,75% ao ano. A Selic é a taxa básica de juros e influencia crédito e renda fixa. As medidas fiscais que o novo ministro apresentar podem pesar nessa discussão."
+ ],
+ "como_se_proteger": [],
+ "slug": "discurso-do-novo-ministro-da-fazenda",
+ "publicado_em": "2026-12-01T18:53:12.603324",
+ "atualizado_em": "2026-12-01T18:53:12.603324",
+ "assunto": "O que se sabe sobre o primeiro discurso do novo ministro da Fazenda e a queda da bolsa depois dele",
+ "turno": "noite"
+}
