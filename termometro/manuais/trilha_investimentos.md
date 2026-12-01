@@ -48,8 +48,8 @@ fonte e pedido de voto. Continua valendo: sem recomendação de investimento e s
 - [x] Pós-fixado, prefixado e híbrido: os 3 jeitos de um título pagar
 ### 3. O que come o seu rendimento
 - [x] Imposto de Renda da renda fixa: a tabela que cai com o tempo
-- [ ] IOF: por que sacar antes de 30 dias sai caro
-- [ ] Come-cotas: o imposto que os fundos cobram duas vezes por ano
+- [x] IOF: por que sacar antes de 30 dias sai caro
+- [x] Come-cotas: o imposto que os fundos cobram duas vezes por ano
 - [ ] Inflação e juro real: quanto o seu dinheiro rendeu de verdade
 - [ ] Taxa de administração: 1% ao ano parece pouco, mas quanto é em 20 anos?
 ### 4. Juros compostos na prática
