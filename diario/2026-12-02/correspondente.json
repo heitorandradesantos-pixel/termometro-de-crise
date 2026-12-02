@@ -1,0 +1,1023 @@
+{
+ "regioes": {
+  "América do Norte": {
+   "resumo": "A América do Norte está em 48 (Alerta), bem abaixo dos 75 do mês anterior. A bolsa dos EUA se recuperou da queda de até 12% a partir do topo de outubro e hoje está 5,3% abaixo dele. Ainda pesam a expectativa de alta dos juros nos EUA e no Canadá, as ações de tecnologia e o dólar canadense mais fraco.",
+   "paises": {
+    "EUA": "O termômetro caiu de 83 para 43. A bolsa recuperou boa parte da queda: o S&P 500 chegou a cair até 12% desde o topo de outubro e hoje está 5,3% abaixo dele. A oscilação diária baixou para cerca de 0,6%, mais calma que em 80% dos meses da história do país. O índice de medo da bolsa (VIX) bateu 40 em 20/11 e agora está perto de 22.",
+    "Canadá": "O termômetro caiu de 67 para 53 e segue em Alerta. A bolsa de Toronto está 4,2% abaixo do topo de 12 meses e vem de seis altas seguidas, com ajuda de energia e dos balanços dos bancos. A oscilação diária (cerca de 0,8%) é o sinal mais tenso: mais alta que em 59% dos meses. O dólar canadense perdeu 2,1% em 3 meses. Parte disso vem do dólar americano forte. As notícias não mostram uma causa única para a queda da moeda."
+   },
+   "noticias": [
+    {
+     "titulo": "S&P 500 sai do fundo de 20/11 e fica 5% abaixo do topo de outubro",
+     "resumo": "O S&P 500 chegou a cair até 12% desde o pico de outubro. O índice de medo da bolsa (VIX) chegou a 40 em 20/11 e agora está perto de 22. Em 2/12 o S&P 500 ainda estava cerca de 5% abaixo do pico.",
+     "data": "2026-12-02",
+     "status": "fato confirmado",
+     "regiao": "América do Norte",
+     "paises": [
+      "EUA"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce"
+     ],
+     "direcao": "alivia",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+       "data": "2026-12-02",
+       "confiavel": true
+      },
+      {
+       "veiculo": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": true
+    },
+    {
+     "titulo": "Mercado espera alta dos juros nos EUA em 9/12, após dados fortes de emprego",
+     "resumo": "Dados de emprego e crescimento firmes e inflação em alta reforçaram a aposta de que o Fed vai subir os juros na reunião de 8 e 9 de dezembro. É uma expectativa do mercado, não uma decisão tomada. Os juros dos títulos do Tesouro americano já vinham subindo antes.",
+     "data": "2026-12-02",
+     "status": "hipótese ou cenário",
+     "regiao": "América do Norte",
+     "paises": [
+      "EUA"
+     ],
+     "mexe_em": [
+      "juros",
+      "bolsa",
+      "moeda"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "Seoul Economic Daily",
+       "url": "https://en.sedaily.com/world/2026/12/02/traders-bet-on-rate-cuts-a-year-out-as-ai-doubts-grow",
+       "data": "2026-12-02",
+       "confiavel": false
+      },
+      {
+       "veiculo": "CME Group",
+       "url": "https://www.cmelitegroup.com/knowledge-hub/fed-rate-cut-odds/",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Bolsa de Toronto sobe pelo 6º dia seguido com balanços de bancos e energia",
+     "resumo": "O índice S&P/TSX subiu cerca de 1% em 2/12 e passou de 35.300 pontos. Os lucros do Scotiabank e do BMO no 4º trimestre e a alta de energia ajudaram.",
+     "data": "2026-12-02",
+     "status": "fato confirmado",
+     "regiao": "América do Norte",
+     "paises": [
+      "Canadá"
+     ],
+     "mexe_em": [
+      "bolsa"
+     ],
+     "direcao": "alivia",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "Baystreet.ca",
+       "url": "https://baystreet.ca/marketupdates/15584/TSX-Comes-out-of-Blocks-Stronger",
+       "data": "2026-12-02",
+       "confiavel": false
+      },
+      {
+       "veiculo": "The Library (via Baystreet.ca)",
+       "url": "https://thelibraryestate.com/canada-markets-midday-update-tsx-rises-1-for-a-sixth-straight-gain-as-bank-earnings-land-dec-2-2026/",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Mercado aposta em alta dos juros no Canadá em 9/12; dólar canadense perto de 70 centavos de dólar",
+     "resumo": "Analistas veem mantida a expectativa de alta dos juros pelo banco central do Canadá em 9/12, após um PIB misto. O dólar americano recuou de uma máxima de 20 meses em 1/12, e o dólar canadense foi a cerca de 70,3 centavos de dólar americano em 2/12.",
+     "data": "2026-12-01",
+     "status": "hipótese ou cenário",
+     "regiao": "América do Norte",
+     "paises": [
+      "Canadá"
+     ],
+     "mexe_em": [
+      "juros",
+      "moeda"
+     ],
+     "direcao": "incerto",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "FXStreet",
+       "url": "https://fxstreet.com/news/canadian-dollar-gains-as-us-dollar-rally-loses-steam-jobs-data-in-focus-202612011413",
+       "data": "2026-12-01",
+       "confiavel": false
+      },
+      {
+       "veiculo": "MoneySense",
+       "url": "https://www.moneysense.ca/news/canada-stock-index-tsx-us-market-dec-2-2026/",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Ações de chips caem após Nvidia ser ouvida no Congresso; Dow sobe",
+     "resumo": "Em 2/12 as ações de chips e de inteligência artificial caíram de novo, com a Nvidia em baixa, após a participação do presidente da empresa diante de parlamentares. Empresas mais tradicionais subiram e seguraram o S&P 500 perto da estabilidade.",
+     "data": "2026-12-02",
+     "status": "fato confirmado",
+     "regiao": "América do Norte",
+     "paises": [
+      "EUA"
+     ],
+     "mexe_em": [
+      "bolsa"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "24/7 Wall St.",
+       "url": "https://247wallst.com/investing/2026/12/02/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens/",
+       "data": "2026-12-02",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Yahoo Finance",
+       "url": "https://www.newsbeep.com/us/937039/",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Petróleo sobe mais de 4% com novo temor de ataques a navios no Estreito de Ormuz",
+     "resumo": "Em 1/12 o petróleo WTI subiu US$ 4,01, para US$ 86,41 o barril, e o Brent subiu US$ 4,15, para US$ 94,59. A alta ajudou as empresas de energia da bolsa de Toronto, mas o dólar canadense mal se mexeu.",
+     "data": "2026-12-01",
+     "status": "fato confirmado",
+     "regiao": "América do Norte",
+     "paises": [
+      "Canadá",
+      "EUA"
+     ],
+     "mexe_em": [
+      "energia",
+      "bolsa",
+      "moeda"
+     ],
+     "direcao": "incerto",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "Finimize",
+       "url": "https://finimize.com/content/canadas-tsx-notched-a-fifth-straight-gain-as-oil-rebounded",
+       "data": "2026-12-01",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    }
+   ],
+   "observar": [
+    {
+     "data": "2026-12-04",
+     "evento": "Relatório de emprego dos EUA e do Canadá",
+     "por_que_importa": "É o último grande dado antes das decisões de juros dos dois países e pode mudar o que o mercado espera.",
+     "url": "https://www.cmelitegroup.com/knowledge-hub/fed-rate-cut-odds/"
+    },
+    {
+     "data": "2026-12-09",
+     "evento": "Decisão de juros do banco central do Canadá",
+     "por_que_importa": "O mercado espera uma alta. O resultado pode mexer no dólar canadense e na bolsa de Toronto.",
+     "url": "https://fxstreet.com/news/canadian-dollar-gains-as-us-dollar-rally-loses-steam-jobs-data-in-focus-202612011413"
+    },
+    {
+     "data": "2026-12-09",
+     "evento": "Decisão de juros do Fed, o banco central dos EUA (reunião de 8 e 9/12)",
+     "por_que_importa": "O mercado espera alta dos juros. Novas projeções dos dirigentes do Fed também saem nesse dia.",
+     "url": "https://www.cmelitegroup.com/knowledge-hub/fed-rate-cut-odds/"
+    }
+   ],
+   "descartados": []
+  },
+  "América Latina": {
+   "resumo": "A América Latina está em Tensão (71), acima dos 57 do mês anterior. O motivo comum é a moeda: em todos os oito países, a moeda local perdeu valor contra o dólar em 3 meses, de 2,6% no Uruguai a 13,5% no México. Peru, Paraguai, Uruguai, Colômbia e Argentina pioraram. Brasil e México melhoraram, ajudados pelas bolsas.",
+   "paises": {
+    "México": "O termômetro caiu de 54 para 37 (Atenção). A bolsa está no topo dos últimos 12 meses (0,0% abaixo) e oscila pouco, cerca de 0,7% por dia. A moeda segue o ponto fraco: o peso mexicano perdeu 13,5% em 3 meses, mais tenso que em 97% dos meses. Nos últimos dias o peso se recuperou, a cerca de 19,65 por dólar em 1/12.",
+    "Brasil": "O termômetro caiu de 73 para 53 (Alerta). A bolsa subiu mais de 6% em novembro, o que reduziu o peso desse sinal, mas o Ibovespa ainda está 17,4% abaixo do topo de 12 meses. O real perdeu 8,6% em 3 meses. Em 1/12 a bolsa caiu 2,08% e em 2/12 saiu o PIB do 3º trimestre, com queda de 0,4%. As oscilações diárias seguem baixas, cerca de 0,7%.",
+    "Argentina": "O termômetro subiu de 51 para 66 (Tensão). O peso argentino perdeu 6,5% contra o dólar em 3 meses, mais tenso que em 66% dos meses. Esse é o único sinal medido para o país. As notícias não mostram uma causa única para a queda; o dólar valia cerca de 1.616 pesos em 1/12.",
+    "Chile": "O termômetro ficou em 89 (Crise), igual ao mês anterior. O peso chileno perdeu 8,3% em 3 meses, mais tenso que em 89% dos meses. As notícias não mostram uma causa única. Em 1/12 o peso ganhou 0,72% no dia, a cerca de 1.028 por dólar.",
+    "Colômbia": "O termômetro subiu de 73 para 88 (Crise). O peso colombiano perdeu 9,1% em 3 meses, mais tenso que em 88% dos meses. As notícias não mostram uma causa única. Em 1/12 o peso ganhou 1,53% no dia, a cerca de 3.437 por dólar.",
+    "Peru": "O termômetro saltou de 40 para 93 (Crise), a maior alta da região no mês. O sol, a moeda do Peru, perdeu 5,0% em 3 meses. É a menor perda entre os países em Crise, mas a moeda peruana raramente se move tanto, por isso o sinal é alto. As notícias não mostram uma causa única.",
+    "Paraguai": "O termômetro subiu de 52 para 94 (Crise). O guarani, a moeda do Paraguai, perdeu 8,9% em 3 meses, mais tenso que em 94% dos meses. As notícias não mostram uma causa única. Em 1/12 o dólar subiu cerca de 0,94% contra o guarani, a cerca de 6.328 por dólar.",
+    "Uruguai": "O termômetro subiu de 23 para 44 (Alerta). O peso uruguaio perdeu 2,6% contra o dólar em 3 meses, a menor perda da região. Esse é o único sinal medido para o país. As notícias não mostram uma causa única; o dólar valia cerca de 40,78 pesos uruguaios em 1/12."
+   },
+   "noticias": [
+    {
+     "titulo": "PIB do Brasil cai 0,4% no 3º trimestre e bolsa recua",
+     "resumo": "A economia brasileira encolheu 0,4% no 3º trimestre de 2026, segundo as coberturas de mercado, a primeira queda desde a pandemia. O Ibovespa operou perto de 173 mil pontos em 2/12.",
+     "data": "2026-12-02",
+     "status": "fato confirmado",
+     "regiao": "América Latina",
+     "paises": [
+      "Brasil"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "moeda"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "Money Times",
+       "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-acompanha-pib-e-adp-nesta-quarta-feira-2-rens/",
+       "data": "2026-12-02",
+       "confiavel": true
+      },
+      {
+       "veiculo": "Folha CG",
+       "url": "https://folhacg.com.br/cotacao-do-dolar/ibovespa-e-dolar-caem-2/",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": true
+    },
+    {
+     "titulo": "Ibovespa cai 2,08% em 1/12, após alta de mais de 6% em novembro",
+     "resumo": "O Ibovespa fechou a 174.631 pontos e o dólar subiu 0,33%, a R$ 5,5865. A alta dos juros americanos pesou sobre os ativos brasileiros.",
+     "data": "2026-12-01",
+     "status": "fato confirmado",
+     "regiao": "América Latina",
+     "paises": [
+      "Brasil"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "moeda",
+      "sobe e desce"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "Investing.com Brasil",
+       "url": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-pib-novo-ajuste-fiscal-e-morte-de-warren-buffett-2142679",
+       "data": "2026-12-02",
+       "confiavel": false
+      },
+      {
+       "veiculo": "O Rebate",
+       "url": "https://orebate.com.br/economia/dolar-supera-r-558-e-ibovespa-cai-mais-de-2-em-dia-de-tensao",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Peso mexicano se recupera e dólar fica perto de 19,65 pesos",
+     "resumo": "O Banxico fixou o dólar em 19,6533 pesos em 1/12, queda de 0,37% sobre o dia anterior. Analistas citam dólar mais moderado e revisão de alta do crescimento pelo Banxico, mas apontam juros e comércio como limites.",
+     "data": "2026-12-01",
+     "status": "fato confirmado",
+     "regiao": "América Latina",
+     "paises": [
+      "México"
+     ],
+     "mexe_em": [
+      "moeda",
+      "juros",
+      "comércio"
+     ],
+     "direcao": "alivia",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "Milenio",
+       "url": "https://www.milenio.com/negocios/precio-del-dolar-hoy-1-diciembre-2026-a-cuanto-cotiza-en-vivo-atm",
+       "data": "2026-12-01",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Infobae México",
+       "url": "https://www.infobae.com/mexico/2026/12/02/dolar-hoy-en-mexico-cotizacion-de-apertura-del-2-de-diciembre/",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Discurso na Febraban sem medidas fiscais concretas pesa na bolsa",
+     "resumo": "Em 2/12, Luiz Carlos Trabuco Cappi reforçou o compromisso com a responsabilidade fiscal, mas não apresentou medidas. Parte do mercado considerou o discurso morno.",
+     "data": "2026-12-02",
+     "status": "fato confirmado",
+     "regiao": "América Latina",
+     "paises": [
+      "Brasil"
+     ],
+     "mexe_em": [
+      "bolsa"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 2,
+     "fontes": [
+      {
+       "veiculo": "Folha CG",
+       "url": "https://folhacg.com.br/cotacao-do-dolar/ibovespa-e-dolar-caem-2/",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Dia misto nas moedas: pesos colombiano e chileno ganham, guarani e sol perdem",
+     "resumo": "Em 1/12 o dólar caiu 1,53% contra o peso colombiano e 0,72% contra o peso chileno. Subiu cerca de 0,94% contra o guarani e 0,18% contra o sol.",
+     "data": "2026-12-01",
+     "status": "fato confirmado",
+     "regiao": "América Latina",
+     "paises": [
+      "Colômbia",
+      "Chile",
+      "Paraguai",
+      "Peru"
+     ],
+     "mexe_em": [
+      "moeda"
+     ],
+     "direcao": "incerto",
+     "relevancia": 2,
+     "fontes": [
+      {
+       "veiculo": "The Rio Times",
+       "url": "https://riotimesonline.com/steel-markets-latam-tuesday-december-1-2026",
+       "data": "2026-12-01",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    }
+   ],
+   "observar": [],
+   "descartados": []
+  },
+  "Europa": {
+   "resumo": "O termômetro da Europa está em 35 (Atenção), abaixo dos 53 do mês anterior. As bolsas se recuperam: o índice STOXX 600 subiu cinco sessões seguidas até 2/12, depois de um novembro ruim, puxado por vendas de ações de tecnologia. O ponto mais tenso é o euro, que está no nível mais baixo em 12 meses contra o dólar.",
+   "paises": {
+    "Alemanha": "O termômetro está em 43 (Alerta), bem abaixo dos 67 do mês anterior. A bolsa melhorou: o DAX subiu 1,0% em 2/12 e está 3,6% abaixo do topo de 12 meses. A parte mais tensa é o euro, que perdeu 5,9% contra o dólar em 3 meses e está mais tenso que em 84% dos meses. As oscilações diárias da bolsa estão pequenas, cerca de 0,1% ao dia.",
+    "França": "O termômetro está em 44 (Alerta), abaixo dos 58 do mês anterior. O CAC 40 subiu 1,72% em 2/12 e ainda está 4,2% abaixo do topo de 12 meses. O euro, que perdeu 5,9% contra o dólar em 3 meses, é o sinal mais pesado, mais tenso que em 84% dos meses. As oscilações diárias da bolsa são baixas, cerca de 0,6% ao dia.",
+    "Reino Unido": "O termômetro está em 20 (Calmaria), abaixo dos 50 do mês anterior. A bolsa de Londres, o FTSE 100, está no topo de 12 meses e subiu 1,29% em 2/12. Analistas dizem que o índice tem pouca tecnologia e protege mais o investidor da queda das ações de tecnologia. A libra esterlina perdeu 2,9% contra o dólar em 3 meses, mas esse sinal é moderado, mais tenso que em 57% dos meses.",
+    "Itália": "O termômetro está em 43 (Alerta), abaixo dos 66 do mês anterior. O FTSE MIB subiu 0,98% em 2/12, mas segue 6,1% abaixo do topo de 12 meses, a maior distância entre as bolsas da região com dados. O euro, que perdeu 5,9% contra o dólar em 3 meses, também pesa. As oscilações diárias são baixas, cerca de 0,2% ao dia.",
+    "Espanha": "O termômetro está em 38 (Atenção), bem abaixo dos 62 do mês anterior. O IBEX 35 subiu 0,91% em 2/12 e está 2,8% abaixo do topo de 12 meses. Os bancos da zona do euro subiram 1,4% em 1/12, o que ajuda a bolsa espanhola. O euro mais fraco, com perda de 5,9% contra o dólar em 3 meses, é o sinal que mais pesa.",
+    "Portugal": "O termômetro está em 29 (Atenção), abaixo dos 49 do mês anterior. A bolsa, o índice PSI, está no topo de 12 meses e oscila pouco, cerca de 0,3% ao dia. O que mantém o termômetro acima da calmaria é o euro, que perdeu 5,9% contra o dólar em 3 meses. As notícias não mostram uma causa própria de Portugal para esse nível.",
+    "Suíça": "O termômetro está em 24 (Atenção), bem abaixo dos 49 do mês anterior. A bolsa, o índice SMI, está só 0,2% abaixo do topo de 12 meses e oscila cerca de 0,3% ao dia. O franco suíço perdeu 3,1% contra o dólar em 3 meses, mais tenso que em 62% dos meses. As notícias não mostram uma causa única para a queda do franco; o euro e a libra também caíram contra o dólar no período.",
+    "Rússia": "O termômetro está em 35 (Atenção), acima dos 22 do mês anterior. Só o sinal da moeda entra na conta: o rublo ganhou 2,1% contra o dólar em 3 meses, mais tenso que em 35% dos meses da história do país. As notícias não mostram uma causa única para essa mudança."
+   },
+   "noticias": [
+    {
+     "titulo": "Euro fecha novembro no nível mais baixo em 12 meses contra o dólar",
+     "resumo": "O Banco Central Europeu fixou o euro em US$ 1,0907 em 1/12. O menor valor dos últimos 12 meses foi US$ 1,0894, em 30/11.",
+     "data": "2026-11-30",
+     "status": "fato confirmado",
+     "regiao": "Europa",
+     "paises": [
+      "Alemanha",
+      "França",
+      "Itália",
+      "Espanha",
+      "Portugal"
+     ],
+     "mexe_em": [
+      "moeda"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "Banco Central Europeu",
+       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html?date=2026-12-01",
+       "data": "2026-12-01",
+       "confiavel": true
+      }
+     ],
+     "fonte_de_primeira_linha": true
+    },
+    {
+     "titulo": "Bolsas europeias sobem pela quinta sessão seguida; STOXX 600 fecha em 656,51 pontos",
+     "resumo": "Em 2/12, o STOXX 600 subiu 1,19% e fechou cerca de 1,5% abaixo do topo de 52 semanas. O CAC 40 subiu 1,72%, o DAX 1,00%, o FTSE MIB 0,98% e o IBEX 35 0,91%, na retomada depois de um novembro ruim.",
+     "data": "2026-12-02",
+     "status": "fato confirmado",
+     "regiao": "Europa",
+     "paises": [
+      "Alemanha",
+      "França",
+      "Itália",
+      "Espanha",
+      "Reino Unido"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce"
+     ],
+     "direcao": "alivia",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "MLQ.ai (dados CNBC)",
+       "url": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/",
+       "data": "2026-12-02",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Reuters (via Yahoo Finance)",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-rally-fed-081502831.html",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Inflação da zona do euro desacelera mais que o esperado em novembro, mas segue perto do dobro da meta",
+     "resumo": "Em 1/12, a inflação da zona do euro ficou abaixo do previsto, mas ainda perto do dobro da meta de 2% do Banco Central Europeu. Os investidores contavam, segundo a LSEG, com 99% de chance de alta de juros de 0,25 ponto em 17/12.",
+     "data": "2026-12-01",
+     "status": "fato confirmado",
+     "regiao": "Europa",
+     "paises": [
+      "Alemanha",
+      "França",
+      "Itália",
+      "Espanha",
+      "Portugal"
+     ],
+     "mexe_em": [
+      "juros",
+      "moeda",
+      "bolsa"
+     ],
+     "direcao": "incerto",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "Reuters (via Yahoo Finance)",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-strength-banks-083006927.html",
+       "data": "2026-12-01",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "FTSE 100, de Londres, fecha em nova máxima histórica em 2/12",
+     "resumo": "O índice avançou cerca de 1,3% na quarta-feira, com investidores buscando proteção da queda das ações de tecnologia. Segundo a urgent.news, ele fechou em 10.936,4 pontos, acima do recorde anterior, de 27/02.",
+     "data": "2026-12-02",
+     "status": "fato confirmado",
+     "regiao": "Europa",
+     "paises": [
+      "Reino Unido"
+     ],
+     "mexe_em": [
+      "bolsa"
+     ],
+     "direcao": "alivia",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "urgent.news",
+       "url": "https://urgent.news/2026/12/02/ftse-100-hits-record-high-as-investors-shelter-from-tech-stocks",
+       "data": "2026-12-02",
+       "confiavel": false
+      },
+      {
+       "veiculo": "MLQ.ai (dados CNBC)",
+       "url": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Ações de bancos e de matérias-primas puxam a recuperação europeia",
+     "resumo": "Em 1/12, os bancos da zona do euro subiram 1,4%, as mineradoras 1,6% e as empresas de energia 2,1%. O mercado se recuperava de uma queda ligada a ações de inteligência artificial.",
+     "data": "2026-12-01",
+     "status": "fato confirmado",
+     "regiao": "Europa",
+     "paises": [
+      "Alemanha",
+      "França",
+      "Itália",
+      "Espanha",
+      "Portugal"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "energia"
+     ],
+     "direcao": "alivia",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "Reuters (via Yahoo Finance)",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-strength-banks-083006927.html",
+       "data": "2026-12-01",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    }
+   ],
+   "observar": [
+    {
+     "data": "2026-12-04",
+     "evento": "Relatório de empregos dos Estados Unidos (novembro)",
+     "por_que_importa": "É o último relatório de emprego antes da decisão do banco central americano e pode mexer com o dólar e com o euro.",
+     "url": "https://cambridgecurrencies.com/euro-to-dollar-forecast/"
+    },
+    {
+     "data": "2026-12-09",
+     "evento": "Decisão de juros do Federal Reserve, o banco central dos EUA",
+     "por_que_importa": "Juros americanos mais altos tendem a fortalecer o dólar, o que pesa sobre o euro, a libra e o franco suíço.",
+     "url": "https://cambridgecurrencies.com/euro-forecast/"
+    },
+    {
+     "data": "2026-12-17",
+     "evento": "Decisão de juros do Banco Central Europeu",
+     "por_que_importa": "O mercado conta com uma alta de 0,25 ponto. O que o banco disser sobre os próximos passos pode mexer com o euro e com as bolsas da zona do euro.",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-strength-banks-083006927.html"
+    },
+    {
+     "data": "2026-12-17",
+     "evento": "Decisão de juros do Banco da Inglaterra",
+     "por_que_importa": "Define se os juros do Reino Unido continuam em 4% ou sobem de novo, com efeito sobre a libra esterlina.",
+     "url": "https://cambridgecurrencies.com/euro-forecast/"
+    }
+   ],
+   "descartados": [
+    {
+     "onde": "Banco da Inglaterra eleva os juros a 4% por 8 votos a 1",
+     "motivo": "data fora da janela (2026-11-05)"
+    }
+   ]
+  },
+  "Oriente Médio": {
+   "resumo": "O Oriente Médio está em 68, faixa de Tensão, abaixo dos 74 do mês passado. A queda vem sobretudo da Arábia Saudita (de 54 para 36) e do Egito (de 89 para 84). Israel segue em Crise (87) e a Turquia fica em Tensão (67).",
+   "paises": {
+    "Turquia": "O termômetro está em 67 (Tensão), igual ao do mês passado. O peso maior vem da bolsa: o BIST 100 está 26,4% abaixo do topo de 12 meses, o que é mais tenso do que em 85% dos meses da história do país. Em outubro, um banco citou o risco de a MSCI rebaixar a Turquia de status, e a bolsa já caía forte. O banco central teria vendido cerca de US$ 12 bilhões em moeda estrangeira para segurar a lira turca, perto de 50,62 por dólar, segundo estimativa de bancos.",
+    "Israel": "O termômetro está em 87 (Crise), um ponto acima do mês passado. Dois sinais pesam muito: o shekel, a moeda de Israel, perdeu 8,2% contra o dólar em 3 meses (mais tenso que em 97% dos meses), e a bolsa oscila cerca de 2,2% por dia (mais tenso que em 94% dos meses). Em 23/11, o Banco de Israel manteve os juros em 3,25% e disse que o shekel tinha caído 7,6% desde a decisão anterior. As notícias não mostram uma causa única para essa queda.",
+    "Egito": "O termômetro está em 84 (Crise), abaixo dos 89 do mês passado. O sinal disponível é a moeda: a libra egípcia perdeu 4,9% contra o dólar em 3 meses, mais tenso do que em 84% dos meses da história do país. As notícias da última semana não mostram uma causa única para a queda do termômetro nem para a pressão sobre a libra. Uma análise do site Manassa diz que a libra bateu mínima recorde há algumas semanas e que o programa do país com o FMI termina em dezembro.",
+    "Arábia Saudita": "O termômetro está em 36 (Atenção), bem abaixo dos 54 do mês passado. O que sustenta a calma é a oscilação diária da bolsa: cerca de 0,2% por dia, tão baixa quanto nos meses mais calmos da história do país. A bolsa ainda está 12,1% abaixo do topo de 12 meses (mais tenso que em 71% dos meses), e isso impede um nível mais baixo. As notícias da última semana não mostram uma causa única para a queda de 54 para 36."
+   },
+   "noticias": [
+    {
+     "titulo": "Eisenkot e Bennett fecham acordo de coalizão; bolsa de Tel Aviv sobe e shekel se fortalece",
+     "resumo": "Em 1º/12, os partidos de Gadi Eisenkot e Naftali Bennett anunciaram acordo para formar o próximo governo de Israel. O TA-125 subiu 2,4% e voltou a passar de 4.000 pontos, e o dólar caiu abaixo de 3,24 shekels.",
+     "data": "2026-12-01",
+     "status": "fato confirmado",
+     "regiao": "Oriente Médio",
+     "paises": [
+      "Israel"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "moeda"
+     ],
+     "direcao": "alivia",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "JFeed",
+       "url": "https://www.jfeed.com/business-and-economy/tel-aviv-stocks-surge-coalition-deal",
+       "data": "2026-12-01",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Banco de Israel mantém juros em 3,25% e diz que o shekel caiu 7,6% desde a decisão anterior",
+     "resumo": "Em 23/11, o Banco de Israel manteve a taxa de juros em 3,25%. O banco afirmou que o shekel perdeu 7,6% contra o dólar desde a reunião anterior.",
+     "data": "2026-11-23",
+     "status": "fato confirmado",
+     "regiao": "Oriente Médio",
+     "paises": [
+      "Israel"
+     ],
+     "mexe_em": [
+      "juros",
+      "moeda"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "Israel Investment Report",
+       "url": "https://israelinvestmentreport.substack.com/p/israel-investment-report-week-ending-a87",
+       "data": "2026-11-30",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Banco central turco teria vendido cerca de US$ 12 bi para segurar a lira, dizem estimativas",
+     "resumo": "Três estimativas de bancos indicam que o banco central da Turquia vendeu cerca de US$ 12 bilhões em moeda estrangeira na semana anterior a 23/11. A lira ficou perto de 50,62 por dólar e o BIST 100 caiu 0,24% no dia. O número não foi confirmado pelo banco central.",
+     "data": "2026-11-23",
+     "status": "hipótese ou cenário",
+     "regiao": "Oriente Médio",
+     "paises": [
+      "Turquia"
+     ],
+     "mexe_em": [
+      "moeda",
+      "bolsa"
+     ],
+     "direcao": "incerto",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "Finimize",
+       "url": "https://finimize.com/content/turkeys-central-bank-spent-12-billion-defending-reserves",
+       "data": "2026-11-24",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Bolsa de Israel sobe 2,06% na semana e shekel ganha cerca de 1% contra o dólar",
+     "resumo": "Na semana até 27/11, o TA-35 subiu 2,06%. O shekel se fortaleceu cerca de 1% e recuperou só uma parte da queda recente.",
+     "data": "2026-11-27",
+     "status": "fato confirmado",
+     "regiao": "Oriente Médio",
+     "paises": [
+      "Israel"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "moeda",
+      "sobe e desce"
+     ],
+     "direcao": "alivia",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "Israel Investment Report",
+       "url": "https://israelinvestmentreport.substack.com/p/israel-investment-report-week-ending-a87",
+       "data": "2026-11-30",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    }
+   ],
+   "observar": [],
+   "descartados": [
+    {
+     "onde": "Banco aponta risco de a MSCI rebaixar a Turquia e queda de 23% da bolsa desde o recorde de maio",
+     "motivo": "data fora da janela (2026-10-19)"
+    }
+   ]
+  },
+  "África": {
+   "resumo": "A África está em Tensão (63), acima dos 49 do mês anterior. Marrocos puxa o número: o dirham perdeu 9,2% contra o dólar em 3 meses, e as notícias não mostram uma causa única. A África do Sul aliviou depois da alta da bolsa em 27/11. Nigéria e Quênia subiram por quedas pequenas da moeda.",
+   "paises": {
+    "África do Sul": "Está em Alerta (57), abaixo dos 84 do mês anterior. A bolsa JSE All Share ainda está 14,5% abaixo do topo de 12 meses, mais tensa que em 94% dos meses. O rand, a moeda sul-africana, perdeu 7,1% em 3 meses, mais tenso que em 78% dos meses. Em 18/11 a bolsa caiu 3,66% e o rand chegou ao pior nível do ano, com o dólar mais forte. Em 27/11 a bolsa subiu 2,02% e fechou a semana 3,96% mais alta. O sinal de oscilação diária está no mínimo (cerca de 0,2% ao dia).",
+    "Nigéria": "Está em Alerta (60), contra 17 no mês anterior. O único sinal em destaque é a moeda: a naira, a moeda nigeriana, perdeu 2,3% em 3 meses, mais tenso que em 60% dos meses. No fim de novembro, a demanda sazonal de empresas e importadores empurrou o câmbio oficial para perto de ₦1.394 por dólar. Em 1/12 ele voltou a ₦1.380,55. O dólar no mercado paralelo custa cerca de 6,2% a mais que no oficial.",
+    "Quênia": "Está em Atenção (37), contra 4 no mês anterior. O sinal vem só da moeda: o xelim queniano perdeu 1,2% em 3 meses, mais tenso que em 37% dos meses. A perda é pequena. O xelim ficou numa faixa estreita, entre 128,9 e 130 por dólar, de fim de 2025 até setembro de 2026. As notícias não mostram um choque novo que explique a alta do termômetro. O Quênia ainda negocia um novo programa com o FMI, segundo o Rio Times, sem acordo fechado.",
+    "Marrocos": "Está em Crise (98), contra 90 no mês anterior. O dirham, a moeda marroquina, perdeu 9,2% contra o dólar em 3 meses, mais tenso que em 98% dos meses da história do país. As notícias não mostram uma causa única para essa queda. O dólar mais forte citado em novembro na África do Sul pode ser um fator comum, mas nenhuma fonte liga esse movimento ao dirham."
+   },
+   "noticias": [
+    {
+     "titulo": "Naira fecha 1/12 a ₦1.380,55 por dólar após pressão no fim de novembro",
+     "resumo": "Segundo dados do Banco Central da Nigéria, o câmbio oficial ficou em ₦1.380,55 por dólar em 1/12, levemente melhor que os ₦1.381,29 do fim de novembro. A demanda sazonal de empresas e importadores o havia levado para perto de ₦1.394. No mercado paralelo, o dólar custa de ₦1.450 a ₦1.465.",
+     "data": "2026-12-01",
+     "status": "fato confirmado",
+     "regiao": "África",
+     "paises": [
+      "Nigéria"
+     ],
+     "mexe_em": [
+      "moeda"
+     ],
+     "direcao": "incerto",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "Vanguard (Nigéria)",
+       "url": "https://www.vanguardngr.com/2026/12/dollar-to-naira-exchange-rate-today-december-2-2026/",
+       "data": "2026-12-02",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Tribune Online",
+       "url": "https://tribuneonlineng.com/naira-depreciates-against-dollar-at-official-fx-market-30",
+       "data": "2026-12-01",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "JSE sobe 2,02% e Top 40 fecha acima de 100 mil pontos pela 1ª vez",
+     "resumo": "Em 27/11, a bolsa sul-africana subiu 2,02%, puxada por mineradoras de platina e ouro, e acumulou alta de 3,96% na semana. O rand ficou em 17,35 por dólar, mais forte que os 17,53 do dia anterior.",
+     "data": "2026-11-27",
+     "status": "fato confirmado",
+     "regiao": "África",
+     "paises": [
+      "África do Sul"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "moeda"
+     ],
+     "direcao": "alivia",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "QNC News",
+       "url": "https://qncnews.com/2026/11/28/jse-all-share-jumps-2-02-per-cent-to-108783-as-top-40-closes-above-100000-for-the-first-time/",
+       "data": "2026-11-28",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Petróleo Brent sobe 4,5% com novos ataques no Golfo; refinaria Dangote estreia em alta",
+     "resumo": "Em 1/12, o Brent subiu 4,5% com novos ataques na região do Golfo. As ações da refinaria Dangote, da Nigéria, subiram 20% na estreia, e o índice da bolsa nigeriana caiu 0,22%. O rand ganhou 0,52% e foi a R$ 17,31 por dólar.",
+     "data": "2026-12-01",
+     "status": "fato confirmado",
+     "regiao": "África",
+     "paises": [
+      "Nigéria",
+      "África do Sul",
+      "Quênia"
+     ],
+     "mexe_em": [
+      "energia",
+      "bolsa",
+      "moeda"
+     ],
+     "direcao": "incerto",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "Daily News Egypt",
+       "url": "https://africa.dailynewsegypt.com/african-stock-markets-dangote-debut/",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Quênia: juro básico em 8,75% e xelim em faixa estreita",
+     "resumo": "O site do Banco Central do Quênia mostra o juro básico em 8,75%, com data de 7/10. Segundo o Rio Times, o xelim ficou entre 128,9 e 130 por dólar de fim de 2025 até setembro de 2026.",
+     "data": "2026-12-01",
+     "status": "fato confirmado",
+     "regiao": "África",
+     "paises": [
+      "Quênia"
+     ],
+     "mexe_em": [
+      "juros",
+      "moeda"
+     ],
+     "direcao": "alivia",
+     "relevancia": 2,
+     "fontes": [
+      {
+       "veiculo": "Banco Central do Quênia",
+       "url": "https://www.centralbank.go.ke/forex/",
+       "data": "2026-12-01",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Rio Times",
+       "url": "https://www.riotimesonline.com/kenya-economy-nairobi-2026/",
+       "data": "2026-11-08",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    }
+   ],
+   "observar": [],
+   "descartados": [
+    {
+     "onde": "Bolsa de Joanesburgo cai 3,66% e rand chega ao pior nível do ano",
+     "motivo": "data fora da janela (2026-11-18)"
+    }
+   ]
+  },
+  "Ásia e Pacífico": {
+   "resumo": "A região está em Tensão (66), quase igual ao mês passado (65). Coreia do Sul e Indonésia têm bolsas cerca de 40% abaixo do topo de 12 meses. Na Coreia, a bolsa sobe há cinco dias e o termômetro caiu de 89 para 71. Na Indonésia, a rupiah bateu mínima histórica e o termômetro subiu de 61 para 80.",
+   "paises": {
+    "Japão": "O Nikkei está 16,6% abaixo do topo de 12 meses, mais tenso que em 76% dos meses da história. Em 2/12 ele fechou em alta de 0,50%, a 60.632 pontos. O iene perdeu 2,5% em 3 meses, mas as notícias da semana não mostram uma causa única para isso.",
+    "China": "O índice de Xangai está 13,9% abaixo do topo de 12 meses. O termômetro caiu de 58 para 51. O yuan ganhou 0,7% em 3 meses, variação pequena. Investidores esperam novas medidas de apoio depois que Pequim prometeu reforçar o apoio estatal ao mercado de ações.",
+    "Hong Kong": "O Hang Seng está 18,5% abaixo do topo de 12 meses e caiu mais de 1% em 2/12, para perto de 22.500 pontos. Foi uma das poucas bolsas da região em queda no dia. As notícias da semana não mostram uma causa única para a queda desde o topo.",
+    "Índia": "A bolsa indiana está só 1,7% abaixo do topo, então o sinal de bolsa é baixo. O que pesa é a rupia, que ganhou 3,0% em 3 meses, variação maior que em 72% dos meses. As notícias da semana não mostram uma causa única. O Nifty 50 caiu 0,83% em 2/12.",
+    "Coreia do Sul": "O Kospi está 42,0% abaixo do topo de 12 meses, mais tenso que em 95% dos meses. Mesmo assim o termômetro caiu de 89 para 71. O Kospi subiu cinco dias seguidos, com compras de estrangeiros e exportações fortes de chips. O governo e o setor financeiro também ativaram um fundo para estabilizar o mercado. O won ganhou 2,4% em 3 meses.",
+    "Austrália": "A bolsa está só 2,2% abaixo do topo. O peso está na moeda: o dólar australiano perdeu 7,3% em 3 meses, mais que em 84% dos meses da história. As notícias da semana não mostram uma causa única para essa queda. O ASX 200 subiu cerca de 0,5% em 2/12.",
+    "Indonésia": "O termômetro subiu de 61 para 80. A bolsa de Jacarta está 40,1% abaixo do topo de 12 meses. A rupiah indonésia perdeu 3,1% em 3 meses e atingiu mínima recorde de 18.397 por dólar em 1/12, segundo a Reuters. Isso veio depois que o superávit comercial de outubro caiu pela metade.",
+    "Taiwan": "A moeda é o sinal mais pesado: o dólar taiwanês perdeu 3,8% em 3 meses, mais que em 85% dos meses. O Taiex está 16,6% abaixo do topo. Ele caiu 0,85% em 2/12, em dia de dúvidas sobre a Nvidia, grande cliente do setor de chips da ilha. As notícias não mostram uma causa única para a moeda.",
+    "Singapura": "O Straits Times está 13,8% abaixo do topo de 12 meses e o termômetro subiu de 56 para 62. O dólar de Singapura perdeu 1,5% em 3 meses, variação moderada. As notícias da semana não mostram uma causa única. Em 2/12 a bolsa recuou 0,15%."
+   },
+   "noticias": [
+    {
+     "titulo": "Rupiah indonésia bate mínima recorde de 18.397 por dólar",
+     "resumo": "Segundo a Reuters, a moeda chegou a esse nível em 1/12, depois que o superávit comercial de outubro caiu pela metade. A bolsa de Jacarta subiu 1,39% no mesmo dia.",
+     "data": "2026-12-01",
+     "status": "fato confirmado",
+     "regiao": "Ásia e Pacífico",
+     "paises": [
+      "Indonésia"
+     ],
+     "mexe_em": [
+      "moeda",
+      "bolsa"
+     ],
+     "direcao": "pressiona",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "The Library (citando Reuters)",
+       "url": "https://thelibraryestate.com/indonesia-markets-midday-update-rupiah-pressure-and-overbought-signals-keep-jci-lower-dec-2-2026/",
+       "data": "2026-12-02",
+       "confiavel": false
+      },
+      {
+       "veiculo": "JournalArta Global",
+       "url": "https://journalarta.com/en/2026/12/01/ihsg-today-jakarta-shares-close-higher-as-rupiah-weakens/",
+       "data": "2026-12-01",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Coreia do Sul ativa fundo de 10,76 tri de wons e Kospi sobe 6,21% em 30/11",
+     "resumo": "O Kospi fechou a 5.221 pontos, alta de 6,21%, com compra líquida de 2,88 tri de wons por estrangeiros. Autoridades e setor financeiro concordaram em ampliar o fundo para 20 tri de wons.",
+     "data": "2026-11-30",
+     "status": "operação em curso",
+     "regiao": "Ásia e Pacífico",
+     "paises": [
+      "Coreia do Sul"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce"
+     ],
+     "direcao": "alivia",
+     "relevancia": 5,
+     "fontes": [
+      {
+       "veiculo": "Seoul Economic Daily",
+       "url": "https://en.sedaily.com/economy/2026/12/01/korea-stocks-rebound-on-market-stabilization-fund-eyes-turn",
+       "data": "2026-12-01",
+       "confiavel": false
+      },
+      {
+       "veiculo": "MoneyToday",
+       "url": "https://www.mt.co.kr/en/stock/2026/12/01/2026120115573416301",
+       "data": "2026-12-01",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Kospi sobe pelo quinto dia, com estrangeiros comprando 6,1 tri de wons em quatro dias",
+     "resumo": "O Kospi fechou em alta de 1,22%, a 5.348 pontos, em 2/12. Chips da Samsung e da SK hynix subiram. O won fechou a 1.326,2 por dólar.",
+     "data": "2026-12-02",
+     "status": "fato confirmado",
+     "regiao": "Ásia e Pacífico",
+     "paises": [
+      "Coreia do Sul"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "moeda"
+     ],
+     "direcao": "alivia",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "Korea Times",
+       "url": "https://koreatimes.co.kr/economy/20261202/kospi-pares-3-intraday-gain-as-nvidia-ceos-testimony-weighs",
+       "data": "2026-12-02",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Korea JoongAng Daily",
+       "url": "https://www.koreajoongangdaily.com/business/kospi-closes-up-121-as-winning-streak-continues-on-ai-boost/13000636",
+       "data": "2026-12-01",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Testemunho do presidente da Nvidia no Congresso dos EUA reabre dúvidas sobre IA",
+     "resumo": "Em 2/12, relatos de que a Nvidia ignorou sinais de contrabando de chips para a China e a insatisfação de parlamentares deixaram as bolsas asiáticas mistas. O Taiex caiu 0,85%, o Hang Seng 1,16% e o Nikkei subiu 0,95% na manhã.",
+     "data": "2026-12-02",
+     "status": "fato confirmado",
+     "regiao": "Ásia e Pacífico",
+     "paises": [
+      "Taiwan",
+      "Hong Kong",
+      "Japão",
+      "Coreia do Sul"
+     ],
+     "mexe_em": [
+      "bolsa",
+      "sobe e desce"
+     ],
+     "direcao": "incerto",
+     "relevancia": 4,
+     "fontes": [
+      {
+       "veiculo": "Investing.com",
+       "url": "https://investing.com/news/stock-market-news/asian-stocks-lose-momentum-as-nvidia-scrutiny-revives-ai-trade-jitters-5060310",
+       "data": "2026-12-02",
+       "confiavel": false
+      },
+      {
+       "veiculo": "Korea Times",
+       "url": "https://koreatimes.co.kr/economy/20261202/kospi-pares-3-intraday-gain-as-nvidia-ceos-testimony-weighs",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    },
+    {
+     "titulo": "Bolsas da China esperam novo estímulo após promessa de Pequim de apoiar o mercado",
+     "resumo": "Pequim prometeu reforçar o apoio estatal ao mercado de capitais. Em 2/12, ações da China continental oscilaram pouco, e Xangai subiu cerca de 0,3%.",
+     "data": "2026-12-02",
+     "status": "ameaça ou declaração",
+     "regiao": "Ásia e Pacífico",
+     "paises": [
+      "China",
+      "Hong Kong"
+     ],
+     "mexe_em": [
+      "bolsa"
+     ],
+     "direcao": "incerto",
+     "relevancia": 3,
+     "fontes": [
+      {
+       "veiculo": "Investing.com",
+       "url": "https://investing.com/news/stock-market-news/asian-stocks-lose-momentum-as-nvidia-scrutiny-revives-ai-trade-jitters-5060310",
+       "data": "2026-12-02",
+       "confiavel": false
+      }
+     ],
+     "fonte_de_primeira_linha": false
+    }
+   ],
+   "observar": [
+    {
+     "data": "2026-12-02",
+     "evento": "Desdobramentos do testemunho do presidente da Nvidia no Congresso dos EUA",
+     "por_que_importa": "Ações de chips têm peso grande nas bolsas de Coreia do Sul, Taiwan e Japão.",
+     "url": ""
+    },
+    {
+     "data": "2026-12-02",
+     "evento": "Ampliação do fundo de estabilização do mercado na Coreia do Sul, de 10 para 20 tri de wons",
+     "por_que_importa": "O fundo está sendo usado para dar apoio à bolsa depois da forte queda desde o topo.",
+     "url": "https://www.mt.co.kr/en/stock/2026/12/01/2026120115573416301"
+    },
+    {
+     "data": "2026-12-02",
+     "evento": "Rupiah indonésia e sinais do Banco da Indonésia",
+     "por_que_importa": "A moeda está perto da mínima recorde e pesa no termômetro do país.",
+     "url": "https://thelibraryestate.com/indonesia-markets-midday-update-rupiah-pressure-and-overbought-signals-keep-jci-lower-dec-2-2026/"
+    }
+   ],
+   "descartados": [
+    {
+     "onde": "Bolsa de Jacarta acumula queda de cerca de 41% em 2026, mostra levantamento até 31/10",
+     "motivo": "data fora da janela (2026-10-31)"
+    }
+   ]
+  }
+ },
+ "modo": "claude (claude-sonnet-5-5)"
+}

@@ -1,0 +1,66 @@
+{
+ "aprovado": true,
+ "panorama": {
+  "aprovado": true,
+  "problemas": []
+ },
+ "series_que_falharam": [],
+ "noticias": 29,
+ "descartes": [
+  {
+   "onde": "Banco da Inglaterra eleva os juros a 4% por 8 votos a 1",
+   "motivo": "data fora da janela (2026-11-05)"
+  },
+  {
+   "onde": "Banco aponta risco de a MSCI rebaixar a Turquia e queda de 23% da bolsa desde o recorde de maio",
+   "motivo": "data fora da janela (2026-10-19)"
+  },
+  {
+   "onde": "Bolsa de Joanesburgo cai 3,66% e rand chega ao pior nível do ano",
+   "motivo": "data fora da janela (2026-11-18)"
+  },
+  {
+   "onde": "Bolsa de Jacarta acumula queda de cerca de 41% em 2026, mostra levantamento até 31/10",
+   "motivo": "data fora da janela (2026-10-31)"
+  }
+ ],
+ "modo_correspondente": "claude (claude-sonnet-5-5)",
+ "agentes": [
+  {
+   "agente": "Coletor mundial",
+   "segundos": 207.4,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Analista mundial",
+   "segundos": 3.7,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Banco Central",
+   "segundos": 2.4,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Cotações das empresas",
+   "segundos": 10.3,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Correspondente",
+   "segundos": 293.5,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Panorama",
+   "segundos": 0.0,
+   "ok": true,
+   "erro": null
+  }
+ ]
+}
