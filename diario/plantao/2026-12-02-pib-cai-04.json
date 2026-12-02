@@ -1,0 +1,114 @@
+{
+ "titulo": "PIB cai 0,4%: o que significa para você e para o dólar",
+ "descricao": "PIB do Brasil caiu 0,4% no 3º trimestre, a primeira queda desde 2021, e veio pior que o esperado. Veja o que o IBGE confirmou e o que muda para você.",
+ "palavra_chave": "pib cai 0,4%",
+ "lead": "O PIB do Brasil caiu 0,4% no terceiro trimestre de 2026, ante o segundo, segundo o IBGE, que divulgou o dado em 2 de dezembro. É a primeira queda nessa comparação desde o segundo trimestre de 2021. O resultado ficou abaixo da expectativa de economistas ouvidos pela Reuters, que previam queda de 0,3%.",
+ "o_que_se_sabe": [
+  {
+   "texto": "O IBGE informou que o PIB recuou 0,4% no terceiro trimestre de 2026 ante o segundo, na série com ajuste sazonal (que tira efeitos do calendário). É a primeira queda nessa comparação desde o segundo trimestre de 2021.",
+   "fonte_url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos",
+   "data": "2026-12-02",
+   "veiculo": "IBGE (Agência de Notícias)",
+   "confiavel": true
+  },
+  {
+   "texto": "O mercado esperava algo um pouco melhor. A pesquisa da Reuters previa queda de 0,3% sobre o trimestre anterior e alta de 1,2% sobre um ano antes. O resultado anual foi de 1,1%.",
+   "fonte_url": "https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/",
+   "data": "2026-12-02",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  },
+  {
+   "texto": "Os serviços, setor de maior peso, caíram 0,4% e foram a principal influência no resultado. É a primeira queda do setor nessa comparação desde o segundo trimestre de 2020. Três das sete atividades de serviços recuaram: comércio, informação e comunicação, e administração pública. A agropecuária (0,6%) e a indústria (1,0%) cresceram.",
+   "fonte_url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos",
+   "data": "2026-12-02",
+   "veiculo": "IBGE (Agência de Notícias)",
+   "confiavel": true
+  },
+  {
+   "texto": "Na comparação com o terceiro trimestre de 2025, a economia ainda cresceu 1,1%. Em quatro trimestres, o PIB acumula alta de 2,0%, a menor taxa desde o primeiro trimestre de 2021.",
+   "fonte_url": "https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/",
+   "data": "2026-12-02",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  },
+  {
+   "texto": "O IBGE revisou números anteriores. O crescimento do segundo trimestre de 2026 passou de 0,5% para 0,3%, e o PIB de 2025 passou de alta de 2,3% para 2,5%. Os investimentos (formação bruta de capital fixo, como máquinas e equipamentos) recuaram 0,4%.",
+   "fonte_url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos",
+   "data": "2026-12-02",
+   "veiculo": "IBGE (Agência de Notícias)",
+   "confiavel": true
+  },
+  {
+   "texto": "A taxa de investimento ficou em 16,8% do PIB no terceiro trimestre, abaixo dos 17,1% do mesmo período de 2025.",
+   "fonte_url": "https://www.encontra25demarco.com.br/pib-do-brasil-recua-04-no-terceiro-trimestre-de-2026/",
+   "data": "2026-12-02",
+   "veiculo": "Encontra 25 de Março",
+   "confiavel": false
+  },
+  {
+   "texto": "O dólar à vista fechou a terça-feira (1º/12) em alta de 0,29%, a R$ 5,5865. Na quarta, abriu em queda, a R$ 5,568 às 9h15. Às 10h45, estava em alta de 0,18%, a R$ 5,596, segundo o Mercado Hoje.",
+   "fonte_url": "https://istoedinheiro.com.br/dolar-hoje-02-12-2026-pib-leiloes-bc",
+   "data": "2026-12-02",
+   "veiculo": "Istoé Dinheiro",
+   "confiavel": true
+  },
+  {
+   "texto": "O Banco Central fez às 10h30 dois leilões de linha simultâneos, com oferta total de até US$ 2 bilhões. Nesse tipo de leilão, o BC vende dólares com compromisso de recompra mais tarde. A liquidação das vendas está prevista para 4 de janeiro de 2027.",
+   "fonte_url": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-hoje-cai-a-r-5-57-com-recuo-do-pib-e-leiloes-do-banco-central-no-radar",
+   "data": "2026-12-02",
+   "veiculo": "Portal do Agronegócio",
+   "confiavel": false
+  }
+ ],
+ "linha_do_tempo": [
+  {
+   "texto": "O boletim Focus, do Banco Central, projeta alta de 1,7% do PIB em 2026, antes da divulgação do dado do terceiro trimestre.",
+   "fonte_url": "https://ultimasnoticias.inf.br/noticia/pib-brasileiro-recua-04-no-terceiro-trimestre-de-2026-aponta-ibge/",
+   "data": "2026-11-30",
+   "veiculo": "Últimas Notícias",
+   "confiavel": false
+  },
+  {
+   "texto": "O dólar à vista fecha em alta de 0,29%, a R$ 5,5865.",
+   "fonte_url": "https://istoedinheiro.com.br/dolar-hoje-02-12-2026-pib-leiloes-bc",
+   "data": "2026-12-01",
+   "veiculo": "Istoé Dinheiro",
+   "confiavel": true
+  },
+  {
+   "texto": "O IBGE divulga que o PIB do terceiro trimestre caiu 0,4%, a primeira queda trimestral desde 2021.",
+   "fonte_url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos",
+   "data": "2026-12-02",
+   "veiculo": "IBGE (Agência de Notícias)",
+   "confiavel": true
+  },
+  {
+   "texto": "O Banco Central realiza dois leilões de linha de até US$ 2 bilhões e, às 11h30, o leilão regular de rolagem de swap cambial.",
+   "fonte_url": "https://mercadohoje.uai.com.br/2026/12/02/dolar-hoje-02-12-2026",
+   "data": "2026-12-02",
+   "veiculo": "Mercado Hoje",
+   "confiavel": false
+  }
+ ],
+ "o_que_nao_se_sabe": [
+  "Se a queda é pontual ou o início de uma sequência. Isso não foi confirmado por nenhuma fonte. O dado é de um único trimestre e depende dos próximos números.",
+  "O que o Banco Central fará com a Selic, a taxa básica de juros. O Canal Rural cita apostas de manutenção na próxima reunião, mas é leitura do mercado, não decisão do Copom.",
+  "Quanto o PIB pesou no câmbio. O dólar caiu e subiu ao longo da manhã, e os veículos também citam o exterior, com queda do dólar ante outras moedas emergentes e alta do petróleo e do minério de ferro. Não dá para separar cada efeito.",
+  "Quanto o BC efetivamente vendeu nos leilões de linha. As fontes consultadas informam a oferta de até US$ 2 bilhões, mas não trazem o resultado.",
+  "Por que o comércio e o investimento caíram. O IBGE aponta os setores. A Gazeta do Paraná cita juros altos e endividamento das famílias como pano de fundo, mas essa explicação não consta da nota do IBGE.",
+  "Se a projeção de crescimento para 2026 vai mudar. O boletim Focus de 30/11, anterior ao PIB, previa alta de 1,7% no ano."
+ ],
+ "o_que_muda_para_voce": [
+  "O PIB é a soma de tudo que o país produz. A queda de 0,4% é contra o trimestre anterior. Contra um ano antes, a economia ainda cresceu 1,1%.",
+  "Um trimestre de queda não é o que se chama de recessão técnica, que costuma exigir dois trimestres seguidos de queda. O dado sozinho não altera salário, benefício ou rendimento já contratado.",
+  "A atividade mais fraca é um dos fatores que o Banco Central observa ao decidir a Selic. Se os juros mudarem, mudam o custo de financiamentos e o rendimento de aplicações atreladas à Selic.",
+  "O dólar mais caro encarece produtos importados e viagens. Os leilões de linha são vendas temporárias de dólar pelo BC e não fixam o preço da moeda."
+ ],
+ "como_se_proteger": [],
+ "slug": "pib-cai-04",
+ "publicado_em": "2026-12-02T11:44:45.823769",
+ "atualizado_em": "2026-12-02T11:44:45.823769",
+ "assunto": "O PIB do Brasil caiu 0,4% no terceiro trimestre, divulgado em 2/12. É a primeira queda trimestral desde 2021 e veio pior que a expectativa do mercado, de retração de 0,3%. O dólar à vista oscilou perto de R$ 5,57 a R$ 5,60 na manhã, depois de fechar a R$ 5,5865 na terça. O Banco Central fez dois leilões de linha de até US$ 2 bilhões. Status: fato confirmado por veículos de primeira linha. Falta o número oficial do IBGE e a conferência da fonte primária.",
+ "turno": "meio"
+}
