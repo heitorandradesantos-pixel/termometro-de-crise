@@ -40,8 +40,8 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] "Dobre seu dinheiro em 30 dias": a conta que desmonta a promessa
 - [x] Perdi dinheiro, e agora? Os 3 primeiros passos
 - [x] Como checar se a pessoa pode te indicar investimento (CVM)
-- [ ] "Renda passiva de R$ 10 mil por mês": quanto precisaria ter aplicado de verdade
-- [ ] Pirâmide: por que quem entra por último sempre paga a conta
+- [x] "Renda passiva de R$ 10 mil por mês": quanto precisaria ter aplicado de verdade
+- [x] Pirâmide: por que quem entra por último sempre paga a conta
 - [ ] "Robô que opera sozinho" e "trader que ganha todo dia": o que a CVM já disse
 - [ ] Print de lucro: por que ninguém posta o print do prejuízo
 - [ ] Dica quente de grupo de WhatsApp e Telegram: quem ganha com ela
@@ -77,7 +77,7 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] Imposto de Renda da renda fixa: a tabela que cai com o tempo
 - [x] IOF: por que sacar antes de 30 dias sai caro
 - [x] Come-cotas: o imposto que os fundos cobram duas vezes por ano
-- [ ] Inflação e juro real: quanto o seu dinheiro rendeu de verdade
+- [x] Inflação e juro real: quanto o seu dinheiro rendeu de verdade
 - [ ] Taxa de administração: 1% ao ano parece pouco, mas quanto é em 20 anos?
 ### 4. Juros compostos na prática
 - [ ] Juros compostos: a bola de neve explicada com R$ 500 por mês
