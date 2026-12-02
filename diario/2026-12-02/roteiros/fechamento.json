@@ -1,0 +1,189 @@
+{
+ "gancho": {
+  "formula": "Não foi o que você pensa",
+  "texto": "O termômetro do Brasil esfriou pra 53, e mesmo assim a bolsa caiu.",
+  "na_tela": "Brasil esfriou. A bolsa caiu.",
+  "nota": {
+   "especifico": 2,
+   "tensao": 2,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Não foi o que você pensa",
+   "texto": "O termômetro do Brasil esfriou pra 53, e mesmo assim a bolsa caiu.",
+   "na_tela": "Brasil esfriou. A bolsa caiu.",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Número + porquê",
+   "texto": "A bolsa caiu 1,06% hoje, e o motivo foi uma fala sem medida nenhuma.",
+   "na_tela": "Bolsa caiu 1,06%",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Antes e depois",
+   "texto": "A bolsa tá 17,4% abaixo do recorde, e hoje caiu mais 1,06%.",
+   "na_tela": "17,4% abaixo do recorde",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "O termômetro do Brasil esfriou pra 53, e mesmo assim a bolsa caiu.",
+  "O Ibovespa, a bolsa daqui, fechou em queda de 1,06%.",
+  "Luiz Carlos Trabuco Cappi reforçou o cuidado com as contas públicas, mas sem apresentar medidas.",
+  "É como prometer economizar e não mostrar a lista de compras.",
+  "Mas olha o termômetro: o Brasil saiu da Tensão e foi pra 53.",
+  "Isso é Alerta: ele olha vários sinais, não só a bolsa.",
+  "Lá fora, o Mundo tá em 58, em Alerta.",
+  "Pra amanhã: ver se vêm medidas, e sem decidir dinheiro no susto.",
+  "Foi susto ou exagero? Comenta SUSTO ou EXAGERO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "O termômetro do Brasil esfriou pra 53, e mesmo assim a bolsa caiu. O Ibovespa, a bolsa daqui, fechou em queda de 1,06%. Luiz Carlos Trabuco Cappi reforçou o cuidado com as contas públicas, mas sem apresentar medidas. É como prometer economizar e não mostrar a lista de compras. Mas olha o termômetro: o Brasil saiu da Tensão e foi pra 53. Isso é Alerta: ele olha vários sinais, não só a bolsa. Lá fora, o Mundo tá em 58, em Alerta. Pra amanhã: ver se vêm medidas, e sem decidir dinheiro no susto. Foi susto ou exagero? Comenta SUSTO ou EXAGERO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 109,
+ "segundos": 44,
+ "na_tela": [
+  {
+   "texto": "Brasil esfriou. A bolsa caiu.",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Ibovespa ▼1,06%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "Sem medidas",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 4,
+   "texto": "Brasil: 53",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 6,
+   "texto": "Mundo: 58",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 4,
+ "busca": "Ibovespa hoje: por que a bolsa caiu 1,06%",
+ "legenda": "Ibovespa hoje: por que a bolsa caiu 1,06%?\n\nO Ibovespa fechou em 172.776 pontos, 17,4% abaixo do recorde. Segundo o fechamento do Termômetro, Luiz Carlos Trabuco Cappi reforçou em 2/12 o compromisso com a responsabilidade fiscal, mas não apresentou medidas.\n\nMesmo assim, o termômetro do Brasil esfriou: foi pra 53 e saiu da faixa de Tensão pra Alerta. O Mundo está em 58, também em Alerta. O termômetro olha vários sinais, não só a bolsa.\n\nO que fica pra amanhã: ver se, além da fala, vêm medidas. Até lá, o passo calmo é não decidir dinheiro no susto de um dia.\n\nFoi susto ou exagero? Comenta SUSTO ou EXAGERO.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #ibovespa",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#ibovespa"
+ ],
+ "rua": {
+  "gancho": "A bolsa caiu 1,06% hoje, mas o Brasil esfriou no termômetro.",
+  "topicos": [
+   "Ibovespa fechou em queda de 1,06%, 17,4% abaixo do recorde, segundo o Termômetro.",
+   "Luiz Carlos Trabuco Cappi reforçou o cuidado com as contas públicas, mas sem medidas.",
+   "Brasil saiu da Tensão pra 53, Alerta. Mundo em 58, segundo o Termômetro.",
+   "Pra amanhã: ver se vêm medidas, sem decidir dinheiro no susto."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "É um fechamento com vários números do termômetro, que pede explicação calma e prova na tela.",
+ "tipo": "fechamento",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 6,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 1,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase \"O Ibovespa, a bolsa daqui, fechou em queda de 1,06%\": não diz o que isso muda no bolso de quem não investe. Acrescente uma fala de ponte, como \"se você não tem dinheiro na bolsa, não muda nada agora; se tem, o passo é calmo\", sem inventar número ou fato novo. Arredonde também o número: \"caiu pouco mais de 1%\", com o exato no cartão da tela.",
+   "Frase \"Isso é Alerta: ele olha vários sinais, não só a bolsa\": a fala traz muita ideia e pouca tradução (53, Tensão, Alerta, 58 em sequência). Separe em falas curtas e diga o que a faixa quer dizer em linguagem do dia a dia (\"sinal amarelo: atenção, mas sem pânico\"), com um só número por fala. Tire também o nome completo \"Luiz Carlos Trabuco Cappi\" da fala, ou deixe só \"o ministro da Fazenda\" se a fonte confirmar o cargo, com o nome no cartão.",
+   "Abertura \"O termômetro do Brasil esfriou pra 53, e mesmo assim a bolsa caiu\": está correta, mas lida como manchete, sem a reação do Heitor. Troque por algo como \"Cara, o termômetro esfriou e a bolsa caiu. Como pode?\". Na comparação \"É como prometer economizar e não mostrar a lista de compras\", ligue a imagem à conta de casa do ouvinte. No fim, o \"Eu sou o Heitor... Não recomendamos\" não aparece no roteiro. Inclua essa fala antes do bordão de encerramento."
+  ],
+  "veredito": "A peça acerta o tom sem alarde, o arquétipo, o gatilho de comentário SUSTO ou EXAGERO e a saída calma de não decidir no susto. Falta traduzir o que a queda significa para o bolso, aliviar a densidade de números e termos de faixa, e dar mais jeito de conversa do Heitor, incluindo a assinatura com o aviso de não recomendação."
+ },
+ "viral": {
+  "nota": 5,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 0,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"O termômetro do Brasil esfriou pra 53, e mesmo assim a bolsa caiu.\" exige que a pessoa já conheça o termômetro e não fala do bolso dela. Reescrita (mesmos fatos): \"A bolsa caiu 1,06% hoje. Mas o termômetro do Brasil esfriou pra 53. Como pode?\" O número e a contradição ficam na primeira frase e a pergunta segura quem nunca ouviu falar do Termômetro.\", \"Retenção: \"Luiz Carlos Trabuco Cappi reforçou o cuidado com as contas públicas, mas sem apresentar medidas.\" tem nome comprido e jargão, e não passa no Teste do CLT. Reescrita: \"O presidente do Bradesco falou em cuidar das contas do governo. Mas não mostrou nenhuma medida.\" Se o cargo não estiver confirmado na fonte, use \"Trabuco falou em cuidar das contas do governo. Mas não mostrou nenhuma medida.\" Depois, a comparação da lista de compras fica mais solta. Também \"Isso é Alerta: ele olha vários sinais, não só a bolsa.\" pede para entender faixas que a pessoa nunca viu. Reescrita: \"Por isso caiu a bolsa, mas o Brasil esfriou: o termômetro olha vários sinais, não só a bolsa. Saiu da Tensão e foi pra Alerta.\"\", \"Envio: o vídeo não tem motivo para mandar para alguém. Antes do pedido de comentar, acrescente um pedido concreto com o que já está na peça: \"Manda pra quem viu a bolsa cair hoje e ficou com medo de mexer no dinheiro.\" Assim a pessoa tem uma situação concreta para quem enviar, e o passo calmo (\"sem decidir dinheiro no susto\") serve de motivo para mandar.\""
+  ],
+  "veredito": "O fim puxa comentário bem (SUSTO ou EXAGERO) e o passo calmo está claro, mas o gancho depende de quem já conhece o termômetro, o meio tem nome e jargão pesados e não há motivo concreto para mandar o vídeo para alguém."
+ },
+ "apoios": [
+  {
+   "fala": 1,
+   "visual": "Slow push-in on a dim stock exchange trading floor at dusk, rows of empty desks and blank screens glowing with abstract red downward-sloping line graphs without any text or numbers, soft reflections on a polished floor, subtle camera dolly forward, cinematic lighting",
+   "texto_da_fala": "O Ibovespa, a bolsa daqui, fechou em queda de 1,06%.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow push-in on a dim stock exchange trading floor at dusk, rows of empty desks and blank screens glowing with abstract red downward-sloping line graphs without any text or numbers, soft reflections on a polished floor, subtle camera dolly forward, cinematic lighting. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 3,
+   "visual": "Overhead shot slowly tracking across a kitchen table with an empty shopping cart basket beside a blank sheet of paper and a pencil, a few fresh groceries (apples, bread, rice bag with no labels) scattered nearby, warm natural window light, gentle lateral camera slide, no text or writing visible",
+   "texto_da_fala": "É como prometer economizar e não mostrar a lista de compras.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Overhead shot slowly tracking across a kitchen table with an empty shopping cart basket beside a blank sheet of paper and a pencil, a few fresh groceries (apples, bread, rice bag with no labels) scattered nearby, warm natural window light, gentle lateral camera slide, no text or writing visible. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "Slow aerial orbit around a rotating globe-like view of Earth at night seen from space, city lights glowing amber across continents, a soft yellow glow on the horizon, smooth camera drift, no text, no flags, no logos",
+   "texto_da_fala": "Lá fora, o Mundo tá em 58, em Alerta.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow aerial orbit around a rotating globe-like view of Earth at night seen from space, city lights glowing amber across continents, a soft yellow glow on the horizon, smooth camera drift, no text, no flags, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "O termômetro do Brasil esfriou pra 53, e mesmo assim a bolsa caiu.\n\nO Ibovespa, a bolsa daqui, fechou em queda de 1,06%.\n\nLuiz Carlos Trabuco Cappi reforçou o cuidado com as contas públicas, mas sem apresentar medidas.\n\nÉ como prometer economizar e não mostrar a lista de compras.\n\nMas olha o termômetro: o Brasil saiu da Tensão e foi pra 53.\n\nIsso é Alerta: ele olha vários sinais, não só a bolsa.\n\nLá fora, o Mundo tá em 58, em Alerta.\n\nPra amanhã: ver se vêm medidas, e sem decidir dinheiro no susto.\n\nFoi susto ou exagero? Comenta SUSTO ou EXAGERO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-02",
+ "gerado_em": "2026-12-02T18:33:09.439348-03:00",
+ "enviado_whatsapp": "2026-12-02T18:34:10.890904-03:00"
+}
