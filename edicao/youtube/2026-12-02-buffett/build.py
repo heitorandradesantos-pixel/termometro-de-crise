@@ -204,6 +204,7 @@ CSS_EXTRA += """
 .linha{display:flex;align-items:center;gap:0;width:1700px;position:relative;margin:10px 0}.linha:before{content:"";position:absolute;left:0;right:0;top:50%;height:6px;background:#2A3A4D}
 .marco{flex:1;display:flex;flex-direction:column;align-items:center;gap:10px;position:relative;z-index:1}.marco i{width:30px;height:30px;border-radius:50%;background:#2A3A4D;border:6px solid #0E141B}
 .marco.on i{background:#F2C14E}.marco b{font-size:44px;color:#F2C14E;font-weight:900}.marco span{font-size:27px;color:#C9D3DE;max-width:260px;text-align:center;line-height:1.2}
+.foto{width:780px;height:520px;object-fit:cover;object-position:40% 30%;border-radius:22px;filter:grayscale(1) contrast(1.05);box-shadow:0 26px 70px rgba(0,0,0,.6);border:4px solid #2A3A4D}.foto.p{width:600px;height:400px}
 .vela{font-size:220px;line-height:1}.anos{font-size:64px;font-weight:900;color:#EEF2F5;letter-spacing:4px}
 """
 
@@ -225,8 +226,8 @@ cena(0, lambda D: f'''<div class="col c">{R("div","k","0.15","SE VOCÊ TIVESSE I
  {R("p","s lgs",D("w:quarenta e oito"),"hoje teria <b>US$ 48,5 milhões</b>")}
  {R("div","src","1.0",FOOL)}</div>''')
 
-cena(1, lambda D: f'''<div class="col c"><div class="vela r" data-d="0.15">🕯️</div>{R("h1","h xl","0.35","Warren <b>Buffett</b>")}
- {R("div","anos",D("w:aos noventa"),"1930 – 2026")}{R("p","s lgs",D("w:aos noventa|0.3"),"morreu aos <b>96 anos</b>")}</div>''')
+cena(1, lambda D: f'''<div class="col c"><div class="duo"><img class="foto r" data-d="0.1" src="foto.jpg"><div class="tx">{R("h1","h xl","0.35","Warren <b>Buffett</b>")}
+ {R("div","anos",D("w:aos noventa"),"🕯️ 1930 – 2026")}{R("p","s lgs",D("w:aos noventa|0.3"),"morreu aos <b>96 anos</b>")}</div></div></div>''')
 
 cena(2, lambda D: f'''<div class="col e">{R("div","k","0.2","NESTE VÍDEO")}
  <ul class="lista">{R("li","",D("w:quem ele foi"),"👤 Quem ele foi")}{R("li","",D("w:como ele ficou"),"💰 Como ele ficou tão rico")}{R("li","",D("w:e as lições"),"📚 As lições que ele deixou")}</ul>
@@ -241,8 +242,8 @@ cena(5, lambda D: f'''<div class="col c"><div class="pilha">
  {jornal("CNBC","1º de dezembro de 2026","Warren Buffett, o sábio bilionário dos investimentos, <em>morre aos 96 anos</em>",D("w:a berkshire hathaway"),"p b")}
  </div>{R("span","chip",D("p7"),"Causa da morte não divulgada")}</div>''')
 
-cena(8, lambda D: f'''<div class="col c"><div class="emo m r" data-d="0.15">🏆</div>{R("h1","h xl","0.35","O maior investidor<br><b>de todos os tempos</b>")}
- {R("p","s lgs",D("p9"),"Mas a história começa <b>bem pequena</b>")}</div>''')
+cena(8, lambda D: f'''<div class="col c"><div class="duo"><img class="foto r" data-d="0.1" src="foto2.jpg" style="filter:none;object-position:40% 25%"><div class="tx">{R("h2","h lg","0.35","🏆 O maior investidor<br><b>de todos os tempos</b>")}
+ {R("p","s lgs",D("p9"),"Mas a história começa <b>bem pequena</b>")}</div></div></div>''')
 
 cena(10, lambda D: f'''<div class="col c"><div class="duo">{R("div","emo g","0.15","🇺🇸")}
  <div class="tx">{R("div","k","0.25","1930")}{R("h2","h lg",D("w:omaha"),"Omaha, <b>Nebraska</b>")}
@@ -313,8 +314,8 @@ cena(37, lambda D: f'''<div class="col c">{R("div","k","0.2","UM DETALHE QUE POU
  <div class="duo">{R("div","emo","0.3","⏳")}<div class="tx">{R("h2","h lg","0.5","A maior parte da fortuna veio<br><b>depois dos 60 anos</b>")}
  {R("p","s lgs",D("p38"),"o tempo trabalhando, <b>ano depois de ano</b>")}</div></div></div>''')
 
-cena(39, lambda D: f'''<div class="col c">{R("div","k","0.2","FORTUNA ESTIMADA")}{R("div","bigt",D("w:cento e quarenta"),"+ US$ 140 bilhões")}
- {R("p","s lgs",D("p41"),"e viveu quase a vida inteira <b>de um jeito simples</b>")}
+cena(39, lambda D: f'''<div class="col c"><div class="duo"><img class="foto p r" data-d="0.1" src="foto3.jpg" style="filter:none;object-position:45% 25%"><div class="tx">{R("div","k","0.2","FORTUNA ESTIMADA")}{R("div","bigt",D("w:cento e quarenta"),"+ US$ 140 bi")}
+ {R("p","s lgs",D("p41"),"e viveu quase a vida inteira <b>de um jeito simples</b>")}</div></div>
  {R("div","src","1.0","Fonte: B3 Bora Investir (set/2026)")}</div>''')
 
 cena(42, lambda D: f'''<div class="col c">{R("div","k","0.2","O BILIONÁRIO MAIS SIMPLES DO MUNDO")}
@@ -372,7 +373,7 @@ cena(76, lambda D: f'''<div class="col c">{R("h1","h lg","0.25","Qual lição fa
  <div class="fx">{R("span","chip am","0.6","1")}{R("span","chip am","0.8","2")}{R("span","chip am","1.0","3")}{R("span","chip am","1.2","4")}{R("span","chip am","1.4","5")}</div>
  {R("p","s",D("p77"),"Comenta o número aqui embaixo 👇")}</div>''')
 
-cena(78, lambda D: f'''<div class="col c"><div class="vela r" data-d="0.15">🕯️</div>{R("h2","h lg","0.35","Warren Buffett · <b>1930 – 2026</b>")}
+cena(78, lambda D: f'''<div class="col c"><img class="foto p r" data-d="0.1" src="foto.jpg">{R("h2","h lg","0.35","🕯️ Warren Buffett · <b>1930 – 2026</b>")}
  {R("div","faixa",D("w:tempo e paciência"),"Tempo e paciência valem mais do que <b>qualquer atalho</b>")}</div>''')
 
 cena(79, lambda D: f"""<div class="col c fim"><div class="lg2 r" data-d="0.2">{LOGO}</div>{R("h1","h lg","0.5","Termômetro de Crise")}
