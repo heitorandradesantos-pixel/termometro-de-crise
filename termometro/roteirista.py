@@ -212,7 +212,7 @@ def montar(bruto: dict, chamada: str = "grupo") -> dict:
     linhas = [gancho["texto"].strip(), *falas, engajamento, BORDAO]
     texto = " ".join(linhas)
     hashtags = ["#" + _sem_acento(h.lstrip("#").replace(" ", "")).lower() for h in bruto.get("hashtags") or []]
-    hashtags = [h for h in hashtags if h not in HASHTAGS_PROIBIDAS][:5]
+    hashtags = padronizar_hashtags(hashtags)
     legenda = (bruto.get("legenda") or "").replace("\\n", "\n").strip()  # \n escrito como texto vira quebra
     if AVISO_LEGENDA not in legenda:
         legenda = f"{legenda}\n\n{AVISO_LEGENDA}"
@@ -443,6 +443,15 @@ DICAS = ("Dicas: celular na vertical, na altura dos olhos, luz de frente (janela
 # Hashtags que as redes barram: #cambio derruba o envio do Reel pela API da Meta (11/11);
 # #cvm foi removida pelo TikTok por "Diretrizes da Comunidade" (12/11).
 HASHTAGS_PROIBIDAS = {"#cambio", "#cvm"}
+
+# Padrão do Heitor (02/12/2026): sempre as mesmas 4 hashtags, na mesma ordem, e só 1 do assunto no fim.
+HASHTAGS_FIXAS = ["#termometrodecrise", "#educacaofinanceira", "#investimentos", "#semguru"]
+
+
+def padronizar_hashtags(sugeridas: list[str]) -> list[str]:
+    """As 4 fixas + a primeira hashtag do assunto sugerida que não seja fixa nem proibida."""
+    assunto = [h for h in sugeridas if h not in HASHTAGS_FIXAS and h not in HASHTAGS_PROIBIDAS and len(h) > 2]
+    return HASHTAGS_FIXAS + assunto[:1]
 
 
 LINHA = "━━━━━━━━━━━━━━━━━━"

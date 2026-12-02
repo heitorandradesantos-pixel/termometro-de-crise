@@ -70,6 +70,10 @@ as sugestões dele. A nota sai na mensagem de edição do WhatsApp ("🔥 Especi
   virais (bolso, assunto que o vizinho comenta) e 2 técnicos (investidor).
 
 ## Hashtags
+- Padrão fixo (pedido do Heitor em 02/12/2026, "funciona melhor padronizado"): sempre
+  `#termometrodecrise #educacaofinanceira #investimentos #semguru` + 1 hashtag do assunto (ex.: #selic, #inflacao,
+  #dolar, #rendafixa, #tesourodireto, #petroleo, #rendapassiva, #piramidefinanceira, #golpe, #warrenbuffett).
+  YouTube: no título dos Shorts vão #semguru, a do assunto e #shorts; na descrição, o padrão completo.
 - Nunca usar #cambio: a Meta recusa o envio de Reel com ela pela API (11/11), sinal de hashtag restrita.
 - Nunca usar #cvm: o TikTok removeu a hashtag por "Diretrizes da Comunidade" (12/11). O roteirista filtra as duas.
 

@@ -41,7 +41,7 @@ def test_roteiro_bom_passa_e_termina_com_engajamento_e_bordao():
     assert r["linhas"][-1] == roteirista.BORDAO == "Sem alarde. Eu sou só o termômetro!"
     assert roteirista.conferir(r, MATERIAL) == []
     assert 34 <= r["segundos"] <= 46 and r["retomada"] == 3
-    assert roteirista.AVISO_LEGENDA in r["legenda"] and r["legenda"].endswith("#ibovespa #dolar #mercadofinanceiro")
+    assert roteirista.AVISO_LEGENDA in r["legenda"] and r["legenda"].endswith("#termometrodecrise #educacaofinanceira #investimentos #semguru #ibovespa")
     assert "1,39%.\n\nE o dólar" in r["legenda"]  # quebra de linha escrita como texto vira quebra de verdade
     assert r["na_tela"][0]["texto"] == "Ibovespa *+1,39%*" and r["na_tela"][1]["fala"] == 1
 

@@ -35,7 +35,7 @@ Princípios:
 - Proibido: promessa de lucro ou de proteção garantida, alarmismo ("colapso", "vai quebrar"),
   recomendação de compra ou venda, códigos de ações, CAIXA ALTA para gritar, mais de 2 emojis por peça.
 - Instagram: primeira linha forte (é a única que aparece antes do "mais"), parágrafos curtos,
-  chamada para o link na bio, até 5 hashtags no fim, e a frase "Conteúdo educativo, não é recomendação de investimento."
+  chamada para o link na bio, as hashtags padrão no fim (#termometrodecrise #educacaofinanceira #investimentos #semguru + 1 do assunto), e a frase "Conteúdo educativo, não é recomendação de investimento."
 - X: uma ideia, até 270 caracteres, sem hashtags.
 - LinkedIn: tom profissional, 3 a 5 parágrafos curtos, termine com uma pergunta ao leitor.
 Respeite os limites de caracteres de cada campo. Registre tudo com a ferramenta registrar_copy."""

@@ -78,7 +78,7 @@ Técnicas, não frases para copiar:
 
 ## Legenda do post
 - Primeira linha = a busca que a pessoa faz no Google ou no Instagram ("dólar hoje", "Ibovespa hoje", "reforma tributária adiada"), em frase natural.
-- 2 a 4 parágrafos curtos, o aviso "Conteúdo educativo, não é recomendação de investimento." e 3 a 5 hashtags no fim.
+- 2 a 4 parágrafos curtos, o aviso "Conteúdo educativo, não é recomendação de investimento." e as hashtags padrão no fim: `#termometrodecrise #educacaofinanceira #investimentos #semguru` + 1 do assunto (o robô monta sozinho).
 
 ## Como soa gente, não robô
 Corte palavras que entregam texto de máquina: mergulhar, desvendar, jornada, alavancar, potencializar, robusto,
