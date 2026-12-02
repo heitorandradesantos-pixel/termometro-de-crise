@@ -1,0 +1,74 @@
+{
+ "saida": "renda-passiva-10-mil-editado.mp4",
+ "fim": 56.11,
+ "remover": [],
+ "corrigir": [
+  [
+   [
+    "6",
+    "%"
+   ],
+   [
+    "6%"
+   ]
+  ]
+ ],
+ "nomes": [],
+ "destaques": "\\d|passiva|sonho|guru|culpa|reserva|calculadora|milhões",
+ "cartoes": [
+  [
+   0.4,
+   4.4,
+   "\"Renda passiva de *R$ 10 mil por mês*\"",
+   ""
+  ],
+  [
+   11.1,
+   15.6,
+   "R$ 10 mil por mês = *R$ 120 mil por ano*",
+   ""
+  ],
+  [
+   15.8,
+   21.7,
+   "Renda fixa, tirando imposto e inflação: *~6,3% ao ano* de ganho real",
+   "Fonte: Banco Central (Selic 13,75%) e IBGE (IPCA 4,63%)"
+  ],
+  [
+   24.2,
+   28.1,
+   "Precisaria de *quase R$ 2 milhões* aplicados",
+   "Conta própria: R$ 120 mil ÷ 6,3%"
+  ],
+  [
+   30.8,
+   36.4,
+   "Pouco e rápido = *venda de sonho*",
+   ""
+  ],
+  [
+   36.7,
+   38.6,
+   "Não é *culpa sua*",
+   ""
+  ],
+  [
+   42.0,
+   45.3,
+   "Passo seguro: *reserva primeiro*, depois aporte todo mês",
+   ""
+  ],
+  [
+   45.7,
+   49.6,
+   "Calculadora de juros compostos: *link na bio*",
+   ""
+  ],
+  [
+   49.9,
+   54.1,
+   "Já caiu numa promessa assim? *Comenta*",
+   ""
+  ]
+ ]
+}

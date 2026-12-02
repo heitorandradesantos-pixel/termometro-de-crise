@@ -1,0 +1,77 @@
+{
+ "saida": "piramide-quem-entra-por-ultimo-editado.mp4",
+ "fim": 54.95,
+ "remover": [
+  [
+   49.0,
+   52.85
+  ]
+ ],
+ "corrigir": [
+  [
+   [
+    "Você",
+    "é",
+    "alarde,"
+   ],
+   [
+    "Sem",
+    "alarde,"
+   ]
+  ]
+ ],
+ "nomes": [
+  "Brasil"
+ ],
+ "destaques": "\\d|pirâmide|crime|último|vergonha|sai|fora|conta|quebra",
+ "cartoes": [
+  [
+   0.1,
+   4.2,
+   "Pirâmide: por que *quem entra por último* paga a conta?",
+   ""
+  ],
+  [
+   9.0,
+   12.6,
+   "O dinheiro de quem entra *paga quem entrou antes*",
+   ""
+  ],
+  [
+   14.0,
+   21.8,
+   "Cada um traz 6: no 11º nível, *362 milhões* de pessoas",
+   "Conta própria: 6 elevado a 11"
+  ],
+  [
+   22.0,
+   26.4,
+   "O Brasil inteiro: *~213 milhões*",
+   "Fonte: IBGE (estimativa da população, 2025)"
+  ],
+  [
+   32.9,
+   35.5,
+   "Pirâmide é *crime contra a economia popular*",
+   "Fonte: Lei 1.521/1951, art. 2º, IX"
+  ],
+  [
+   35.7,
+   40.0,
+   "Caiu? *Não tem vergonha nenhuma*",
+   ""
+  ],
+  [
+   41.7,
+   45.2,
+   "Ganho depende de trazer gente? *Sai fora*",
+   "Fonte: CVM, alertas ao investidor"
+  ],
+  [
+   45.4,
+   48.8,
+   "Já te chamaram? *SIM ou NÃO*",
+   ""
+  ]
+ ]
+}

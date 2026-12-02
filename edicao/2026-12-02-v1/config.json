@@ -1,0 +1,117 @@
+{
+ "saida": "juro-real-editado.mp4",
+ "fim": 53.96,
+ "remover": [],
+ "corrigir": [
+  [
+   [
+    "promessas,",
+    "guru?"
+   ],
+   [
+    "promessas",
+    "de",
+    "guru?"
+   ]
+  ],
+  [
+   [
+    "de",
+    "CDI,"
+   ],
+   [
+    "do",
+    "CDI,"
+   ]
+  ],
+  [
+   [
+    "11",
+    "%"
+   ],
+   [
+    "11%"
+   ]
+  ],
+  [
+   [
+    "100",
+    "%"
+   ],
+   [
+    "100%"
+   ]
+  ],
+  [
+   [
+    "Sem",
+    "alerje,"
+   ],
+   [
+    "Sem",
+    "alarde,"
+   ]
+  ]
+ ],
+ "nomes": [
+  "CDB",
+  "CDI"
+ ],
+ "destaques": "\\d|real|inflação|guru|poupança|perd|rende|calculadora",
+ "cartoes": [
+  [
+   0.5,
+   6.2,
+   "Quanto o seu dinheiro rende *de verdade*?",
+   ""
+  ],
+  [
+   10.8,
+   15.2,
+   "CDB 100% do CDI, 1 ano, depois do imposto: *~11,3%*",
+   "Fonte: Banco Central (Selic 13,75%), IBGE (IPCA 12 meses até out/2026) e Receita Federal"
+  ],
+  [
+   15.3,
+   19.2,
+   "Inflação em 12 meses: *4,63%*",
+   "Fonte: IBGE (IPCA até outubro, 12/11/2026)"
+  ],
+  [
+   19.3,
+   25.2,
+   "Ganho de verdade: *~6,3%*",
+   "Conta própria: 1,113 ÷ 1,0463 − 1"
+  ],
+  [
+   25.5,
+   28.8,
+   "Juro real = *o que sobra depois da inflação*",
+   ""
+  ],
+  [
+   34.3,
+   40.0,
+   "2020 e 2021: poupança *perdeu da inflação*",
+   "Fonte: Banco Central e IBGE"
+  ],
+  [
+   40.3,
+   44.8,
+   "Pergunte quanto rende *acima da inflação*",
+   ""
+  ],
+  [
+   45.0,
+   48.2,
+   "Calculadora de inflação: *link na bio*",
+   ""
+  ],
+  [
+   48.6,
+   51.6,
+   "Sabia? *SIM ou NÃO*",
+   ""
+  ]
+ ]
+}
