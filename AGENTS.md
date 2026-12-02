@@ -42,6 +42,7 @@ funil de venda do e-book "Manual do Investidor". Contexto completo: `termometro/
 - Hashtags proibidas: `#cambio`, `#cvm`. Nada de bingo neste projeto.
 - No máximo 6 roteiros por dia no WhatsApp: a pauta das 6h17 manda 5 colas (desde 01/12: 2 de mercado nacional do momento + 1 de educação + 2 da linha "Sem guru", sempre com a consequência; posicionamento em `marca.md`; formato e limites em `termometro/manuais/trilha_investimentos.md`; registro em `diario/AAAA-MM-DD/colas.md`) e a 6ª vaga fica para a notícia quente da tarde (Plantão). O balanço da bolsa (fechamento, 18h17) é fixo e fica fora do limite. Só passa do limite algo bombástico, com `"urgente": true`. Referências: manhã, tarde e noite.
 - A legenda do post NÃO vai no WhatsApp: ela vai na conversa com o Heitor, junto com o vídeo editado.
+- Vídeo longo novo no YouTube: assim que o Heitor manda o link, avisar no grupo de avisos (whatsapp.yml acao=video, texto com o link no campo aviso).
 - Commit só de conteúdo/ferramenta que não muda o site: adicionar `[CF-Pages-Skip]` na mensagem.
 - Vídeo que veio do app Fotos (`copy_*.mov`): transcrever cada arquivo do jeito que veio; conferir a sincronia com `-e`.
 

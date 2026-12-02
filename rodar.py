@@ -296,7 +296,7 @@ def main() -> None:
     p.add_argument("--diario", action="store_true", help="atualização de dia útil (mundo, notícias e panorama)")
     p.add_argument("--parcial", action="store_true", help="leitura do meio do dia: só os números do mundo")
     p.add_argument("--plantao", action="store_true", help="Plantão: notícia de dinheiro do momento, com fonte")
-    p.add_argument("--whatsapp", choices=["preparar", "concluir", "roteiros", "fimdesemana", "ideias", "ranking"],
+    p.add_argument("--whatsapp", choices=["preparar", "concluir", "roteiros", "fimdesemana", "ideias", "ranking", "video"],
                    help="WhatsApp: prepara o envio do fechamento (card, balanço e panorama) ou registra o resultado")
     p.add_argument("--teste", action="store_true", help="WhatsApp: prepara o envio para o próprio número")
     p.add_argument("--tipo", choices=["fechamento", "abertura"], default="fechamento", help="WhatsApp: o que enviar")
@@ -344,6 +344,9 @@ def main() -> None:
             print(whatsapp.preparar_roteiros(DIARIO, dia, Path(a.pasta)))
         elif a.whatsapp == "ideias":
             print(whatsapp.preparar_ideias(DIARIO, Path(a.pasta)))
+        elif a.whatsapp == "video":
+            import os
+            print(whatsapp.preparar_video(Path(a.pasta), os.environ.get("AVISO_ROTEIROS", "")))
         elif a.whatsapp == "ranking":
             print(whatsapp.preparar_ranking(Path(a.pasta)))
         elif a.whatsapp == "fimdesemana":

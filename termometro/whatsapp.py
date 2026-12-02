@@ -138,6 +138,8 @@ def concluir(pasta_diario: Path, pasta_saida: Path) -> str:
         from . import referencias
         referencias.marcar_ideias(pasta_diario / "referencias", envio.get("ideias", []))
         return f"Ideias de Reels: {len(envio.get('ideias', []))} enviada(s) para a conversa do próprio número."
+    if tipo == "video":
+        return f"Vídeo novo: {'enviado para ' + resultado.get('destino', '') if resultado.get('ok') else 'o envio falhou'}."
     if tipo == "ranking":
         return "Ranking da semana: " + ("enviado para a conversa do próprio número." if resultado.get("ok") else "o envio falhou.")
     if envio.get("modo") == "sim" or resultado.get("ok"):
@@ -301,3 +303,25 @@ def preparar_ideias(pasta_diario: Path, pasta_saida: Path, maximo: int = 6) -> s
              "ideias": [k for k, _ in itens]}
     (pasta_saida / "envio.json").write_text(json.dumps(envio, ensure_ascii=False, indent=1))
     return f"{len(itens)} ideia(s) de Reel prontas para mandar (conversa do próprio número)."
+
+
+# ---------------------------------------------------------------- vídeo novo do YouTube (pedido do Heitor, 02/12/2026)
+
+def preparar_video(pasta_saida: Path, texto: str) -> str:
+    """Manda para o grupo de avisos da comunidade o aviso de vídeo novo no canal (texto pronto, com o link).
+
+    Respeita o modo do envio (WHATSAPP_ENVIO / whatsapp/modo.txt): "sim" vai para o grupo, "teste" para o próprio número.
+    """
+    texto = (texto or "").strip()
+    como = modo()
+    if como == "nao":
+        return "Envio ao WhatsApp desligado (whatsapp/modo.txt ou variável WHATSAPP_ENVIO)."
+    if "youtu" not in texto:
+        return "Vídeo novo: falta o link do YouTube no texto (campo aviso)."
+    if pasta_saida.exists():
+        shutil.rmtree(pasta_saida)
+    pasta_saida.mkdir(parents=True)
+    dia = pd.Timestamp.now(tz="America/Sao_Paulo").strftime("%Y-%m-%d")
+    envio = {"modo": como, "dia": dia, "tipo": "video", "textos": [texto]}
+    (pasta_saida / "envio.json").write_text(json.dumps(envio, ensure_ascii=False, indent=1))
+    return f"Aviso de vídeo novo pronto para enviar ({como})."
