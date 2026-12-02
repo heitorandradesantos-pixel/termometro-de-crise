@@ -1,0 +1,120 @@
+{
+ "titulo": "Ibovespa hoje, após queda de 2%: o que se sabe",
+ "descricao": "Ibovespa caiu 2,08% e o dólar subiu a R$ 5,5865 na terça (1º). Hoje, o mercado olha o PIB do 3º tri (9h) e o ADP dos EUA (10h15). Veja o que se sabe.",
+ "palavra_chave": "ibovespa hoje",
+ "lead": "O Ibovespa fechou a terça-feira (1º) em queda de 2,08%, aos 174.631 pontos, e o dólar subiu 0,33%, a R$ 5,5865. Nesta quarta (2), o mercado espera o PIB do 3º trimestre, às 9h, e o ADP dos EUA, às 10h15. Os futuros de Nova York operam sem direção única, segundo o InfoMoney.",
+ "o_que_se_sabe": [
+  {
+   "texto": "O Ibovespa, principal índice da bolsa brasileira, fechou em queda de 2,08% na terça (1º), aos 174.631,18 pontos. Em novembro, ele tinha subido 6,2%. Na terça, a mínima do dia foi de 174.616 pontos e a máxima, de 178.969.",
+   "fonte_url": "https://www.moneytimes.com.br/tempo-real-01-12-2026-davs-lils/",
+   "data": "2026-12-01",
+   "veiculo": "Money Times",
+   "confiavel": true
+  },
+  {
+   "texto": "O dólar à vista subiu 0,33% e fechou a R$ 5,5865. Segundo o Money Times, a alta acompanhou o dólar no exterior. O índice DXY, que mede o dólar frente a outras moedas fortes, subiu 0,31%, a 104,71 pontos.",
+   "fonte_url": "https://diariodosudoeste.com.br/ibovespa-cai-208-e-dolar-sobe-apos-discurso-de-trabuco/",
+   "data": "2026-12-01",
+   "veiculo": "Diário do Sudoeste",
+   "confiavel": false
+  },
+  {
+   "texto": "A queda da bolsa se aprofundou depois do primeiro discurso público de Luiz Carlos Trabuco como futuro ministro da Fazenda, no almoço da Febraban, em São Paulo. Ele reafirmou o compromisso com as metas fiscais e com a contenção das despesas. Antes da fala, o índice caía cerca de 1%, segundo o InfoMoney.",
+   "fonte_url": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
+   "data": "2026-12-01",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  },
+  {
+   "texto": "O InfoMoney atribui a queda à frustração com a falta de sinais concretos sobre ajustes na economia. O Bem Paraná cita também a incerteza sobre a equipe de Trabuco, a realização de lucros (venda para embolsar os ganhos de novembro) e a alta dos juros futuros. As ações de bancos pesaram no índice.",
+   "fonte_url": "https://www.bemparana.com.br/noticias/dolar-sobe-e-bolsa-recua-2-com-incertezas-sobre-equipe-de-trabuco/",
+   "data": "2026-12-01",
+   "veiculo": "Bem Paraná",
+   "confiavel": false
+  },
+  {
+   "texto": "O dólar também foi puxado por dados de emprego nos EUA. O relatório Jolts mostrou 7,739 milhões de vagas abertas em outubro, acima dos 7,450 milhões esperados. Dados fortes de emprego podem manter os juros americanos altos, o que tende a favorecer o dólar.",
+   "fonte_url": "https://arede.info/cotidiano/696727/ibovespa-despenca-mais-de-2-apos-discurso-de-trabuco-frustrar-mercado-dolar-sobe",
+   "data": "2026-12-01",
+   "veiculo": "A Rede",
+   "confiavel": false
+  },
+  {
+   "texto": "Hoje (2), o IBGE divulga o PIB do 3º trimestre às 9h, e o ADP, relatório de emprego privado dos EUA, sai às 10h15. O PIB é a soma de tudo o que o país produz. A mediana de 63 projeções, segundo a TV SIM Brasil, é de queda de 0,2% sobre o 2º tri. Seria a primeira queda trimestral desde 2021. Outra reportagem cita mediana de queda de 0,3%.",
+   "fonte_url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/01/por-que-pib-deve-cair-pela-primeira-vez",
+   "data": "2026-12-02",
+   "veiculo": "TV SIM Brasil",
+   "confiavel": false
+  },
+  {
+   "texto": "No exterior, os futuros de Nova York (contratos que indicam a abertura) oscilam. Nasdaq futuro: -0,89%; S&P 500 futuro: -0,29%; Dow Jones futuro: +0,08%. O InfoMoney liga o movimento a novas dúvidas sobre a Nvidia e o setor de inteligência artificial.",
+   "fonte_url": "https://www.infomoney.com.br/mercados/futuros-de-ny-oscilam-apos-depoimento-do-ceo-da-nvidia/",
+   "data": "2026-12-02",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  },
+  {
+   "texto": "As bolsas europeias avançam nesta quarta. O InfoMoney diz que o mercado reage à inflação da zona do euro, que desacelerou mais do que o esperado em novembro. As bolsas asiáticas operaram de forma mista, segundo o Investing.com.",
+   "fonte_url": "https://br.investing.com/news/stock-market-news/bolsas-asiaticas-perdem-forca-com-escrutinio-da-nvidia-e-temores-sobre-ia-2142358",
+   "data": "2026-12-02",
+   "veiculo": "Investing.com Brasil",
+   "confiavel": false
+  }
+ ],
+ "linha_do_tempo": [
+  {
+   "texto": "A bolsa abre em leve alta e vira para o negativo antes do discurso de Trabuco na Febraban.",
+   "fonte_url": "https://diariodosudoeste.com.br/ibovespa-cai-208-e-dolar-sobe-apos-discurso-de-trabuco/",
+   "data": "2026-12-01",
+   "veiculo": "Diário do Sudoeste",
+   "confiavel": false
+  },
+  {
+   "texto": "Ibovespa fecha em queda de 2,08%, aos 174.631 pontos. O dólar fecha em alta de 0,33%, a R$ 5,5865.",
+   "fonte_url": "https://www.moneytimes.com.br/tempo-real-01-12-2026-davs-lils/",
+   "data": "2026-12-01",
+   "veiculo": "Money Times",
+   "confiavel": true
+  },
+  {
+   "texto": "Projeções divulgadas na terça indicam queda de cerca de 0,2% do PIB do 3º trimestre. O IBC-Br, prévia do PIB calculada pelo Banco Central, já tinha recuado 0,9% no período.",
+   "fonte_url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/01/por-que-pib-deve-cair-pela-primeira-vez",
+   "data": "2026-12-01",
+   "veiculo": "TV SIM Brasil",
+   "confiavel": false
+  },
+  {
+   "texto": "Na madrugada, as bolsas asiáticas operam mistas. Os futuros de Nova York recuam com as dúvidas sobre a Nvidia.",
+   "fonte_url": "https://br.investing.com/news/stock-market-news/bolsas-asiaticas-perdem-forca-com-escrutinio-da-nvidia-e-temores-sobre-ia-2142358",
+   "data": "2026-12-02",
+   "veiculo": "Investing.com Brasil",
+   "confiavel": false
+  },
+  {
+   "texto": "Às 9h, o IBGE divulga o PIB do 3º trimestre. Às 10h15, sai o ADP dos EUA.",
+   "fonte_url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-02122026/",
+   "data": "2026-12-02",
+   "veiculo": "InfoMoney",
+   "confiavel": true
+  }
+ ],
+ "o_que_nao_se_sabe": [
+  "O resultado do PIB do 3º trimestre ainda não saiu. A queda de 0,2% ou 0,3% é projeção de analistas, não dado oficial. Só o IBGE confirma o número.",
+  "Não há número oficial do ADP, e as fontes consultadas não trazem a expectativa para ele. Não dá para dizer como o dado vai mexer com o dólar.",
+  "Os discursos do Banco Central Europeu (BCE) no dia não foram confirmados pelas fontes consultadas. Não há detalhe sobre quem fala nem o que dirá.",
+  "Ainda não foi confirmado como a bolsa e o dólar abrem. Segundo o AW Capital, citado pelo Brasil 247, a queda pode ter sido exagerada e ter relação com a realização de lucros. Outros analistas citam a falta de medidas concretas. As explicações são leituras, não fatos confirmados.",
+  "Não há data confirmada para Trabuco detalhar medidas de ajuste fiscal. Até agora, a fala tratou de metas e de contenção de despesas, sem números, segundo as fontes citadas."
+ ],
+ "o_que_muda_para_voce": [
+  "Quem tem ações ou fundos de ações pode ver o valor oscilar hoje. O Ibovespa já caiu 2,08% na terça, e o PIB e o ADP podem mexer com o humor do mercado.",
+  "O dólar a R$ 5,5865 deixa produtos importados, viagens e compras em lojas internacionais mais caros do que na segunda. Um novo movimento depende dos dados de hoje.",
+  "Um PIB negativo mostraria que a economia desacelerou com juros altos. Quem acompanha a Selic (juros básicos, hoje em 13,75% ao ano, segundo o Trademap) pode ouvir mais debate sobre cortes em 2027. Isso é leitura de analistas, não decisão do Banco Central.",
+  "Quem tem renda fixa atrelada à Selic ou ao IPCA não é afetado pela oscilação diária da bolsa. A variação do dia não muda o rendimento contratado."
+ ],
+ "como_se_proteger": [],
+ "slug": "ibovespa-hoje-0212",
+ "publicado_em": "2026-12-02T07:46:11.036756",
+ "atualizado_em": "2026-12-02T07:46:11.036756",
+ "assunto": "Mercado do dia (02/12): Ibovespa fechou ontem em queda de 2,08%, aos 174.631 pontos, e o dólar subiu 0,33%, a R$ 5,5865, depois da estreia pública de Trabuco; hoje o mercado olha o PIB do 3º tri (9h) e o ADP dos EUA (10h15).",
+ "turno": "manha"
+}
