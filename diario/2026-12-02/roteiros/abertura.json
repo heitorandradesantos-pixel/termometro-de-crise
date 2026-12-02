@@ -1,0 +1,202 @@
+{
+ "gancho": {
+  "formula": "Antes e depois",
+  "texto": "Depois de cair 2%, o Ibovespa abriu quase parado hoje.",
+  "na_tela": "Caiu 2%. Hoje abriu parado",
+  "nota": {
+   "especifico": 2,
+   "tensao": 1,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Antes e depois",
+   "texto": "Depois de cair 2%, o Ibovespa abriu quase parado hoje.",
+   "na_tela": "Caiu 2%. Hoje abriu parado",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "O termômetro do Brasil marcou 77 ontem. E hoje, como a bolsa abriu?",
+   "na_tela": "Brasil em 77. E hoje?",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  },
+  {
+   "formula": "O mundo chegou no seu bolso",
+   "texto": "O petróleo a US$ 95,84 pode chegar na sua gasolina.",
+   "na_tela": "Petróleo a US$ 95,84",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 0
+   }
+  }
+ ],
+ "linhas": [
+  "Depois de cair 2%, o Ibovespa abriu quase parado hoje.",
+  "Olha só: o Ibovespa abriu em 174.484 pontos, praticamente de lado.",
+  "O dólar também aliviou: R$ 5,58, queda de 0,14%.",
+  "Ontem, o termômetro do Brasil fechou em 77, na faixa de tensão.",
+  "Lá fora, a Europa está toda em alta, e Hong Kong caiu 1,04%.",
+  "E o que pouca gente olha: petróleo a US$ 95,84.",
+  "Petróleo mais caro costuma chegar na sua gasolina, com o tempo.",
+  "Calma: não decide nada no susto da manhã, só acompanha.",
+  "Manda pra quem se assustou com a queda de 2%.",
+  "E aí: alívio ou só uma pausa? Comenta aí.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Depois de cair 2%, o Ibovespa abriu quase parado hoje. Olha só: o Ibovespa abriu em 174.484 pontos, praticamente de lado. O dólar também aliviou: R$ 5,58, queda de 0,14%. Ontem, o termômetro do Brasil fechou em 77, na faixa de tensão. Lá fora, a Europa está toda em alta, e Hong Kong caiu 1,04%. E o que pouca gente olha: petróleo a US$ 95,84. Petróleo mais caro costuma chegar na sua gasolina, com o tempo. Calma: não decide nada no susto da manhã, só acompanha. Manda pra quem se assustou com a queda de 2%. E aí: alívio ou só uma pausa? Comenta aí. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 112,
+ "segundos": 45,
+ "na_tela": [
+  {
+   "texto": "Caiu 2%. Hoje abriu parado",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Ibovespa 174.484 pontos (▼0,08%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "Dólar R$ 5,58 (▼0,14%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 3,
+   "texto": "Brasil em 77 (Tensão)",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 4,
+   "texto": "Hang Seng ▼1,04%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 5,
+   "texto": "Petróleo Brent US$ 95,84 (▲1,11%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 8,
+   "texto": "Ibovespa, após queda de 2%",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 5,
+ "busca": "Ibovespa hoje: como a bolsa abriu nesta quarta",
+ "legenda": "Ibovespa hoje: como a bolsa abriu depois da queda de 2%.\n\nÀs 10h07, o Ibovespa estava em 174.484 pontos (▼0,08%) e o dólar, a R$ 5,58 (▼0,14%). Lá fora, a Europa está em alta e Hong Kong fechou em queda de 1,04%. O petróleo Brent está a US$ 95,84 (▲1,11%).\n\nNo último fechamento (01/12), o termômetro do Brasil estava em 77 (Tensão) e o do Mundo, em 66 (Tensão).\n\nLeia o destaque da manhã: Ibovespa hoje, após queda de 2%: o que se sabe. Link: https://termometrodecrise.com/noticias/plantao/ibovespa-hoje-0212\n\nEu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo. Conteúdo educativo, não é recomendação de investimento. Cotações: Yahoo Finance.\n\n#ibovespa #dolarhoje #bolsadevalores #educacaofinanceira #termometrodecrise",
+ "hashtags": [
+  "#ibovespa",
+  "#dolarhoje",
+  "#bolsadevalores",
+  "#educacaofinanceira",
+  "#termometrodecrise"
+ ],
+ "rua": {
+  "gancho": "Depois de cair 2%, o Ibovespa abriu quase parado hoje.",
+  "topicos": [
+   "Ibovespa abriu em 174.484 pontos, queda de 0,08%, segundo o Yahoo Finance.",
+   "Dólar a R$ 5,58, queda de 0,14%; Hong Kong fechou em queda de 1,04%.",
+   "Petróleo Brent a US$ 95,84, alta de 1,11%: pode pesar na gasolina.",
+   "Calma: não decide no susto da manhã, só acompanha o número e a fonte."
+  ]
+ },
+ "formato": "rua",
+ "por_que_formato": "É a abertura do dia, notícia quente de minutos atrás, que pede o \"tô aqui e preciso te contar\".",
+ "tipo": "abertura",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 6,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 1,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase \"Olha só: o Ibovespa abriu em 174.484 pontos, praticamente de lado\": o número exato e a palavra \"Ibovespa\" sem tradução quebram o Teste do CLT. Reescreva: \"Olha só: a bolsa abriu quase parada hoje, depois de cair 2% ontem.\" O número exato fica no cartão da tela e na legenda.",
+   "Frase \"Ontem, o termômetro do Brasil fechou em 77, na faixa de tensão\" e a linha de Hong Kong/Europa: há várias ideias e números em sequência, e nenhuma responde \"isso mexe no meu bolso?\". Corte Hong Kong e a Europa. Traduza o 77 pelo efeito (\"o termômetro tá em sinal amarelo\") e dê mais espaço ao que pesa no bolso: o petróleo e a gasolina.",
+   "Frase \"Petróleo mais caro costuma chegar na sua gasolina, com o tempo\": é o ponto que importa, mas fica solto, sem comparação viva e com \"US$ 95,84\" exato na fala. Diga \"o petróleo tá em uns 96 dólares o barril\" e ligue a uma cena do dia a dia, como o preço na bomba ou o tanque do carro ou da moto. O fim \"Calma: não decide nada no susto\" é bom. Falta só um passo simples, como \"olha o preço na bomba antes de encher o tanque\" (sem prometer nada). Quanto ao gancho, abrir com \"Cara, olha isso\" dá mais cara de conversa do que \"Depois de cair 2%...\"."
+  ],
+  "veredito": "A peça tem o tom certo (calma, sem alarde, sem recomendação, gatilho de comentário e fecho padrão), mas lê como boletim de mercado: número exato demais, termos sem tradução e pouco \\\"o que muda pro seu bolso\\\", só a gasolina no meio."
+ },
+ "viral": {
+  "nota": 6,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 1,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"Depois de cair 2%, o Ibovespa abriu quase parado hoje.\" é um fato de mercado, não uma lacuna do bolso de quem nunca ouviu falar do Termômetro. Quem não investe não se vê nessa frase. Reescrita, com o mesmo fato e puxando para o bolso: \"Cara, a bolsa caiu 2% e hoje abriu parada. Você viu o petróleo a US$ 95,84? Ele chega na sua gasolina.\" Outra opção, com identificação: \"Se você se assustou com a queda de 2% da bolsa ontem, olha como ela abriu hoje: parada.\"",
+   "Retenção: depois do gancho vêm quatro números seguidos (174.484 pontos, R$ 5,58, 77, 1,04%) e o termo \"faixa de tensão\", que é difícil de entender de primeira (Teste do CLT). Fale só o essencial e deixe o exato no cartão da tela. Reescrita de \"Ontem, o termômetro do Brasil fechou em 77, na faixa de tensão. Lá fora, a Europa está toda em alta, e Hong Kong caiu 1,04%.\": \"Ontem o termômetro do Brasil fechou em 77. Isso é tensão, sinal amarelo. Lá fora, a Europa subiu.\" Corte o Hong Kong, que não é do bolso de ninguém. Troque \"E o que pouca gente olha\" por uma virada com a voz do Heitor: \"E aí vem a parte que pouca gente viu: o petróleo, a US$ 95,84.\" O petróleo é o ponto mais forte e já fica guardado para o meio, então deixe a virada mais clara.",
+   "Envio: \"Manda pra quem se assustou com a queda de 2%.\" já aponta uma situação, mas está solta e fraca, porque não há um número ou comparação que valha mostrar. Ligue o pedido à gasolina, que é o que a pessoa vive: \"Manda pra quem abastece todo dia: petróleo a US$ 95,84 costuma chegar na bomba.\" Se a fonte permitir, acrescente uma comparação de bolso (por exemplo, quanto o petróleo variou hoje, ▲1,11%) para dar à pessoa um número que ela queira mostrar."
+  ],
+  "veredito": "O fim puxa comentário bem, com a pergunta de duas saídas \\\"alívio ou só uma pausa?\\\", mas o gancho é um fato de mercado sem lacuna do bolso e o corpo tem número demais, então quem nunca ouviu falar do Termômetro não tem motivo para parar nem para mandar; falta abrir com o bolso (petróleo e gasolina) e enxugar os números."
+ },
+ "apoios": [
+  {
+   "fala": 4,
+   "visual": "Vertical aerial shot, slow upward crane movement over a dense city skyline with glass skyscrapers and a harbor at dusk, lights turning on, no people in focus, no text, no signs, no logos",
+   "texto_da_fala": "Lá fora, a Europa está toda em alta, e Hong Kong caiu 1,04%.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical aerial shot, slow upward crane movement over a dense city skyline with glass skyscrapers and a harbor at dusk, lights turning on, no people in focus, no text, no signs, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 5,
+   "visual": "Vertical shot, slow dolly-in on an offshore oil platform at sunrise, calm sea, orange glow on the horizon, steel structures and flare in the distance, no people, no text, no logos",
+   "texto_da_fala": "E o que pouca gente olha: petróleo a US$ 95,84.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical shot, slow dolly-in on an offshore oil platform at sunrise, calm sea, orange glow on the horizon, steel structures and flare in the distance, no people, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "Vertical close-up, slow tracking shot of a fuel pump nozzle filling a car's tank at a gas station at dawn, fuel gauge blurred, soft golden light, no faces, no readable text, no logos or brands",
+   "texto_da_fala": "Petróleo mais caro costuma chegar na sua gasolina, com o tempo.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical close-up, slow tracking shot of a fuel pump nozzle filling a car's tank at a gas station at dawn, fuel gauge blurred, soft golden light, no faces, no readable text, no logos or brands. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Depois de cair 2%, o Ibovespa abriu quase parado hoje.\n\nOlha só: o Ibovespa abriu em 174.484 pontos, praticamente de lado.\n\nO dólar também aliviou: R$ 5,58, queda de 0,14%.\n\nOntem, o termômetro do Brasil fechou em 77, na faixa de tensão.\n\nLá fora, a Europa está toda em alta, e Hong Kong caiu 1,04%.\n\nE o que pouca gente olha: petróleo a US$ 95,84.\n\nPetróleo mais caro costuma chegar na sua gasolina, com o tempo.\n\nCalma: não decide nada no susto da manhã, só acompanha.\n\nManda pra quem se assustou com a queda de 2%.\n\nE aí: alívio ou só uma pausa? Comenta aí.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-02",
+ "gerado_em": "2026-12-02T10:26:40.083384-03:00",
+ "enviado_whatsapp": "2026-12-02T10:27:29.991938-03:00"
+}
