@@ -5,5 +5,12 @@
   "ok": true,
   "quando": "2026-12-03T10:27:33.980646-03:00",
   "mensagens": 1
+ },
+ {
+  "o_que": "fechamento",
+  "modo": "sim",
+  "ok": true,
+  "quando": "2026-12-03T18:15:01.426542-03:00",
+  "mensagens": 2
  }
 ]

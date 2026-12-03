@@ -1,0 +1,190 @@
+{
+ "gancho": {
+  "formula": "Número + porquê",
+  "texto": "Cara, o dólar subiu 1,65% num dia só. Vem ver o motivo.",
+  "na_tela": "Dólar subiu 1,65% num dia",
+  "nota": {
+   "especifico": 2,
+   "tensao": 2,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Número + porquê",
+   "texto": "Cara, o dólar subiu 1,65% num dia só. Vem ver o motivo.",
+   "na_tela": "Dólar subiu 1,65% num dia",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Pergunta que todo mundo faz",
+   "texto": "Por que o dólar subiu 1,65% e a bolsa caiu 1,11% no mesmo dia?",
+   "na_tela": "Dólar sobe, bolsa cai: por quê?",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 0,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Custo escondido",
+   "texto": "Se você compra ou viaja pra fora, hoje o dólar apertou: 1,65%.",
+   "na_tela": "O dólar apertou seu bolso",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "Cara, o dólar subiu 1,65% num dia só. Vem ver o motivo.",
+  "Pela nossa leitura, o mercado duvida da segunda etapa do plano pras contas públicas.",
+  "E a bolsa caiu 1,11%, ainda 18,4% abaixo do recorde de outubro.",
+  "Dólar é o preço do que vem de fora. Subiu, viagem e importado pesam.",
+  "Nosso termômetro: 53 no Brasil e 55 no mundo. Alerta.",
+  "Amanhã a gente confere se a dúvida continua.",
+  "Vai pagar em dólar? Pesquisa antes, sem decidir no susto.",
+  "Tem alguém que vai viajar ou comprar lá de fora? Manda pra ele ver.",
+  "Dólar mais caro já pesou aí? Comenta SIM ou NÃO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Cara, o dólar subiu 1,65% num dia só. Vem ver o motivo. Pela nossa leitura, o mercado duvida da segunda etapa do plano pras contas públicas. E a bolsa caiu 1,11%, ainda 18,4% abaixo do recorde de outubro. Dólar é o preço do que vem de fora. Subiu, viagem e importado pesam. Nosso termômetro: 53 no Brasil e 55 no mundo. Alerta. Amanhã a gente confere se a dúvida continua. Vai pagar em dólar? Pesquisa antes, sem decidir no susto. Tem alguém que vai viajar ou comprar lá de fora? Manda pra ele ver. Dólar mais caro já pesou aí? Comenta SIM ou NÃO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 111,
+ "segundos": 44,
+ "na_tela": [
+  {
+   "texto": "Dólar subiu 1,65% num dia",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Mercado duvida da segunda etapa do pacote fiscal",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 2,
+   "texto": "Ibovespa ▼1,11% · 18,4% abaixo do recorde",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 3,
+   "texto": "Dólar ▲1,65% · R$ 5,68",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 4,
+   "texto": "Brasil 53 · Mundo 55 · Alerta",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 6,
+   "texto": "Pesquise antes, sem susto",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 4,
+ "busca": "dólar hoje",
+ "legenda": "Dólar hoje: subiu 1,65% e fechou a R$ 5,68, segundo o Yahoo Finance.\n\nPela leitura do Termômetro, o mercado duvida da segunda etapa do pacote fiscal, o plano para as contas públicas. A bolsa também sentiu: o Ibovespa caiu 1,11% e segue 18,4% abaixo do recorde de outubro.\n\nNosso termômetro fechou em 53 no Brasil e 55 no mundo, os dois em Alerta. Sinal amarelo: atenção, sem pânico.\n\nVai viajar ou pagar algo em dólar? Pesquise o preço antes e não decida no susto. Manda para quem vai viajar ou comprar lá de fora.\n\nEu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #dolar",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#dolar"
+ ],
+ "rua": {
+  "gancho": "Cara, o dólar subiu 1,65% hoje. Vou te contar o porquê.",
+  "topicos": [
+   "Dólar fechou a R$ 5,68, alta de 1,65%, segundo o Yahoo Finance.",
+   "Pela nossa leitura, o mercado duvida da segunda etapa do pacote fiscal.",
+   "Ibovespa caiu 1,11% e segue 18,4% abaixo do recorde de outubro.",
+   "Vai pagar em dólar? Pesquisa antes, sem decidir no susto."
+  ]
+ },
+ "formato": "rua",
+ "por_que_formato": "É notícia quente do fechamento de hoje, com um número só no gancho, que pede o tom de \"preciso te contar\".",
+ "tipo": "fechamento",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 7,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase \"E a bolsa caiu 1,11%, ainda 18,4% abaixo do recorde de outubro\": são dois números na mesma fala e a bolsa nem tem tradução. Quebre em duas falas ou fique com um número só, por exemplo \"E a bolsa, que mostra o valor das empresas, caiu mais de 1% e segue bem longe do recorde de outubro\". Deixe os números exatos no cartão da tela.",
+   "Frase \"o mercado duvida da segunda etapa do plano pras contas públicas\": é a única explicação do porquê e ficou abstrata para quem é CLT. Traduza com uma comparação de casa, sem inventar fato. Por exemplo: \"é quando ninguém tem certeza de que o governo vai conseguir fechar a conta do mês\". Isso dá o toque sanguíneo que falta. Mantenha o \"pela nossa leitura\".",
+   "Frase \"Nosso termômetro: 53 no Brasil e 55 no mundo. Alerta.\": são dois números e o fim fica sem calma. Fale só um número na fala, por exemplo o do Brasil. Depois feche com a calma do legenda: \"sinal amarelo: atenção, sem pânico\". Assim a fala também tem o toque fleumático. O passo \"pesquisa antes, sem decidir no susto\" fica melhor com um gesto simples, como \"olha o preço de hoje antes de fechar\"."
+  ],
+  "veredito": "A peça fala com o bolso (dólar, viagem, importado), tem gancho direto, o passo simples, o gatilho de comentário fácil e o bordão certo; falta passar no Teste do CLT, porque há números demais por fala e o \\\"porquê\\\" do mercado está abstrato, sem uma comparação do dia a dia."
+ },
+ "viral": {
+  "nota": 8,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 2,
+   "retencao": 1,
+   "envio": 2,
+   "conversa": 2
+  },
+  "aprovado": true,
+  "sugestoes": [
+   "Gancho: \"Cara, o dólar subiu 1,65% num dia só. Vem ver o motivo.\" tem número específico, mas o bolso só aparece na 4ª fala. Reescrita: \"Cara, o dólar subiu 1,65% num dia só. Quem vai viajar ou comprar lá de fora sente isso no bolso. Vem ver o motivo.\" Depois, a fala \"Dólar é o preço do que vem de fora...\" fica mais curta.",
+   "Retenção: \"E a bolsa caiu 1,11%, ainda 18,4% abaixo do recorde de outubro.\" tem dois números numa fala e nenhuma virada no meio. Reescrita em duas falas, com virada e número redondo: \"E aí vem a parte que pouca gente viu: a bolsa também caiu 1,11%.\" / \"Ela segue uns 18% abaixo do recorde de outubro.\" O 18,4% exato fica no cartão da tela.\", ",
+   "Retenção: \"Pela nossa leitura, o mercado duvida da segunda etapa do plano pras contas públicas.\" é uma fala comprida. Reescrita: \"Pela nossa leitura, o mercado duvida do plano do governo pras contas. Da segunda etapa dele.\" Assim fica uma ideia por fala, e \"pacote fiscal\" continua só na legenda."
+  ],
+  "veredito": "Roteiro sólido: paga o gancho rápido, pede o envio para uma situação concreta (quem vai viajar) e fecha com SIM/NÃO fácil. Para viralizar, falta puxar o bolso já na primeira frase e dar uma virada no meio, com um número por fala."
+ },
+ "apoios": [
+  {
+   "fala": 3,
+   "visual": "Slow dolly-in along a busy container port at golden hour: stacked colorful shipping containers with no markings or lettering, a gantry crane lifting one container, and in the foreground a suitcase on a conveyor belt at an airport terminal blurring into focus. Cinematic, shallow depth of field, no people in focus, no text or logos",
+   "texto_da_fala": "Dólar é o preço do que vem de fora. Subiu, viagem e importado pesam.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow dolly-in along a busy container port at golden hour: stacked colorful shipping containers with no markings or lettering, a gantry crane lifting one container, and in the foreground a suitcase on a conveyor belt at an airport terminal blurring into focus. Cinematic, shallow depth of field, no people in focus, no text or logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "Top-down camera slowly gliding over a wooden desk: a person's hands only (no face) holding a smartphone with a blank abstract screen, comparing it with a closed laptop, a passport and a small stack of generic unmarked banknotes and coins. Warm natural window light, gentle push-in, no text, no numbers, no logos",
+   "texto_da_fala": "Vai pagar em dólar? Pesquisa antes, sem decidir no susto.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Top-down camera slowly gliding over a wooden desk: a person's hands only (no face) holding a smartphone with a blank abstract screen, comparing it with a closed laptop, a passport and a small stack of generic unmarked banknotes and coins. Warm natural window light, gentle push-in, no text, no numbers, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Cara, o dólar subiu 1,65% num dia só. Vem ver o motivo.\n\nPela nossa leitura, o mercado duvida da segunda etapa do plano pras contas públicas.\n\nE a bolsa caiu 1,11%, ainda 18,4% abaixo do recorde de outubro.\n\nDólar é o preço do que vem de fora. Subiu, viagem e importado pesam.\n\nNosso termômetro: 53 no Brasil e 55 no mundo. Alerta.\n\nAmanhã a gente confere se a dúvida continua.\n\nVai pagar em dólar? Pesquisa antes, sem decidir no susto.\n\nTem alguém que vai viajar ou comprar lá de fora? Manda pra ele ver.\n\nDólar mais caro já pesou aí? Comenta SIM ou NÃO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-03",
+ "gerado_em": "2026-12-03T18:14:01.169514-03:00",
+ "enviado_whatsapp": "2026-12-03T18:15:00.864136-03:00"
+}
