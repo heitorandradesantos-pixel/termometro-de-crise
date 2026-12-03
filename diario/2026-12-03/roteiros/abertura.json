@@ -1,0 +1,192 @@
+{
+ "gancho": {
+  "formula": "Número + porquê",
+  "texto": "O bitcoin caiu 11,81% hoje, e Nova York amanheceu no vermelho.",
+  "na_tela": "Bitcoin ▼11,81% hoje",
+  "nota": {
+   "especifico": 2,
+   "tensao": 1,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 1
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Número + porquê",
+   "texto": "O bitcoin caiu 11,81% hoje, e Nova York amanheceu no vermelho.",
+   "na_tela": "Bitcoin ▼11,81% hoje",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  },
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "Seu dólar abriu a R$ 5,61 hoje. E o resto do mundo?",
+   "na_tela": "Dólar R$ 5,61: e o mundo?",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  },
+  {
+   "formula": "Cena no meio",
+   "texto": "Dez e sete da manhã, e o Ibovespa abriu quase parado.",
+   "na_tela": "Ibovespa abriu quase parado",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 0,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "O bitcoin caiu 11,81% hoje, e Nova York amanheceu no vermelho.",
+  "Os futuros do S&P 500 caem 0,96% em Nova York.",
+  "Futuro é o termômetro da bolsa antes de ela abrir.",
+  "Na Ásia, o Japão subiu e Hong Kong caiu.",
+  "Agora olha o contraste: o ouro sobe 3,27% enquanto o bitcoin cai.",
+  "Aqui, o Ibovespa abriu praticamente parado: 172.567 pontos.",
+  "Já o dólar abriu subindo e está em R$ 5,61.",
+  "Dólar mais caro pode pesar na feira: muita coisa vem de fora.",
+  "Hoje, fica de olho em Nova York, sem pressa e sem susto.",
+  "Dólar já pesou no seu bolso? Comenta SIM ou NÃO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "O bitcoin caiu 11,81% hoje, e Nova York amanheceu no vermelho. Os futuros do S&P 500 caem 0,96% em Nova York. Futuro é o termômetro da bolsa antes de ela abrir. Na Ásia, o Japão subiu e Hong Kong caiu. Agora olha o contraste: o ouro sobe 3,27% enquanto o bitcoin cai. Aqui, o Ibovespa abriu praticamente parado: 172.567 pontos. Já o dólar abriu subindo e está em R$ 5,61. Dólar mais caro pode pesar na feira: muita coisa vem de fora. Hoje, fica de olho em Nova York, sem pressa e sem susto. Dólar já pesou no seu bolso? Comenta SIM ou NÃO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 112,
+ "segundos": 45,
+ "na_tela": [
+  {
+   "texto": "Bitcoin ▼11,81% hoje",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "S&P 500 (futuros) ▼0,96%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 4,
+   "texto": "Ouro ▲3,27% · Bitcoin ▼11,81%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 5,
+   "texto": "Ibovespa: 172.567 pontos",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 6,
+   "texto": "Dólar: R$ 5,61",
+   "fonte": "Yahoo Finance"
+  }
+ ],
+ "retomada": 4,
+ "busca": "Ibovespa e dólar hoje: como o mundo amanheceu",
+ "legenda": "Ibovespa e dólar hoje: como o mundo amanheceu e como o Brasil abriu.\n\nSegundo o Yahoo Finance, o bitcoin caiu 11,81% e o ouro subiu 3,27%. Em Nova York, os futuros do S&P 500 apontam queda de 0,96%.\n\nAqui, o Ibovespa abriu a 172.567 pontos e o dólar, a R$ 5,61. Dólar mais caro pode pesar na feira, porque muita coisa vem de fora.\n\nHoje o passo é calmo: observar, sem pressa e sem decidir no susto. Dólar já pesou no seu bolso? Comenta SIM ou NÃO.\n\nEu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #dolar",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#dolar"
+ ],
+ "rua": {
+  "gancho": "Cara, o bitcoin caiu 11,81% e Nova York amanheceu no vermelho.",
+  "topicos": [
+   "Segundo o Yahoo Finance, o bitcoin cai 11,81% e o ouro sobe 3,27%.",
+   "Futuros do S&P 500 em Nova York caem 0,96%, aponta o Yahoo Finance.",
+   "Aqui, o Ibovespa abriu a 172.567 pontos e o dólar, a R$ 5,61.",
+   "O que fazer: observar Nova York hoje, sem pressa e sem decidir no susto."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "É explicação da abertura, com vários números do mundo e do Brasil, que pede calma e prints na tela.",
+ "tipo": "abertura",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 7,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Em \"Aqui, o Ibovespa abriu praticamente parado: 172.567 pontos.\": arredonde para \"uns 172 mil pontos\" (o exato fica no cartão da tela) e traduza na mesma frase, por exemplo \"o Ibovespa, que é a nota da bolsa brasileira, abriu quase parado\". Faça o mesmo com \"futuros do S&P 500\" e \"no vermelho\", que um CLT não entende de primeira. Hoje a peça tem número demais para quem só quer saber do bolso.",
+   "Em \"O bitcoin caiu 11,81% hoje, e Nova York amanheceu no vermelho\" e em \"Hoje, fica de olho em Nova York\": o gancho abre com bitcoin, que não é o bolso do público principal, e o passo final é vago. Abra com o dólar e a feira (\"Cara, o dólar abriu a R$ 5,61 e isso pode pesar na feira\"). Deixe bitcoin e ouro como contraste curto. Troque o fim por um passo simples, como olhar o preço antes de uma compra parcelada ou de uma viagem que dependa do dólar, e diga o que ainda não se sabe, que é se a queda lá fora continua.",
+   "O roteiro vai direto do \"Comenta SIM ou NÃO\" para o bordão. Falta a apresentação e o aviso falados, que hoje só aparecem na legenda. Antes do bordão, coloque \"Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\" e feche com \"Sem alarde. Eu sou só o termômetro!\"."
+  ],
+  "veredito": "A peça tem o tom calmo certo, o gatilho SIM/NÃO e a ponte do dólar com a feira, mas tem número e termo de mercado demais na fala (Ibovespa, futuros, S&P 500), abre com bitcoin em vez do bolso e termina com um passo vago e sem o aviso falado."
+ },
+ "viral": {
+  "nota": 5,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 0,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"O bitcoin caiu 11,81% hoje, e Nova York amanheceu no vermelho.\" abre com manchete de cripto, que não é o bolso de quem faz a feira. Reescrita: \"O dólar abriu subindo e está em R$ 5,61. Isso pode pesar na sua feira. E o bitcoin caiu 11,81% hoje.\"",
+   "Retenção: \"Os futuros do S&P 500 caem 0,96% em Nova York. Futuro é o termômetro da bolsa antes de ela abrir.\" tem sigla, termo técnico e número demais. Reescrita: \"Nova York ainda nem abriu, mas já aponta queda, de quase 1%.\" O 0,96% fica no cartão da tela. Na linha do Ibovespa, diga \"uns 172 mil pontos\".\", e corte a linha da Ásia, que não muda nada no bolso.",
+   "Envio: o fim não dá motivo para mandar. Depois de \"Dólar mais caro pode pesar na feira: muita coisa vem de fora.\", acrescente: \"Manda pra quem faz a feira lá de casa.\" É uma situação concreta, e o SIM ou NÃO final continua igual."
+  ],
+  "veredito": "Roteiro limpo e com gatilho de comentário fácil, mas abre com bitcoin em vez do dólar e da feira, tem número demais e não pede o envio para ninguém."
+ },
+ "apoios": [
+  {
+   "fala": 4,
+   "visual": "Vertical shot, slow dolly-in on a stack of shiny gold bars resting on a dark velvet surface, warm light glints sliding across the metal, shallow depth of field, no text or markings on the bars, no people",
+   "texto_da_fala": "Agora olha o contraste: o ouro sobe 3,27% enquanto o bitcoin cai.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical shot, slow dolly-in on a stack of shiny gold bars resting on a dark velvet surface, warm light glints sliding across the metal, shallow depth of field, no text or markings on the bars, no people. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 5,
+   "visual": "Vertical shot, slow upward tilt along the glass facade of a modern skyscraper in a Brazilian financial district at early morning, soft golden light reflecting on the windows, calm atmosphere, a few blurred cars passing below, no people in focus, no text, no logos",
+   "texto_da_fala": "Aqui, o Ibovespa abriu praticamente parado: 172.567 pontos.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical shot, slow upward tilt along the glass facade of a modern skyscraper in a Brazilian financial district at early morning, soft golden light reflecting on the windows, calm atmosphere, a few blurred cars passing below, no people in focus, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 7,
+   "visual": "Vertical shot, slow lateral tracking move along a colorful open-air street market stall at morning, crates of fruits and vegetables, imported goods in cardboard boxes without any printing, warm sunlight, blurred background, no recognizable faces, no text or signs",
+   "texto_da_fala": "Dólar mais caro pode pesar na feira: muita coisa vem de fora.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical shot, slow lateral tracking move along a colorful open-air street market stall at morning, crates of fruits and vegetables, imported goods in cardboard boxes without any printing, warm sunlight, blurred background, no recognizable faces, no text or signs. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "O bitcoin caiu 11,81% hoje, e Nova York amanheceu no vermelho.\n\nOs futuros do S&P 500 caem 0,96% em Nova York.\n\nFuturo é o termômetro da bolsa antes de ela abrir.\n\nNa Ásia, o Japão subiu e Hong Kong caiu.\n\nAgora olha o contraste: o ouro sobe 3,27% enquanto o bitcoin cai.\n\nAqui, o Ibovespa abriu praticamente parado: 172.567 pontos.\n\nJá o dólar abriu subindo e está em R$ 5,61.\n\nDólar mais caro pode pesar na feira: muita coisa vem de fora.\n\nHoje, fica de olho em Nova York, sem pressa e sem susto.\n\nDólar já pesou no seu bolso? Comenta SIM ou NÃO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-03",
+ "gerado_em": "2026-12-03T10:27:11.322765-03:00",
+ "enviado_whatsapp": "2026-12-03T10:27:33.114380-03:00"
+}
