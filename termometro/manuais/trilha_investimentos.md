@@ -42,8 +42,8 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] Como checar se a pessoa pode te indicar investimento (CVM)
 - [x] "Renda passiva de R$ 10 mil por mês": quanto precisaria ter aplicado de verdade
 - [x] Pirâmide: por que quem entra por último sempre paga a conta
-- [ ] "Robô que opera sozinho" e "trader que ganha todo dia": o que a CVM já disse
-- [ ] Print de lucro: por que ninguém posta o print do prejuízo
+- [x] "Robô que opera sozinho" e "trader que ganha todo dia": o que a CVM já disse
+- [x] Print de lucro: por que ninguém posta o print do prejuízo
 - [ ] Dica quente de grupo de WhatsApp e Telegram: quem ganha com ela
 - [ ] "Só hoje, vagas limitadas": a pressa que te impede de pensar
 - [ ] Day trade: o que os estudos mostram sobre quem tenta viver disso
@@ -78,7 +78,7 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] IOF: por que sacar antes de 30 dias sai caro
 - [x] Come-cotas: o imposto que os fundos cobram duas vezes por ano
 - [x] Inflação e juro real: quanto o seu dinheiro rendeu de verdade
-- [ ] Taxa de administração: 1% ao ano parece pouco, mas quanto é em 20 anos?
+- [x] Taxa de administração: 1% ao ano parece pouco, mas quanto é em 20 anos?
 ### 4. Juros compostos na prática
 - [ ] Juros compostos: a bola de neve explicada com R$ 500 por mês
 - [ ] Começar aos 25 ou aos 35: quanto custa esperar 10 anos
