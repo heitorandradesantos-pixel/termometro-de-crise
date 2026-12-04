@@ -1,0 +1,196 @@
+{
+ "gancho": {
+  "formula": "Custo escondido",
+  "texto": "Se você vai viajar ou comprar importado: o dólar fechou a R$ 5,71.",
+  "na_tela": "Dólar fechou a R$ 5,71",
+  "nota": {
+   "especifico": 2,
+   "tensao": 1,
+   "espectador": 2,
+   "rapido": 1,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Custo escondido",
+   "texto": "Se você vai viajar ou comprar importado: o dólar fechou a R$ 5,71.",
+   "na_tela": "Dólar fechou a R$ 5,71",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Número + porquê",
+   "texto": "Cara, o dólar fechou a R$ 5,71 e o motivo tá lá fora.",
+   "na_tela": "Dólar R$ 5,71: motivo lá fora",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 0,
+    "rapido": 1,
+    "verdadeiro": 1
+   }
+  },
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "Dólar a R$ 5,71: o que isso muda no seu bolso?",
+   "na_tela": "Dólar a R$ 5,71 no seu bolso",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "Se você vai viajar ou comprar importado: o dólar fechou a R$ 5,71.",
+  "Dólar alto é igual feira mais cara: viagem e produto importado pesam mais.",
+  "Segundo o nosso termômetro, o mundo tá em alerta, sinal amarelo, mais tenso que ontem.",
+  "Lá fora, a bolsa americana caiu 1,47%, puxada pelas empresas de inteligência artificial.",
+  "E aí vem a parte que pouca gente viu.",
+  "A bolsa daqui ainda está 18,5% abaixo do recorde de outubro.",
+  "Passo calmo: antes de viajar ou comprar importado, confere a cotação do dia.",
+  "Tem alguém viajando aí? Manda pra ele, sério.",
+  "Susto ou normal? Comenta 1 ou 2.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Se você vai viajar ou comprar importado: o dólar fechou a R$ 5,71. Dólar alto é igual feira mais cara: viagem e produto importado pesam mais. Segundo o nosso termômetro, o mundo tá em alerta, sinal amarelo, mais tenso que ontem. Lá fora, a bolsa americana caiu 1,47%, puxada pelas empresas de inteligência artificial. E aí vem a parte que pouca gente viu. A bolsa daqui ainda está 18,5% abaixo do recorde de outubro. Passo calmo: antes de viajar ou comprar importado, confere a cotação do dia. Tem alguém viajando aí? Manda pra ele, sério. Susto ou normal? Comenta 1 ou 2. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 109,
+ "segundos": 44,
+ "na_tela": [
+  {
+   "texto": "Dólar fechou a R$ 5,71",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Dólar R$ 5,71 (▲0,48%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "Mundo em 58 · Alerta (▲3 desde 03/12)",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 3,
+   "texto": "S&P 500 cai 1,47% em 4/12",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 4,
+   "texto": "Ibovespa: 170.312 pontos (▼0,23%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 5,
+   "texto": "18,5% abaixo do recorde de 09/10",
+   "fonte": "Yahoo Finance"
+  }
+ ],
+ "retomada": 4,
+ "busca": "dólar hoje",
+ "legenda": "Dólar hoje: fechou a R$ 5,71 nesta sexta, 04/12, segundo o Yahoo Finance.\n\nDólar mais caro pesa na viagem e no produto importado, igual feira mais cara. Lá fora, a bolsa americana caiu 1,47% em 4/12, puxada pelas empresas de inteligência artificial.\n\nO termômetro do mundo está em 58 (Alerta) e o do Brasil em 55 (Alerta), sinal amarelo, não pânico. A bolsa daqui ainda está 18,5% abaixo do recorde de 09/10.\n\nPasso calmo: antes de viajar ou comprar importado, confere a cotação do dia. Manda pra quem vai viajar.\n\nEu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #dolar",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#dolar"
+ ],
+ "rua": {
+  "gancho": "Cara, o dólar fechou a R$ 5,71. Vai viajar? Presta atenção.",
+  "topicos": [
+   "Dólar fechou a R$ 5,71, dado do Yahoo Finance; viagem e importado pesam mais.",
+   "Lá fora, a bolsa americana caiu 1,47% com as empresas de inteligência artificial.",
+   "Nosso termômetro: mundo em alerta, e a bolsa daqui está 18,5% abaixo do recorde.",
+   "Antes de viajar ou comprar importado, confere a cotação. Manda pra quem viaja."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "Fechamento do dia explica o dólar com contexto e vários números, então pede calma de bancada.",
+ "tipo": "fechamento",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 8,
+  "notas": {
+   "persona": 2,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": true,
+  "sugestoes": [
+   "Faltam o aviso e a apresentação antes do bordão final, que hoje só aparecem na legenda. Antes de \"Sem alarde. Eu sou só o termômetro!\", inclua na fala: \"Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\" O bordão continua sendo a última frase.",
+   "Em \"Lá fora, a bolsa americana caiu 1,47%, puxada pelas empresas de inteligência artificial\" e \"A bolsa daqui ainda está 18,5% abaixo do recorde de outubro\", o texto não liga as duas bolsas ao dólar nem ao bolso de quem viaja. O melancólico fica sem o porquê. Diga em uma frase simples que isso é o que está acontecendo no mundo hoje, sem afirmar que causou o dólar a R$ 5,71, a menos que a fonte diga isso. Troque também \"bolsa\" por algo como \"a bolsa, onde se negociam ações das empresas\", traduzindo o termo na hora.",
+   "Na fala \"Segundo o nosso termômetro, o mundo tá em alerta, sinal amarelo, mais tenso que ontem\", a fonte do dólar (a cotação de fechamento) não aparece na fala. Ela só está na legenda. Coloque a fonte no cartão da tela ao lado do R$ 5,71. Na fala, use no máximo uma forma curta, como \"segundo o mercado, no fechamento de hoje\", sem citar o nome do site."
+  ],
+  "veredito": "A peça fala direto com quem viaja ou compra importado, usa a comparação da feira, dá um passo calmo e tem gatilhos de comentário fáceis, mas faltam o aviso falado antes do bordão e o porquê que liga as bolsas ao dólar."
+ },
+ "viral": {
+  "nota": 7,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 2,
+   "retencao": 1,
+   "envio": 1,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"Se você vai viajar ou comprar importado: o dólar fechou a R$ 5,71.\" entrega a resposta na hora e não deixa nada em aberto, então quem não viaja sai. Reescrita: \"O dólar fechou a R$ 5,71. Se você vai viajar ou comprar importado, já sente isso no bolso. Mas o número que pouca gente viu é o da bolsa daqui.\" Isso abre uma lacuna e segura até o final.",
+   "Virada: \"A bolsa daqui ainda está 18,5% abaixo do recorde de outubro.\" aparece sem dizer o que significa para quem assiste. Reescrita: \"Cara, a bolsa daqui ainda está 18,5% abaixo do recorde de outubro. Dezoito e meio por cento!\" Tire também \"mais tenso que ontem\" da fala, que é vago, e deixe o 58 e o 55 só no cartão.",
+   "Envio: \"Tem alguém viajando aí? Manda pra ele, sério.\" é bom, mas falta um número para a pessoa mostrar. Reescrita: \"Tem alguém com viagem marcada? Manda pra ele: o dólar fechou a R$ 5,71 hoje.\" Assim o vídeo carrega o número que será compartilhado."
+  ],
+  "veredito": "Vídeo limpo, com gancho de identificação e número, fim com pedido concreto e comentário fácil de responder, mas o gancho entrega a resposta de cara e a virada não deixa claro o que o 18,5% significa para o bolso, o que limita a retenção e o envio."
+ },
+ "apoios": [
+  {
+   "fala": 1,
+   "visual": "Slow lateral dolly shot along a busy Brazilian open-air street market stall in warm morning light: crates of colorful fruit and vegetables, plain unmarked cardboard boxes stacked at the back, hand-written-free blank price tags. No people in focus, no text, no logos",
+   "texto_da_fala": "Dólar alto é igual feira mais cara: viagem e produto importado pesam mais.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow lateral dolly shot along a busy Brazilian open-air street market stall in warm morning light: crates of colorful fruit and vegetables, plain unmarked cardboard boxes stacked at the back, hand-written-free blank price tags. No people in focus, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 3,
+   "visual": "Slow push-in down a dim data center aisle lined with server racks, blinking blue and amber status lights, cool tones with a subtle hint of tension, shallow depth of field. No people, no screens with readable content, no text, no logos",
+   "texto_da_fala": "Lá fora, a bolsa americana caiu 1,47%, puxada pelas empresas de inteligência artificial.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow push-in down a dim data center aisle lined with server racks, blinking blue and amber status lights, cool tones with a subtle hint of tension, shallow depth of field. No people, no screens with readable content, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "Overhead camera slowly pushing in on an open suitcase on a bed, half packed with folded clothes, sunglasses and a small camera, soft daylight from a window. No people, no faces, no documents, no text, no logos",
+   "texto_da_fala": "Passo calmo: antes de viajar ou comprar importado, confere a cotação do dia.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Overhead camera slowly pushing in on an open suitcase on a bed, half packed with folded clothes, sunglasses and a small camera, soft daylight from a window. No people, no faces, no documents, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Se você vai viajar ou comprar importado: o dólar fechou a R$ 5,71.\n\nDólar alto é igual feira mais cara: viagem e produto importado pesam mais.\n\nSegundo o nosso termômetro, o mundo tá em alerta, sinal amarelo, mais tenso que ontem.\n\nLá fora, a bolsa americana caiu 1,47%, puxada pelas empresas de inteligência artificial.\n\nE aí vem a parte que pouca gente viu.\n\nA bolsa daqui ainda está 18,5% abaixo do recorde de outubro.\n\nPasso calmo: antes de viajar ou comprar importado, confere a cotação do dia.\n\nTem alguém viajando aí? Manda pra ele, sério.\n\nSusto ou normal? Comenta 1 ou 2.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-04",
+ "gerado_em": "2026-12-04T18:32:25.738123-03:00",
+ "enviado_whatsapp": "2026-12-04T18:33:26.421114-03:00"
+}
