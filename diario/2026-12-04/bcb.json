@@ -1,0 +1,20 @@
+{
+ "fonte": "Banco Central do Brasil (SGS e Focus)",
+ "falhas": {
+  "selic": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "ptax": {
+  "data": "2026-12-04",
+  "valor": 5.6934
+ },
+ "focus_ipca": {
+  "valor": 5.1885,
+  "data": "2026-11-27",
+  "ano": 2027
+ },
+ "focus_selic": {
+  "valor": 13.0,
+  "data": "2026-11-27",
+  "ano": 2027
+ }
+}
