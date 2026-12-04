@@ -1,0 +1,200 @@
+{
+ "gancho": {
+  "formula": "Pergunta de bolso",
+  "texto": "Cara, dólar a R$ 5,71 hoje. O que muda no seu celular e na viagem?",
+  "na_tela": "Dólar R$ 5,71: seu celular",
+  "nota": {
+   "especifico": 2,
+   "tensao": 2,
+   "espectador": 2,
+   "rapido": 1,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "Cara, dólar a R$ 5,71 hoje. O que muda no seu celular e na viagem?",
+   "na_tela": "Dólar R$ 5,71: seu celular",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Custo escondido",
+   "texto": "O dólar a R$ 5,71 mexe no seu celular por um caminho simples.",
+   "na_tela": "Dólar a R$ 5,71 e seu celular",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Cena no meio",
+   "texto": "Japão no vermelho, Nasdaq em queda e o dólar já subiu aqui.",
+   "na_tela": "Mundo no vermelho, dólar subindo",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "Cara, dólar a R$ 5,71 hoje. O que muda no seu celular e na viagem?",
+  "Ele subiu logo na abertura da bolsa, e o Ibovespa quase não saiu do lugar.",
+  "Dólar alto é o celular importado mais caro na loja, e a viagem também.",
+  "A Ásia fechou no vermelho: a bolsa do Japão caiu 2,70%.",
+  "E olha os EUA: a Nasdaq, bolsa de tecnologia, já indica queda de 1,68%.",
+  "O termômetro de ontem: sinal amarelo. Atenção, mas sem pânico.",
+  "Não precisa correr. Só compara o preço antes de pagar.",
+  "Tem alguém viajando pra fora? Manda pra ele: o dólar tá a R$ 5,71.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Cara, dólar a R$ 5,71 hoje. O que muda no seu celular e na viagem? Ele subiu logo na abertura da bolsa, e o Ibovespa quase não saiu do lugar. Dólar alto é o celular importado mais caro na loja, e a viagem também. A Ásia fechou no vermelho: a bolsa do Japão caiu 2,70%. E olha os EUA: a Nasdaq, bolsa de tecnologia, já indica queda de 1,68%. O termômetro de ontem: sinal amarelo. Atenção, mas sem pânico. Não precisa correr. Só compara o preço antes de pagar. Tem alguém viajando pra fora? Manda pra ele: o dólar tá a R$ 5,71. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 110,
+ "segundos": 44,
+ "na_tela": [
+  {
+   "texto": "Dólar R$ 5,71: seu celular",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Dólar R$ 5,71 (▲1,04%) · Ibovespa 170.599 (▼0,06%) · 10h07",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "Dólar alto = importado mais caro",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 3,
+   "texto": "Nikkei ▼2,70% · Hang Seng ▼1,72% · Xangai ▼1,34%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 4,
+   "texto": "Nasdaq (futuros) ▼1,68%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 5,
+   "texto": "Brasil 53 · Mundo 55: Alerta (fechamento 03/12)",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 6,
+   "texto": "Compare o preço antes de pagar",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 4,
+ "busca": "dólar hoje: R$ 5,71 e o que muda no seu bolso",
+ "legenda": "Dólar hoje: às 10h07 de sexta (04/12), o dólar estava a R$ 5,71, alta de 1,04%, segundo o Yahoo Finance.\n\nDólar alto é o celular importado mais caro na loja, e a viagem pra fora também. Lá fora, a Ásia fechou no vermelho (Nikkei ▼2,70%) e os futuros da Nasdaq indicam queda de 1,68%. Aqui, o Ibovespa abriu quase parado: 170.599 pontos (▼0,06%).\n\nNo último fechamento (03/12), o Termômetro de Crise marcou Brasil em 53 e Mundo em 55, os dois em Alerta: sinal amarelo, atenção, mas sem pânico. Não precisa correr: compara o preço antes de pagar.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #dolar",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#dolar"
+ ],
+ "rua": {
+  "gancho": "Cara, o dólar subiu hoje. O que isso muda no seu bolso?",
+  "topicos": [
+   "Dólar abriu a R$ 5,71, alta de 1,04%, segundo o Yahoo Finance.",
+   "Japão fechou em queda de 2,70% e a Nasdaq indica queda de 1,68%.",
+   "Termômetro de ontem: Brasil em 53 e mundo em 55, sinal amarelo.",
+   "Sem correr: compare o preço do importado antes de pagar."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "É uma abertura de manhã que explica o dólar com contexto e vários números, então pede calma e prints na tela.",
+ "tipo": "abertura",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 7,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Na fala 'o Ibovespa quase não saiu do lugar' e na fala 'A Ásia fechou no vermelho', traduza na hora: 'a bolsa brasileira, o Ibovespa, quase não mexeu' e 'a bolsa do Japão caiu uns 2,7%'. O número exato fica no cartão da tela.",
+   "Na sequência 'A Ásia fechou no vermelho' e 'a Nasdaq já indica queda', falta o porquê e o que ainda não se sabe. Sem inventar causa, diga que a queda lá fora é o que se vê hoje e que ainda não dá pra saber se o dólar segue subindo.",
+   "Antes do bordão, acrescente o fecho da casa: 'Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.' Mantenha 'Sem alarde. Eu sou só o termômetro!' como última frase."
+  ],
+  "veredito": "A peça fala do bolso (celular e viagem), tem um passo calmo (compara o preço antes de pagar), gatilho de comentário e o bordão final. Falta traduzir Ibovespa e 'no vermelho', explicar o porquê e o que ainda não se sabe, e incluir o fecho com apresentação e aviso de não recomendação."
+ },
+ "viral": {
+  "nota": 6,
+  "notas": {
+   "gancho": 2,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 2,
+   "conversa": 0
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "CONVERSA (prioridade): o vídeo não tem gatilho de comentário. Antes do bordão, troque \"Tem alguém viajando pra fora? Manda pra ele: o dólar tá a R$ 5,71.\" por duas falas: \"Tem alguém viajando pra fora? Manda pra ele, sério.\" e \"E você, sentiu o dólar no bolso essa semana? Comenta SIM ou NÃO.\" O \"Sem alarde. Eu sou só o termômetro!\" continua como última frase.",
+   "RETENÇÃO: depois do gancho o vídeo vira lista de bolsas sem uma virada e com dois números na mesma fala (Japão e Nasdaq). Troque \"A Ásia fechou no vermelho: a bolsa do Japão caiu 2,70%.\" e \"E olha os EUA: a Nasdaq, bolsa de tecnologia, já indica queda de 1,68%.\" por \"E lá fora o dia começou feio. A bolsa do Japão caiu 2,70%.\" e \"E os EUA? A bolsa de tecnologia deles indica queda de 1,68%.\" Troque também \"o Ibovespa quase não saiu do lugar\" por \"a bolsa daqui quase não mexeu\".",
+   "PAGAMENTO: a primeira resposta (\"Dólar alto é o celular importado mais caro na loja, e a viagem também.\") é genérica e não tem número. Reescreva com o fato da peça: \"Ele subiu 1,04% só hoje de manhã. Pra quem compra celular importado ou vai viajar, a conta fica mais cara.\" Assim a resposta fica ligada ao número do gancho e o vídeo não parece só uma leitura do mercado."
+  ],
+  "veredito": "O gancho é forte, com número e dois objetos do bolso (celular e viagem), e o pedido de envio é para uma situação concreta; faltam um gatilho de comentário, uma virada no meio e uma resposta mais concreta ao que o gancho promete."
+ },
+ "apoios": [
+  {
+   "fala": 2,
+   "visual": "Vertical shot, slow dolly-in along a sleek electronics store display shelf with rows of unbranded smartphones lit by soft spotlights, shallow depth of field, then a rack focus to a packed suitcase and passport-sized travel items on a counter at the end of the shelf. No text, no logos, no people, no readable screens",
+   "texto_da_fala": "Dólar alto é o celular importado mais caro na loja, e a viagem também.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical shot, slow dolly-in along a sleek electronics store display shelf with rows of unbranded smartphones lit by soft spotlights, shallow depth of field, then a rack focus to a packed suitcase and passport-sized travel items on a counter at the end of the shelf. No text, no logos, no people, no readable screens. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 3,
+   "visual": "Vertical aerial drone shot of a large Asian metropolis skyline at dawn, towers and elevated highways under heavy grey-red clouds, slow descending camera move with a gentle push forward, moody red-tinted light, tiny blurred traffic streaks below. No text, no signs, no readable billboards, no identifiable people",
+   "texto_da_fala": "A Ásia fechou no vermelho: a bolsa do Japão caiu 2,70%.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical aerial drone shot of a large Asian metropolis skyline at dawn, towers and elevated highways under heavy grey-red clouds, slow descending camera move with a gentle push forward, moody red-tinted light, tiny blurred traffic streaks below. No text, no signs, no readable billboards, no identifiable people. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "Vertical close-up, handheld-style smooth lateral tracking shot of two hands holding two unbranded smartphone boxes side by side in a bright store aisle, tilting them as if comparing, blank price tags on the shelf, warm neutral lighting, shallow depth of field. No faces, no text, no numbers, no logos",
+   "texto_da_fala": "Não precisa correr. Só compara o preço antes de pagar.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Vertical close-up, handheld-style smooth lateral tracking shot of two hands holding two unbranded smartphone boxes side by side in a bright store aisle, tilting them as if comparing, blank price tags on the shelf, warm neutral lighting, shallow depth of field. No faces, no text, no numbers, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Cara, dólar a R$ 5,71 hoje. O que muda no seu celular e na viagem?\n\nEle subiu logo na abertura da bolsa, e o Ibovespa quase não saiu do lugar.\n\nDólar alto é o celular importado mais caro na loja, e a viagem também.\n\nA Ásia fechou no vermelho: a bolsa do Japão caiu 2,70%.\n\nE olha os EUA: a Nasdaq, bolsa de tecnologia, já indica queda de 1,68%.\n\nO termômetro de ontem: sinal amarelo. Atenção, mas sem pânico.\n\nNão precisa correr. Só compara o preço antes de pagar.\n\nTem alguém viajando pra fora? Manda pra ele: o dólar tá a R$ 5,71.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-04",
+ "gerado_em": "2026-12-04T10:26:43.065746-03:00",
+ "enviado_whatsapp": "2026-12-04T10:27:33.557857-03:00"
+}
