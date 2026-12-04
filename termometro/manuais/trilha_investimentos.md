@@ -44,8 +44,8 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] Pirâmide: por que quem entra por último sempre paga a conta
 - [x] "Robô que opera sozinho" e "trader que ganha todo dia": o que a CVM já disse
 - [x] Print de lucro: por que ninguém posta o print do prejuízo
-- [ ] Dica quente de grupo de WhatsApp e Telegram: quem ganha com ela
-- [ ] "Só hoje, vagas limitadas": a pressa que te impede de pensar
+- [x] Dica quente de grupo de WhatsApp e Telegram: quem ganha com ela
+- [x] "Só hoje, vagas limitadas": a pressa que te impede de pensar
 - [ ] Day trade: o que os estudos mostram sobre quem tenta viver disso
 - [ ] Cripto milagrosa e "a nova bitcoin": como reconhecer
 - [ ] Tigrinho e aposta não são investimento: a conta da casa
@@ -80,7 +80,7 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] Inflação e juro real: quanto o seu dinheiro rendeu de verdade
 - [x] Taxa de administração: 1% ao ano parece pouco, mas quanto é em 20 anos?
 ### 4. Juros compostos na prática
-- [ ] Juros compostos: a bola de neve explicada com R$ 500 por mês
+- [x] Juros compostos: a bola de neve explicada com R$ 500 por mês
 - [ ] Começar aos 25 ou aos 35: quanto custa esperar 10 anos
 - [ ] A regra do 72: em quanto tempo o dinheiro dobra
 - [ ] Aporte todo mês x esperar "a hora certa"
