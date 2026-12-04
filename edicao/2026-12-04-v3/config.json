@@ -1,0 +1,46 @@
+{
+ "saida": "juros-compostos-bola-de-neve-editado.mp4",
+ "fim": 65.4,
+ "remover": [],
+ "corrigir": [],
+ "destaques": "\\d|neve|juro|tempo|deixa|calculadora",
+ "nomes": [],
+ "cartoes": [
+  [
+   6.5,
+   11.1,
+   "R$ 500 por mês durante *20 anos*",
+   ""
+  ],
+  [
+   15.9,
+   23.9,
+   "Você põe R$ 120 mil → vira *~R$ 360 mil*",
+   "Exemplo: 10% ao ano, antes do imposto"
+  ],
+  [
+   23.9,
+   28.4,
+   "*Mais de R$ 200 mil* vieram do juro",
+   ""
+  ],
+  [
+   46.0,
+   49.5,
+   "O que mais pesa: *quanto tempo você deixa*",
+   ""
+  ],
+  [
+   53.3,
+   56.6,
+   "Calculadora de juros compostos: *link na bio*",
+   ""
+  ],
+  [
+   60.1,
+   62.3,
+   "Já conhece essa bola de neve? *Sim ou não*",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "saida": "bitcoin-quantico-editado.mp4",
+ "fim": 91.9,
+ "remover": [
+  [
+   17.08,
+   18.0
+  ],
+  [
+   20.55,
+   21.62
+  ],
+  [
+   33.6,
+   51.4
+  ],
+  [
+   57.02,
+   57.95
+  ],
+  [
+   63.5,
+   67.4
+  ],
+  [
+   69.6,
+   71.3
+  ],
+  [
+   75.0,
+   80.72
+  ]
+ ],
+ "corrigir": [
+  [
+   [
+    "Antrop"
+   ],
+   [
+    "Anthropic"
+   ]
+  ],
+  [
+   [
+    "Você",
+    "é",
+    "alarde"
+   ],
+   [
+    "Sem",
+    "alarde"
+   ]
+  ]
+ ],
+ "destaques": "\\d|Bitcoin|quântica|Musk|loucura|cuidado",
+ "nomes": [
+  "Anthropic",
+  "Satoshi Nakamoto",
+  "Elon Musk"
+ ],
+ "cartoes": [
+  [
+   0.1,
+   4.0,
+   "O que está acontecendo com o *Bitcoin*?",
+   ""
+  ],
+  [
+   11.7,
+   16.4,
+   "Boato: IA + computação quântica *quebrando o Bitcoin*",
+   ""
+  ],
+  [
+   52.0,
+   60.8,
+   "Bitcoin caiu para perto de *US$ 50 mil*",
+   "Fonte: CoinMarketCap, 4/12/2026"
+  ],
+  [
+   61.6,
+   74.8,
+   "Musk: *sem risco imediato* para cripto",
+   "Fonte: post de Elon Musk no X"
+  ],
+  [
+   80.7,
+   88.7,
+   "Cripto: *cuidado com loucura*",
+   ""
+  ]
+ ]
+}

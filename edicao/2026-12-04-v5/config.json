@@ -1,0 +1,70 @@
+{
+ "saida": "dolar-5-71-editado.mp4",
+ "fim": 40.6,
+ "remover": [],
+ "corrigir": [
+  [
+   [
+    "Bovespa"
+   ],
+   [
+    "Ibovespa"
+   ]
+  ],
+  [
+   [
+    "que",
+    "era",
+    "de",
+    "1,68%"
+   ],
+   [
+    "queda",
+    "de",
+    "1,78%"
+   ]
+  ]
+ ],
+ "destaques": "\\d|dólar|Japão|Nasdaq|amarelo|pânico|preço",
+ "nomes": [
+  "Nasdaq"
+ ],
+ "cartoes": [
+  [
+   0.2,
+   3.8,
+   "Dólar *acima de R$ 5,70*",
+   "Fonte: mercado de câmbio, 4/12/2026"
+  ],
+  [
+   8.9,
+   12.0,
+   "Dólar alto = *celular e viagem mais caros*",
+   ""
+  ],
+  [
+   12.9,
+   15.9,
+   "Bolsa do Japão: *-2,7%*",
+   "Fonte: Nikkei, fechamento de 4/12"
+  ],
+  [
+   17.4,
+   21.4,
+   "Nasdaq futuro: *queda de ~1,8%*",
+   "Fonte: futuros de Nova York, manhã de 4/12"
+  ],
+  [
+   22.8,
+   26.0,
+   "Termômetro: *sinal amarelo*, sem pânico",
+   ""
+  ],
+  [
+   26.5,
+   28.9,
+   "*Compare o preço* antes de pagar",
+   ""
+  ]
+ ]
+}
