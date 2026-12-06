@@ -1,0 +1,369 @@
+{
+  "eventos": [
+    {
+      "titulo": "Dólar fecha a R$ 5,71 e Ibovespa cai 3,56% na semana, com ajuste fiscal no radar",
+      "regiao": "Américas",
+      "status": "fato confirmado",
+      "data": "2026-12-04",
+      "resumo": "O dólar fechou a R$ 5,7084, alta de 3,5% na semana, após tocar R$ 6 em 24/11. O Ibovespa fechou a 170.284,48 pontos, queda de 3,56% na semana. A apresentação do novo pacote fiscal do governo ficou para a próxima semana. Trabuco foi confirmado como futuro ministro da Fazenda. O Seu Dinheiro informa que os juros futuros longos subiram.",
+      "canal_brasil": "Câmbio e juros longos: a incerteza fiscal aparece nas fontes como fator da semana. O real acumula perda de cerca de 9% no 4º trimestre, segundo o Times Brasil. A relação com Selic e inflação depende do pacote e da decisão do Copom.",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "veiculo": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/dolar-sobe-a-r-5-71-e-ibovespa-perde-3-55-na-semana",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Times Brasil",
+          "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-perde-356-na-semana-e-real-acumula-perda-de-9-no-trimestre-apos-efeito-trabuco-e-ajuste-fiscal-no-radar/",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-cai-6-em-dolar-na-semana-natura-tomba-17-e-lidera-perdas-mlim/",
+          "data": "2026-12-04",
+          "confiavel": true
+        }
+      ],
+      "fonte_de_primeira_linha": true
+    },
+    {
+      "titulo": "Guarda Revolucionária diz que petroleiros bateram em minas em Ormuz; EUA contestam alegação anterior",
+      "regiao": "Oriente Médio",
+      "status": "ameaça ou declaração",
+      "data": "2026-12-06",
+      "resumo": "A IRGC afirmou na sexta (4/12) que três petroleiros atingiram minas navais, e a Marinha iraniana relatou outro incêndio no sábado (6/12). O Irã não identificou nenhum navio. Um funcionário dos EUA disse à ABC que a alegação iraniana de terça (1/12) era falsa. O UKMTO informou que o navio de GNL Glasgow foi atingido por um projétil na quarta (2/12). Nenhuma das alegações de minas foi confirmada de forma independente.",
+      "canal_brasil": "Energia: Ormuz é rota de petróleo e GNL. O Brent recuou na semana apesar das tensões (ver evento de petróleo). Qualquer repasse a combustíveis, IPCA e Selic é canal possível, sem fonte para cada elo.",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "veiculo": "Al Jazeera (cobertura ao vivo)",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+          "data": "2026-12-06",
+          "confiavel": false
+        },
+        {
+          "veiculo": "OilPrice.com",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
+          "data": "2026-12-05",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "EUA perdem 6 mil empregos em novembro; mercado ainda precifica alta do Fed em 9/12",
+      "regiao": "Américas",
+      "status": "fato confirmado",
+      "data": "2026-12-04",
+      "resumo": "O BLS informou queda de 6 mil vagas em novembro, contra expectativa de cerca de 90 mil de alta. As revisões de set/out tiraram 78 mil postos. O desemprego caiu para 4,0%. Após o dado, a CME FedWatch ainda indicava mais de 95% de chance de alta de 25 pb na reunião de 9/12. A faixa atual é 3,75%-4,00%.",
+      "canal_brasil": "Juros e câmbio: o diferencial entre Selic e juros dos EUA é canal possível para o real. A decisão do Fed e o tom do comunicado pesam mais que o payroll, segundo a BigGo.",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "veiculo": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+          "data": "2026-12-04",
+          "confiavel": true
+        },
+        {
+          "veiculo": "Axios",
+          "url": "https://www.axios.com/2026/12/04/payrolls-fed-rates-inflation-immigration",
+          "data": "2026-12-04",
+          "confiavel": true
+        },
+        {
+          "veiculo": "BigGo Finance (CME FedWatch)",
+          "url": "https://finance.biggo.com/news/b8a5a6f8-00b4-4fa1-a297-40d773cc9b83",
+          "data": "2026-12-04",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": true
+    },
+    {
+      "titulo": "Fórum de Doha cobra saída para a guerra EUA-Irã; negociação direta segue travada",
+      "regiao": "Oriente Médio",
+      "status": "negociação",
+      "data": "2026-12-05",
+      "resumo": "No Fórum de Doha (sábado), líderes manifestaram preocupação com a falta de uma estratégia de saída para a guerra EUA-Irã. O chanceler iraniano alertou que a situação pode sair do controle a qualquer momento. A AP registra esforços do vice-presidente Vance para reabrir as negociações. O IndustryWeek descreve as conversas diretas como paralisadas.",
+      "canal_brasil": "Câmbio e energia: um acordo ou a falta dele altera o prêmio de risco do petróleo e o apetite por emergentes. Elo possível, sem fonte direta para o Brasil.",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "veiculo": "PBS/AP",
+          "url": "https://pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration",
+          "data": "2026-12-05",
+          "confiavel": false
+        },
+        {
+          "veiculo": "IndustryWeek",
+          "url": "https://www.industryweek.com/supply-chain/news/55388479/strait-of-hormuz-watch-weekly-snapshot-of-energy-disruptions-and-maritime-conditions",
+          "data": "2026-12-03",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "EUA propõem novas tarifas Seção 301 sobre China, UE e outros (anúncio de 25/11, em consulta)",
+      "regiao": "Global",
+      "status": "ameaça ou declaração",
+      "data": "2026-11-25",
+      "resumo": "Evento anterior à janela de 7 dias, mas ainda em consulta pública. O USTR propôs tarifas de 10% a 35% sobre 14 economias e a UE. A CBS informa +20% sobre a China, elevando o total a 45%. A FreightWaves cita até 35% para o Vietnã e 25% para a Índia. As tarifas não valem antes do próximo ano. A Comissão Europeia lembra o teto de 15% já acordado.",
+      "canal_brasil": "Comércio: o título da AP cita o Brasil entre os mais atingidos, mas as listas da CBS e do USTR não incluem o Brasil. Confirmar antes de usar. Canal possível via exportações e câmbio.",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "veiculo": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-administration-tariffs-14-trading-partners/",
+          "data": "2026-11-25",
+          "confiavel": false
+        },
+        {
+          "veiculo": "FreightWaves",
+          "url": "https://freightwaves.com/news/trump-administration-proposes-fresh-tariffs-of-up-to-35-on-14-countries",
+          "data": "2026-11-25",
+          "confiavel": false
+        },
+        {
+          "veiculo": "PBS/AP",
+          "url": "https://www.pbs.org/newshour/politics/trump-administration-to-raise-tariffs-on-china-eu-brazil-and-others",
+          "data": "2026-11-25",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Brent recua a cerca de US$ 91-93 com sinais de oferta ampla, apesar das tensões em Ormuz",
+      "regiao": "Global",
+      "status": "fato confirmado",
+      "data": "2026-12-04",
+      "resumo": "O Brent caiu para US$ 91,63 em 4/12, queda de 6,78% em um mês e alta de 43,73% em um ano, segundo a Trading Economics. O contrato fevereiro fechou a US$ 92,94 em 3/12, segundo a Reuters citada pela Admiral Markets. Os motivos citados são recorde de produção dos EUA e temor de excesso de oferta em 2027. Em 30/10, o Brent havia fechado a US$ 117,64.",
+      "canal_brasil": "Energia e inflação: petróleo mais baixo alivia preços de combustíveis importados, canal possível para IPCA. O Itaú cita algum recuo do petróleo, mas diz que o ambiente externo segue adverso.",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "veiculo": "Trading Economics",
+          "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Admiral Markets (cita Reuters)",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-today-brent-96-kuwait-opec",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Itaú Investimentos",
+          "url": "https://www.itau.com.br/investimentos/analises/cockpit-do-copom-mantendo-serenidade-e-cautela-dezembro-2026/",
+          "data": "2026-12-04",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Sudão: RSF avança em Blue Nile, Chade fecha fronteira e ONU alerta para risco de fome",
+      "regiao": "África",
+      "status": "operação em curso",
+      "data": "2026-12-02",
+      "resumo": "Segundo o Crisis Group, a RSF tomou Geissan (terça) e avançou sobre Kurmuk (quarta). O Chade anunciou o fechamento imediato da fronteira com o Sudão. O IPC alertou para risco crescente de fome em Darfur e Kordofan. A ONU fala em mais de 19 milhões em insegurança alimentar aguda e lacuna de US$ 2,8 bi. Os EAU deixaram o Quad sobre o Sudão.",
+      "canal_brasil": "Sem canal direto relevante. Indireto, via preços de alimentos e combustíveis na região e risco de transbordamento para Chade e Sudão do Sul.",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "veiculo": "International Crisis Group",
+          "url": "https://www.crisisgroup.org/sco/global/our-radar",
+          "data": "2026-12-04",
+          "confiavel": true
+        },
+        {
+          "veiculo": "allAfrica",
+          "url": "https://allafrica.com/stories/202612040128.html",
+          "data": "2026-12-04",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": true
+    },
+    {
+      "titulo": "Rússia lança ataque maciço com mísseis e drones contra Kyiv e outras regiões da Ucrânia",
+      "regiao": "Europa e Eurásia",
+      "status": "operação em curso",
+      "data": "2026-12-05",
+      "resumo": "Ataques iniciados na noite de sexta e mantidos no sábado mataram ao menos 12 pessoas, segundo a Al Jazeera. Zelensky disse que 25 mísseis de cruzeiro foram abatidos e que a maioria dos 123 drones de longo alcance foi neutralizada. O Ministério da Defesa russo diz ter atingido instalações militar-industriais, de transporte e de energia. Zelensky alertou para a falta de mísseis Patriot.",
+      "canal_brasil": "Canal possível, sem elo confirmado nas fontes: ataques à infraestrutura de energia e à logística regional podem afetar gás, fertilizantes e grãos, com reflexo em custos do agronegócio e em inflação importada.",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "veiculo": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+          "data": "2026-12-05",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Al Jazeera (página do tema)",
+          "url": "https://www.aljazeera.com/tag/ukraine-russia-crisis/",
+          "data": "2026-12-05",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Israel diz ter matado comandante militar do Hamas em ataque a prédio em Gaza",
+      "regiao": "Oriente Médio",
+      "status": "operação em curso",
+      "data": "2026-12-06",
+      "resumo": "Netanyahu e o ministro Katz afirmaram que um ataque de madrugada matou o chefe do braço militar do Hamas, Nafez Sbeih (a grafia varia entre as fontes). A Al Jazeera contabiliza 6 mortos, incluindo duas crianças, em uma torre residencial na Cidade de Gaza. A morte do comandante é declaração israelense; não encontrei confirmação do Hamas.",
+      "canal_brasil": "Sem canal direto identificado. Indireto, via risco geopolítico regional e prêmio de energia.",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "veiculo": "France 24",
+          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+          "data": "2026-12-06",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Al Jazeera (cobertura ao vivo)",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+          "data": "2026-12-06",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Mercado precifica alta do BCE para 2,75% em 17/12; inflação da zona do euro foi a 4,0% em outubro",
+      "regiao": "Europa e Eurásia",
+      "status": "hipótese ou cenário",
+      "data": "2026-12-03",
+      "resumo": "A taxa de depósito do BCE está em 2,50%. A precificação de mercado indica alta de 25 pb em 17/12: 97% pelo OIS em 3/12 e 86% pela WatchTower em 2/12. Uma análise secundária atribui a inflação de 4,0% em outubro ao choque de energia ligado ao conflito no Oriente Médio. Isso é expectativa, não decisão.",
+      "canal_brasil": "Câmbio: juros mais altos na Europa afetam o fluxo de capital global, canal possível para o real. Sem fonte direta para o Brasil.",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "veiculo": "RateProbability (OIS)",
+          "url": "https://rateprobability.com/ecb",
+          "data": "2026-12-03",
+          "confiavel": false
+        },
+        {
+          "veiculo": "WatchTower Terminal",
+          "url": "https://watchtowerterminal.com/ecb-preview-december-2026/",
+          "data": "2026-12-02",
+          "confiavel": false
+        },
+        {
+          "veiculo": "General Assets",
+          "url": "https://generalassets.eu/insights/ecb-decision-december-2026",
+          "data": "2026-11-30",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Leste da RDC: ataques de drone em Goma matam civis; rebeldes avançam rumo a Uvira (relato)",
+      "regiao": "África",
+      "status": "operação em curso",
+      "data": "2026-12-01",
+      "resumo": "O Crisis Group registra ataques de drone em Goma na terça à noite, que mataram ao menos três pessoas, incluindo uma funcionária francesa do Unicef. Uma coluna do The National (África do Sul) relata que rebeldes da Frente Kabila teriam tomado Luvungi e Lubarika, com milhares de civis fugindo para Burundi. Essa segunda informação tem fonte única e é opinativa. RDC e Uganda tentam reduzir tensão diplomática.",
+      "canal_brasil": "Canal fraco: minerais críticos (cobalto, coltan) são possível canal de preços. Nenhuma fonte liga o episódio ao Brasil.",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "veiculo": "International Crisis Group",
+          "url": "https://www.crisisgroup.org/sco/global/our-radar",
+          "data": "2026-12-04",
+          "confiavel": true
+        },
+        {
+          "veiculo": "The National (África do Sul)",
+          "url": "https://thenational.co.za/thought/2026-12-06-siphelele-dludla-on-sunday-congo-s-30-year-war-deserves-better-than-silence/",
+          "data": "2026-12-06",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": true
+    },
+    {
+      "titulo": "Ataque separatista à mina Reko Diq, no Paquistão, deixa 8 mortos e reféns estrangeiros",
+      "regiao": "Ásia e Pacífico",
+      "status": "fato confirmado",
+      "data": "2026-12-05",
+      "resumo": "Militantes do Exército de Libertação Baloch atacaram o projeto de cobre e ouro Reko Diq, da Barrick, em Baluchistão. Segundo o governo paquistanês, morreram 3 estrangeiros (1 australiano e 2 sul-africanos) e 5 paquistaneses. Os 7 atacantes e 1 soldado também morreram. A operação durou cerca de 24 horas. A AP havia relatado balanço menor e cerca de 24 reféns no dia anterior.",
+      "canal_brasil": "Canal fraco e indireto: risco para oferta futura de cobre e para investimento em mineração em países voláteis. O projeto ainda não produz.",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "veiculo": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/pakistan-gold-mine-attack/",
+          "data": "2026-12-06",
+          "confiavel": false
+        },
+        {
+          "veiculo": "AP (via Yahoo)",
+          "url": "https://yahoo.com/news/world/articles/top-asian-news-5-19-050000246.html",
+          "data": "2026-12-05",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    }
+  ],
+  "agenda": [
+    {
+      "data": "2026-12-06",
+      "evento": "Prazo de Eisenkot para formar governo em Israel ou pedir prorrogação de 2 semanas a Herzog",
+      "por_que_importa": "Define se haverá mudança de governo em Israel, com possível efeito sobre Gaza e Irã.",
+      "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+    },
+    {
+      "data": "2026-12-07",
+      "evento": "Governo Lula deve apresentar novo pacote de ajuste fiscal (semana de 7/12, data exata não confirmada)",
+      "por_que_importa": "A incerteza fiscal marcou câmbio, juros longos e bolsa na semana passada.",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/dolar-sobe-a-r-5-71-e-ibovespa-perde-3-55-na-semana"
+    },
+    {
+      "data": "2026-12-09",
+      "evento": "Copom: decisão da Selic após as 18h30 (reunião de 8 e 9/12). Selic atual: 13,75%",
+      "por_que_importa": "Itaú e a mediana do Focus de 23/11 esperam manutenção em 13,75%. Última reunião do ano.",
+      "url": "https://www.bcb.gov.br/"
+    },
+    {
+      "data": "2026-12-09",
+      "evento": "Fed: decisão do FOMC (faixa atual 3,75%-4,00%); mercado precifica alta de 25 pb",
+      "por_que_importa": "Define o diferencial de juros com o Brasil e o tom para o dólar.",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "data": "2026-12-09",
+      "evento": "Banco do Canadá: decisão de juros",
+      "por_que_importa": "Mais um sinal sobre a direção dos bancos centrais em meio ao choque de energia.",
+      "url": "https://www.bankofcanada.ca/"
+    },
+    {
+      "data": "2026-12-10",
+      "evento": "CPI de novembro dos EUA e decisão do SNB",
+      "por_que_importa": "O dado de inflação testa o quadro de aperto do Fed; datas segundo calendário secundário.",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "data": "2026-12-11",
+      "evento": "IBGE divulga o IPCA de novembro",
+      "por_que_importa": "Insumo para o Copom e para as expectativas de inflação; data segundo fonte secundária.",
+      "url": "https://www.ibge.gov.br/"
+    }
+  ],
+  "observacoes": "Divergências e incertezas:\n- Ormuz: as alegações de minas vêm só do Irã (IRGC e Marinha), sem navios identificados. Os EUA contestaram a de 1/12. Um fragmento do IndustryWeek diz que o tráfego de VLCC e GNL parou por 2 dias, mas a data não ficou clara; não registrei como fato. A RT diz que Trump descartou precisar de acordo; fonte única estatal, não registrada.\n- Petróleo: Brent em US$ 98,98 em 2/12 (Yahoo, 6h45 ET) versus fechamento de US$ 95,33 (contrato fevereiro) no mesmo dia (Gate); contratos e horários diferem. Fontes de petróleo e juros são secundárias; a Reuters não foi acessada diretamente.\n- Ibovespa: -3,56% (maioria) versus -3,32% (Brasil 247).\n- Copom: uma fonte cita 7-8/12 e outra mostra Selic de 14,00%, ambas desatualizadas. Usei 8-9/12, Selic 13,75%.\n- Tarifas EUA: taxas e países variam entre AP, CBS e FreightWaves; o Brasil aparece só no título da AP.\n- Payroll: consenso entre 82 mil e 90 mil conforme a fonte.\n- Componente 'Juros longos' do Termômetro veio sem dado. Não encontrei Treasuries; só a informação de que os juros futuros longos brasileiros subiram.\n- Cobertura incompleta: orçamento de buscas esgotado. Não confirmei na janela notícias de China, Japão, Coreias, Sahel, México, Argentina e política europeia além da Ucrânia. Não é ausência de eventos.\n- Itens vistos mas não registrados: confrontos entre exército libanês e apoiadores do Hezbollah (4º dia, Asianews); força-tarefa UA/IGAD/ONU no Sudão do Sul e retomada de Akobo (Crisis Group); BP e Exxon na Venezuela (agregador, sem verificação); alegação ucraniana de corte de 8% na perfuração russa (não verificada). Data do ataque à rodoviária de Kharkiv (6 mortos) não está clara.\n- O BCE decide em 17/12 e a ata do Copom sai em 15/12, ambos fora da janela de 7 dias.",
+  "descartados": [],
+  "modo": "claude (claude-sonnet-5-5)"
+}
