@@ -48,8 +48,8 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] "Só hoje, vagas limitadas": a pressa que te impede de pensar
 - [x] Day trade: o que os estudos mostram sobre quem tenta viver disso
 - [x] Cripto milagrosa e "a nova bitcoin": como reconhecer
-- [ ] Tigrinho e aposta não são investimento: a conta da casa
-- [ ] Caí num golpe pelo Pix: avisar o banco na hora e o pedido de devolução (MED)
+- [x] Tigrinho e aposta não são investimento: a conta da casa
+- [x] Caí num golpe pelo Pix: avisar o banco na hora e o pedido de devolução (MED)
 - [ ] Vergonha de ter caído: por que tanta gente esperta cai (sem julgar)
 - [ ] Retorno garantido acima da renda fixa: o primeiro sinal de alerta
 - [ ] Curso de R$ 2 mil para "aprender a investir": o que dá para aprender de graça (Tesouro, B3, Anbima)
@@ -82,7 +82,7 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 ### 4. Juros compostos na prática
 - [x] Juros compostos: a bola de neve explicada com R$ 500 por mês
 - [x] Começar aos 25 ou aos 35: quanto custa esperar 10 anos
-- [ ] A regra do 72: em quanto tempo o dinheiro dobra
+- [x] A regra do 72: em quanto tempo o dinheiro dobra
 - [ ] Aporte todo mês x esperar "a hora certa"
 ### 5. Bolsa para iniciante
 - [ ] O que é uma ação: você vira sócio de verdade
