@@ -1,0 +1,39 @@
+{
+  "palavra_chave": "dólar e ajuste fiscal",
+  "secundarias": [
+    "por que o dólar subiu",
+    "ibovespa na semana",
+    "pacote fiscal do governo",
+    "trabuco ministro da fazenda",
+    "fed juros 9 de dezembro",
+    "copom selic dezembro",
+    "payroll eua novembro"
+  ],
+  "perguntas": [
+    "Por que o dólar subiu e o Ibovespa caiu nesta semana?",
+    "O que é o ajuste fiscal e por que o mercado reage a ele?",
+    "O que o Fed e o Copom decidem em 9 de dezembro e como isso pode afetar o dólar?",
+    "Dólar alto é sinal de crise? Qual é o risco do Brasil hoje (54 no termômetro)?",
+    "A guerra EUA-Irã e o petróleo mexem com o dólar e a gasolina no Brasil?"
+  ],
+  "titulo_seo": "Dólar e ajuste fiscal: o que mudou na semana (6/12)",
+  "descricao_seo": "Dólar fechou a R$ 5,71 e o Ibovespa caiu 3,56% na semana. Entenda o ajuste fiscal, o Fed e o Copom em 9/12 e o risco de crise no Brasil.",
+  "links_internos": [
+    "paises/brasil.html",
+    "paises/eua.html",
+    "regioes/america-latina.html",
+    "regioes/oriente-medio.html",
+    "mundo.html",
+    "metodologia.html"
+  ],
+  "evitar": [
+    "\"dólar hoje\" como palavra principal: promete cotação em",
+    "\"risco de crise no Brasil\" como principal: é termo da",
+    "Alarmismo e caça-clique: desabou, colapso, crash, \"vai a R$",
+    "Previsão ou recomendação de investimento (\"hora de comprar",
+    "Jargão sem tradução: payroll, hawkish/dovish, risk-off,",
+    "Dar como certa a alta do Fed ou do BCE: escrever \"mercado"
+  ],
+  "por_que": "O dólar a R$ 5,71, a queda de 3,56% do Ibovespa e a espera pelo pacote fiscal, pelo Copom e pelo Fed em 9/12 dominam as buscas dos brasileiros nesta semana, e o termo une dinheiro e risco de crise sem competir com a",
+  "modo": "claude (claude-sonnet-5-5)"
+}
