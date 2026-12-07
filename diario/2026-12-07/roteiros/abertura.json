@@ -1,0 +1,196 @@
+{
+ "gancho": {
+  "formula": "Número que a pessoa sente + lacuna",
+  "texto": "Cara, o dólar abriu a R$ 5,68 hoje. E Nova York pode mexer nisso.",
+  "na_tela": "Dólar abriu a R$ 5,68",
+  "nota": {
+   "especifico": 2,
+   "tensao": 1,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Número que a pessoa sente + lacuna",
+   "texto": "Cara, o dólar abriu a R$ 5,68 hoje. E Nova York pode mexer nisso.",
+   "na_tela": "Dólar abriu a R$ 5,68",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "O mundo chegou no seu bolso",
+   "texto": "O que acontece em Nova York hoje cedo chega no seu dólar. Olha só.",
+   "na_tela": "Nova York chegou no seu dólar",
+   "nota": {
+    "especifico": 1,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "Vai viajar ou comprar em dólar? Olha como o mercado amanheceu.",
+   "na_tela": "Vai viajar? Olha o dólar",
+   "nota": {
+    "especifico": 1,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  }
+ ],
+ "linhas": [
+  "Cara, o dólar abriu a R$ 5,68 hoje. E Nova York pode mexer nisso.",
+  "O dólar caiu hoje cedo, bom pra quem compra lá de fora.",
+  "Nova York nem abriu, mas o sinal que ela dá antes já aponta queda.",
+  "É como olhar o céu antes de sair: mostra o clima, não a chuva.",
+  "A Nasdaq, bolsa de tecnologia dos Estados Unidos, indica queda de 1,15%.",
+  "A bolsa daqui, o Ibovespa, está quase parada.",
+  "Sem compra em dólar marcada, hoje é só acompanhar.",
+  "Manda pra quem vai viajar ou comprar em dólar: hoje abriu a R$ 5,68.",
+  "Comenta DÓLAR ou BOLSA: qual você olha primeiro?",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Cara, o dólar abriu a R$ 5,68 hoje. E Nova York pode mexer nisso. O dólar caiu hoje cedo, bom pra quem compra lá de fora. Nova York nem abriu, mas o sinal que ela dá antes já aponta queda. É como olhar o céu antes de sair: mostra o clima, não a chuva. A Nasdaq, bolsa de tecnologia dos Estados Unidos, indica queda de 1,15%. A bolsa daqui, o Ibovespa, está quase parada. Sem compra em dólar marcada, hoje é só acompanhar. Manda pra quem vai viajar ou comprar em dólar: hoje abriu a R$ 5,68. Comenta DÓLAR ou BOLSA: qual você olha primeiro? Sem alarde. Eu sou só o termômetro!",
+ "palavras": 112,
+ "segundos": 45,
+ "na_tela": [
+  {
+   "texto": "Dólar abriu a R$ 5,68",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Dólar R$ 5,68 (▼0,32%) · 10h07",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "Nova York ainda fechada",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 4,
+   "texto": "Nasdaq ▼1,15% (futuros)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 5,
+   "texto": "Ibovespa 170.264 pontos (▼0,01%) · 10h07",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 6,
+   "texto": "Termômetro 04/12: Brasil 55 · Mundo 58 (Alerta)",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 4,
+ "busca": "dólar hoje: abriu a R$ 5,68",
+ "legenda": "Dólar hoje: abriu a R$ 5,68, em queda de 0,32%, às 10h07, segundo o Yahoo Finance.\n\nNova York ainda não tinha aberto, mas os futuros (o sinal que o mercado dá antes de abrir) apontavam queda: Nasdaq em ▼1,15%. A bolsa brasileira, o Ibovespa, estava quase parada, em 170.264 pontos.\n\nSe você não tem compra em dólar marcada, hoje é só acompanhar. Manda pra quem vai viajar ou comprar em dólar nesta semana.\n\nNo último fechamento (04/12), o termômetro marcava Brasil em 55 e Mundo em 58, os dois em Alerta.\n\nComenta DÓLAR ou BOLSA: qual você olha primeiro?\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #dolar",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#dolar"
+ ],
+ "rua": {
+  "gancho": "Cara, o dólar abriu em queda hoje, mas olha Nova York.",
+  "topicos": [
+   "Dólar abriu a R$ 5,68, em queda, segundo o Yahoo Finance.",
+   "A Nasdaq, bolsa de tecnologia dos EUA, indica queda de 1,15% antes de abrir.",
+   "Ibovespa está quase parado: 170.264 pontos às 10h07, segundo o Yahoo Finance.",
+   "Sem compra em dólar marcada, hoje é só acompanhar; manda pra quem vai viajar."
+  ]
+ },
+ "formato": "rua",
+ "por_que_formato": "É a abertura do dia, notícia quente de manhã logo depois que a B3 abre, que pede urgência de rua.",
+ "tipo": "abertura",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 8,
+  "notas": {
+   "persona": 2,
+   "arquetipo": 2,
+   "temperamentos": 2,
+   "gatilhos": 1,
+   "voz": 1
+  },
+  "aprovado": true,
+  "sugestoes": [
+   "Na fala \"A Nasdaq, bolsa de tecnologia dos Estados Unidos, indica queda de 1,15%\": troque por número redondo (\"mais de 1%\") e deixe o 1,15% exato no cartão da tela, pelo Teste do CLT.",
+   "Na fala \"Nova York nem abriu, mas o sinal que ela dá antes já aponta queda\" (e no gancho \"Nova York pode mexer nisso\"): não fica claro queda de quê. Quem ouve pode entender que é o dólar que vai cair. Diga \"a bolsa de tecnologia de lá deve abrir em queda\". Pague o gancho dizendo, só com o que a peça já traz, que o sinal mostra o clima e não garante o que o dólar vai fazer hoje.",
+   "No fim, antes do bordão, falta a apresentação e o aviso da casa: \"Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\" Em seguida vem \"Sem alarde. Eu sou só o termômetro!\" como última frase. Se der, solte também um gatilho de comentário curto no meio do vídeo."
+  ],
+  "veredito": "A peça fala com quem compra ou viaja em dólar, abre com \\\"Cara\\\", usa a comparação do céu e termina com um passo calmo (\\\"só acompanhar\\\") e um gatilho fácil de comentário. Falta deixar claro queda de quê e pagar o gancho de Nova York, arredondar o número da Nasdaq e incluir a apresentação e o aviso da casa antes do bordão."
+ },
+ "viral": {
+  "nota": 7,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 2,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: 'Cara, o dólar abriu a R$ 5,68 hoje. E Nova York pode mexer nisso.' é manchete com número, mas a lacuna é fraca. Reescrita: 'Cara, o dólar abriu a R$ 5,68 e caiu. Mas Nova York ainda nem abriu.' O número fica na primeira frase e a lacuna é o que Nova York vai fazer.",
+   "Pagamento: 'Nova York nem abriu, mas o sinal que ela dá antes já aponta queda.' Não diz queda de quê, e a promessa do gancho fica meio solta. Reescrita: 'Nova York nem abriu. Mas o sinal que ela dá antes já mostra a Nasdaq, a bolsa de tecnologia de lá, caindo 1,15%.' Assim o número chega logo e fica claro que a queda é da Nasdaq.",
+   "Retenção: não há virada no meio, e o fim 'hoje é só acompanhar' esfria. Antes do sinal de Nova York, ponha: 'E aí vem a parte que pouca gente olha:'. Depois da metáfora do céu, feche com: 'Sem compra marcada, hoje é só olhar o céu.'"
+  ],
+  "veredito": "Roteiro limpo, com envio concreto ('quem vai viajar') e comentário fácil (DÓLAR ou BOLSA), mas o gancho é manchete de cotação e falta uma virada, então falta lacuna e ritmo para quem não conhece o Termômetro ficar até o fim."
+ },
+ "apoios": [
+  {
+   "fala": 1,
+   "visual": "Close-up of a plain brown cardboard parcel with no labels, text or logos, sitting on a doorstep in soft morning light. A courier's hands, out of focus and cropped at the wrist, set it down and leave. Slow dolly-in toward the box, shallow depth of field, warm tones",
+   "texto_da_fala": "O dólar caiu hoje cedo, bom pra quem compra lá de fora.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Close-up of a plain brown cardboard parcel with no labels, text or logos, sitting on a doorstep in soft morning light. A courier's hands, out of focus and cropped at the wrist, set it down and leave. Slow dolly-in toward the box, shallow depth of field, warm tones. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 2,
+   "visual": "Manhattan skyline from across the river just before sunrise, skyscrapers dark with a few lit windows, the sky going from deep blue to orange. Slow upward crane/tilt from the calm water to the rooftops, light mist, quiet and still, no readable signs or text",
+   "texto_da_fala": "Nova York nem abriu, mas o sinal que ela dá antes já aponta queda.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Manhattan skyline from across the river just before sunrise, skyscrapers dark with a few lit windows, the sky going from deep blue to orange. Slow upward crane/tilt from the calm water to the rooftops, light mist, quiet and still, no readable signs or text. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 3,
+   "visual": "Point-of-view from a front door stepping outside in the morning and looking up at a wide sky: gray clouds gathering on one side, clear blue breaking through on the other, no rain yet. Slow tilt up from the pavement to the sky, soft natural light, a closed umbrella hanging from a hook in the foreground",
+   "texto_da_fala": "É como olhar o céu antes de sair: mostra o clima, não a chuva.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Point-of-view from a front door stepping outside in the morning and looking up at a wide sky: gray clouds gathering on one side, clear blue breaking through on the other, no rain yet. Slow tilt up from the pavement to the sky, soft natural light, a closed umbrella hanging from a hook in the foreground. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Cara, o dólar abriu a R$ 5,68 hoje. E Nova York pode mexer nisso.\n\nO dólar caiu hoje cedo, bom pra quem compra lá de fora.\n\nNova York nem abriu, mas o sinal que ela dá antes já aponta queda.\n\nÉ como olhar o céu antes de sair: mostra o clima, não a chuva.\n\nA Nasdaq, bolsa de tecnologia dos Estados Unidos, indica queda de 1,15%.\n\nA bolsa daqui, o Ibovespa, está quase parada.\n\nSem compra em dólar marcada, hoje é só acompanhar.\n\nManda pra quem vai viajar ou comprar em dólar: hoje abriu a R$ 5,68.\n\nComenta DÓLAR ou BOLSA: qual você olha primeiro?\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-07",
+ "gerado_em": "2026-12-07T10:26:20.979141-03:00",
+ "enviado_whatsapp": "2026-12-07T10:27:11.967950-03:00"
+}
