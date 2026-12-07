@@ -1,0 +1,196 @@
+{
+ "gancho": {
+  "formula": "Número + porquê",
+  "texto": "Cara, os EUA perderam 6 mil empregos, e a bolsa daqui caiu.",
+  "na_tela": "EUA perdem 6 mil empregos",
+  "nota": {
+   "especifico": 2,
+   "tensao": 2,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Número + porquê",
+   "texto": "Cara, os EUA perderam 6 mil empregos, e a bolsa daqui caiu.",
+   "na_tela": "EUA perdem 6 mil empregos",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Antes e depois",
+   "texto": "Em 09/10, o recorde da bolsa. Hoje, 19,2% abaixo.",
+   "na_tela": "Bolsa 19,2% abaixo do recorde",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "Quanto vale seu dólar hoje? R$ 5,69, e tem notícia dos EUA nisso.",
+   "na_tela": "Dólar a R$ 5,69",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 1,
+    "verdadeiro": 1
+   }
+  }
+ ],
+ "linhas": [
+  "Cara, os EUA perderam 6 mil empregos, e a bolsa daqui caiu.",
+  "O Ibovespa fechou em queda de 0,84% hoje.",
+  "Segundo o Rio Times, o Fed, banco central de lá, avalia subir juros.",
+  "O dólar fechou a R$ 5,69, com queda pequena.",
+  "Olha a distância: a bolsa segue 19,2% abaixo do recorde de 09/10.",
+  "No termômetro, Brasil em 54 e mundo em 58: sinal amarelo nos dois.",
+  "Termômetro só mostra a febre: não decida dinheiro no susto de um dia.",
+  "Amanhã, vale acompanhar se os juros dos EUA continuam no assunto.",
+  "Bolsa daqui ou notícia de lá: quem te assusta mais? Comenta AQUI ou LÁ.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Cara, os EUA perderam 6 mil empregos, e a bolsa daqui caiu. O Ibovespa fechou em queda de 0,84% hoje. Segundo o Rio Times, o Fed, banco central de lá, avalia subir juros. O dólar fechou a R$ 5,69, com queda pequena. Olha a distância: a bolsa segue 19,2% abaixo do recorde de 09/10. No termômetro, Brasil em 54 e mundo em 58: sinal amarelo nos dois. Termômetro só mostra a febre: não decida dinheiro no susto de um dia. Amanhã, vale acompanhar se os juros dos EUA continuam no assunto. Bolsa daqui ou notícia de lá: quem te assusta mais? Comenta AQUI ou LÁ. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 113,
+ "segundos": 45,
+ "na_tela": [
+  {
+   "texto": "EUA perdem 6 mil empregos",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Ibovespa: 168.862 pontos (▼0,84%)",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 2,
+   "texto": "EUA perderam 6 mil empregos; Fed avalia alta de juros",
+   "fonte": "Rio Times"
+  },
+  {
+   "fala": 3,
+   "texto": "Dólar: R$ 5,69 (▼0,22%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 4,
+   "texto": "19,2% abaixo do recorde de 09/10",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 5,
+   "texto": "Brasil 54 · Mundo 58 (Alerta)",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 4,
+ "busca": "Ibovespa hoje",
+ "legenda": "Ibovespa hoje: por que a bolsa caiu 0,84% e o que isso quer dizer.\n\nSegundo o Rio Times, os EUA perderam 6 mil empregos e o Fed avalia uma alta de juros. A bolsa fechou em 168.862 pontos, 19,2% abaixo do recorde de 09/10, e o dólar ficou em R$ 5,69.\n\nNo Termômetro de Crise, o Brasil está em 54 e o mundo em 58, os dois em Alerta. O termômetro só mostra a febre, e decisão com dinheiro não se toma no susto de um dia.\n\nAgora me diz: o que te assusta mais, a bolsa daqui ou a notícia de lá?\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #ibovespa",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#ibovespa"
+ ],
+ "rua": {
+  "gancho": "Cara, os EUA perderam 6 mil empregos e a bolsa caiu.",
+  "topicos": [
+   "Ibovespa fechou em queda de 0,84%, segundo o fechamento do Termômetro de Crise.",
+   "Segundo o Rio Times, EUA perderam 6 mil empregos; Fed avalia alta de juros.",
+   "Dólar fechou a R$ 5,69; bolsa segue 19,2% abaixo do recorde de 09/10.",
+   "Fazer: não decida dinheiro no susto de um dia; termômetro só mostra a febre."
+  ]
+ },
+ "formato": "rua",
+ "por_que_formato": "É notícia do dia, fresca do fechamento, e pede o tom de \"tô aqui e preciso te contar\".",
+ "tipo": "fechamento",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 6,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 1,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase \"Segundo o Rio Times, o Fed, banco central de lá, avalia subir juros.\": o nome do site não entra na fala (Teste do CLT). Reescreva sem a fonte e sem a ideia empilhada, por exemplo \"Lá nos EUA, o banco central avalia subir os juros.\" O Rio Times fica no cartão da tela e na legenda. Falta também dizer o que isso muda pra quem está aqui: juro alto lá costuma pesar no dólar e na bolsa daqui. Explique em uma frase simples, sem prometer efeito.",
+   "Frases \"O Ibovespa fechou em queda de 0,84% hoje.\" e \"Olha a distância: a bolsa segue 19,2% abaixo do recorde de 09/10.\": Ibovespa e \"recorde\" ficam sem tradução, e há muitos números (0,84%, 5,69, 19,2%, 54, 58), com mais de um em algumas falas. Traduza na hora, por exemplo \"o Ibovespa, o índice que mostra como a bolsa foi hoje\". Deixe só um número por fala e arredonde, \"uns 19% abaixo\". O número exato vai no cartão. Troque também \"sinal amarelo nos dois\" por uma frase mais direta: \"atenção, mas sem pânico\".",
+   "Frases \"Termômetro só mostra a febre\" e \"Amanhã, vale acompanhar...\": o passo prático (fleumático/colérico) está fraco, e falta uma comparação viva (sanguíneo). Troque \"vale acompanhar\" por um passo concreto que já esteja na peça, como \"se você tem conta pra pagar ou dinheiro guardado, não mexa por causa de um dia ruim\". Inclua uma comparação do dia a dia, como a febre que sobe e desce num dia, sem inventar fato novo. Faça só uma comparação e mantenha curta."
+  ],
+  "veredito": "A peça tem a marca certa (tom sem alarde, gatilho de comentário fácil, aviso de que o termômetro só mostra a febre), mas fica densa e técnica pra quem trabalha em loja, obra ou aplicativo: cita site na fala, traz número demais, usa Ibovespa sem traduzir e não diz o que muda no bolso nem qual passo dar."
+ },
+ "viral": {
+  "nota": 5,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 0,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: 'Cara, os EUA perderam 6 mil empregos, e a bolsa daqui caiu.' abre com fato de fora e deixa o número do dia (0,84%) para a segunda frase. Reescrita: 'Cara, a bolsa caiu 0,84% hoje. O motivo veio dos EUA: 6 mil empregos a menos.'",
+   "Retenção: o corpo é uma fila de números e 'o Fed, banco central de lá' passa rápido. Guarde o número mais forte para uma virada: 'Mas olha a distância de verdade: a bolsa segue 19,2% abaixo do recorde de 09/10.' E tire 'Segundo o Rio Times' da fala (nome de site vai no cartão); diga 'segundo a imprensa de lá'.",
+   "Envio: não há pedido de envio. Antes do gatilho final, acrescente: 'Manda pra quem deixa dinheiro na bolsa e se assusta com a queda de um dia.'"
+  ],
+  "veredito": "O fim com AQUI ou LÁ puxa comentário e o roteiro é limpo, mas a abertura começa por fato de fora em vez do número do dia no bolso, o corpo é uma fila de números sem virada e falta pedido de envio para uma situação concreta."
+ },
+ "apoios": [
+  {
+   "fala": 1,
+   "visual": "Dusk in a Brazilian financial district: glass office towers under a heavy gray sky, light rain on the street, car lights streaking below. Slow crane shot tilting down from the tower tops to the wet avenue. Cool, muted blue-gray tones. No people in focus, no signs, no text, no logos, no flags",
+   "texto_da_fala": "O Ibovespa fechou em queda de 0,84% hoje.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Dusk in a Brazilian financial district: glass office towers under a heavy gray sky, light rain on the street, car lights streaking below. Slow crane shot tilting down from the tower tops to the wet avenue. Cool, muted blue-gray tones. No people in focus, no signs, no text, no logos, no flags. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 2,
+   "visual": "Neoclassical white marble government building with tall columns and wide stone steps, seen on an overcast morning. Slow dolly-in toward the entrance, with tiny distant pedestrians out of focus. Calm, serious mood. No signs, no text, no logos, no flags, no recognizable people",
+   "texto_da_fala": "Segundo o Rio Times, o Fed, banco central de lá, avalia subir juros.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Neoclassical white marble government building with tall columns and wide stone steps, seen on an overcast morning. Slow dolly-in toward the entrance, with tiny distant pedestrians out of focus. Calm, serious mood. No signs, no text, no logos, no flags, no recognizable people. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 3,
+   "visual": "Extreme macro of a neat stack of green paper banknotes on a dark desk, with abstract blurred patterns and no legible print, numbers or portraits. The camera slides slowly along the edge of the stack with shallow depth of field and soft window light. A slight downward drift of the camera suggests a small decline. No hands, no faces, no text, no logos",
+   "texto_da_fala": "O dólar fechou a R$ 5,69, com queda pequena.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Extreme macro of a neat stack of green paper banknotes on a dark desk, with abstract blurred patterns and no legible print, numbers or portraits. The camera slides slowly along the edge of the stack with shallow depth of field and soft window light. A slight downward drift of the camera suggests a small decline. No hands, no faces, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Cara, os EUA perderam 6 mil empregos, e a bolsa daqui caiu.\n\nO Ibovespa fechou em queda de 0,84% hoje.\n\nSegundo o Rio Times, o Fed, banco central de lá, avalia subir juros.\n\nO dólar fechou a R$ 5,69, com queda pequena.\n\nOlha a distância: a bolsa segue 19,2% abaixo do recorde de 09/10.\n\nNo termômetro, Brasil em 54 e mundo em 58: sinal amarelo nos dois.\n\nTermômetro só mostra a febre: não decida dinheiro no susto de um dia.\n\nAmanhã, vale acompanhar se os juros dos EUA continuam no assunto.\n\nBolsa daqui ou notícia de lá: quem te assusta mais? Comenta AQUI ou LÁ.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-07",
+ "gerado_em": "2026-12-07T18:32:05.095823-03:00",
+ "enviado_whatsapp": "2026-12-07T18:33:05.758387-03:00"
+}
