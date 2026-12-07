@@ -1,0 +1,70 @@
+{
+ "aprovado": true,
+ "panorama": {
+  "aprovado": true,
+  "problemas": []
+ },
+ "series_que_falharam": [],
+ "noticias": 31,
+ "descartes": [
+  {
+   "onde": "S&P 500 cai cerca de 8,6% em uma semana e entra em correção com ações de IA",
+   "motivo": "data fora da janela (2026-11-20)"
+  },
+  {
+   "onde": "Moedas latinas caem juntas em 19/11; peso colombiano chega a perder 2,2% no dia",
+   "motivo": "data fora da janela (2026-11-19)"
+  },
+  {
+   "onde": "Banco Central turco teria vendido cerca de US$ 12 bi para segurar a lira turca",
+   "motivo": "data fora da janela (2026-11-23)"
+  },
+  {
+   "onde": "MSCI avisa que pode rebaixar a Turquia; BIST 100 tinha caído 23% desde o recorde de maio",
+   "motivo": "data fora da janela (2026-10-19)"
+  },
+  {
+   "onde": "Rand e bolsa de Joanesburgo caem com dólar forte e dúvida sobre coalizão",
+   "motivo": "data fora da janela (2026-11-19)"
+  }
+ ],
+ "modo_correspondente": "claude (claude-sonnet-5-5)",
+ "agentes": [
+  {
+   "agente": "Coletor mundial",
+   "segundos": 203.6,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Analista mundial",
+   "segundos": 4.9,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Banco Central",
+   "segundos": 2.8,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Cotações das empresas",
+   "segundos": 12.6,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Correspondente",
+   "segundos": 308.4,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Panorama",
+   "segundos": 0.0,
+   "ok": true,
+   "erro": null
+  }
+ ]
+}
