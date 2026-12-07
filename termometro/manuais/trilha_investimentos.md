@@ -50,8 +50,8 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] Cripto milagrosa e "a nova bitcoin": como reconhecer
 - [x] Tigrinho e aposta não são investimento: a conta da casa
 - [x] Caí num golpe pelo Pix: avisar o banco na hora e o pedido de devolução (MED)
-- [ ] Vergonha de ter caído: por que tanta gente esperta cai (sem julgar)
-- [ ] Retorno garantido acima da renda fixa: o primeiro sinal de alerta
+- [x] Vergonha de ter caído: por que tanta gente esperta cai (sem julgar)
+- [x] Retorno garantido acima da renda fixa: o primeiro sinal de alerta
 - [ ] Curso de R$ 2 mil para "aprender a investir": o que dá para aprender de graça (Tesouro, B3, Anbima)
 - [ ] Recomeçar com R$ 100: reserva antes de qualquer outra coisa
 - [ ] Como falar com um parente que está caindo numa promessa
@@ -83,7 +83,7 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] Juros compostos: a bola de neve explicada com R$ 500 por mês
 - [x] Começar aos 25 ou aos 35: quanto custa esperar 10 anos
 - [x] A regra do 72: em quanto tempo o dinheiro dobra
-- [ ] Aporte todo mês x esperar "a hora certa"
+- [x] Aporte todo mês x esperar "a hora certa"
 ### 5. Bolsa para iniciante
 - [ ] O que é uma ação: você vira sócio de verdade
 - [ ] Por que a ação sobe e desce todo dia
