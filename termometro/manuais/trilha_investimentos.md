@@ -52,8 +52,8 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] Caí num golpe pelo Pix: avisar o banco na hora e o pedido de devolução (MED)
 - [x] Vergonha de ter caído: por que tanta gente esperta cai (sem julgar)
 - [x] Retorno garantido acima da renda fixa: o primeiro sinal de alerta
-- [ ] Curso de R$ 2 mil para "aprender a investir": o que dá para aprender de graça (Tesouro, B3, Anbima)
-- [ ] Recomeçar com R$ 100: reserva antes de qualquer outra coisa
+- [x] Curso de R$ 2 mil para "aprender a investir": o que dá para aprender de graça (Tesouro, B3, Anbima)
+- [x] Recomeçar com R$ 100: reserva antes de qualquer outra coisa
 - [ ] Como falar com um parente que está caindo numa promessa
 
 ## Trilha
@@ -85,7 +85,7 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] A regra do 72: em quanto tempo o dinheiro dobra
 - [x] Aporte todo mês x esperar "a hora certa"
 ### 5. Bolsa para iniciante
-- [ ] O que é uma ação: você vira sócio de verdade
+- [x] O que é uma ação: você vira sócio de verdade
 - [ ] Por que a ação sobe e desce todo dia
 - [ ] Dividendo: de onde vem e por que não é dinheiro de graça
 - [ ] P/L: quantos anos de lucro você está pagando
