@@ -1,0 +1,202 @@
+{
+ "gancho": {
+  "formula": "Pergunta de bolso / custo escondido",
+  "texto": "Cara, o dólar abriu a R$ 5,77. Se você compra coisa de fora, presta atenção.",
+  "na_tela": "Dólar abriu a R$ 5,77",
+  "nota": {
+   "especifico": 2,
+   "tensao": 1,
+   "espectador": 2,
+   "rapido": 1,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Pergunta de bolso / custo escondido",
+   "texto": "Cara, o dólar abriu a R$ 5,77. Se você compra coisa de fora, presta atenção.",
+   "na_tela": "Dólar abriu a R$ 5,77",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Não foi o que você pensa (contraste)",
+   "texto": "O mundo amanheceu em alta, mas aqui o dólar subiu e a bolsa caiu.",
+   "na_tela": "Mundo sobe, dólar também",
+   "nota": {
+    "especifico": 1,
+    "tensao": 2,
+    "espectador": 1,
+    "rapido": 1,
+    "verdadeiro": 1
+   }
+  },
+  {
+   "formula": "Antes e depois",
+   "texto": "Ontem, o Termômetro do Brasil marcou 54. Hoje, o dólar abriu a R$ 5,77.",
+   "na_tela": "Ontem 54. Hoje, dólar a R$ 5,77",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "Cara, o dólar abriu a R$ 5,77. Se você compra coisa de fora, presta atenção.",
+  "O mundo amanheceu em alta: Ásia subindo e Nova York também.",
+  "Mas aqui a bolsa abriu em queda, e o dólar subiu 1,40%.",
+  "O dólar mais caro encarece o que vem de fora: celular, viagem.",
+  "Já sentiu isso no bolso? Guarda a resposta.",
+  "Por que subiu hoje, ainda não dá pra saber: os dados não dizem.",
+  "Ontem, o Termômetro do Brasil marcou 54: sinal amarelo.",
+  "Hoje o olho fica no dólar. Antes de comprar coisa de fora, confere o preço.",
+  "Então, o dólar alto já te pegou? Comenta SIM ou NÃO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Cara, o dólar abriu a R$ 5,77. Se você compra coisa de fora, presta atenção. O mundo amanheceu em alta: Ásia subindo e Nova York também. Mas aqui a bolsa abriu em queda, e o dólar subiu 1,40%. O dólar mais caro encarece o que vem de fora: celular, viagem. Já sentiu isso no bolso? Guarda a resposta. Por que subiu hoje, ainda não dá pra saber: os dados não dizem. Ontem, o Termômetro do Brasil marcou 54: sinal amarelo. Hoje o olho fica no dólar. Antes de comprar coisa de fora, confere o preço. Então, o dólar alto já te pegou? Comenta SIM ou NÃO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 113,
+ "segundos": 45,
+ "na_tela": [
+  {
+   "texto": "Dólar abriu a R$ 5,77",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Nikkei ▲0,65% · Nasdaq (futuros) ▲0,72%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "Dólar R$ 5,77 ▲1,40% · Ibovespa 167.974 ▼0,53%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 3,
+   "texto": "Dólar mais caro = importado e viagem mais caros"
+  },
+  {
+   "fala": 4,
+   "texto": "Já sentiu isso no bolso?"
+  },
+  {
+   "fala": 5,
+   "texto": "O motivo: os dados não dizem"
+  },
+  {
+   "fala": 6,
+   "texto": "Termômetro Brasil: 54 (Alerta)",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 7,
+   "texto": "Confere o preço antes de comprar"
+  }
+ ],
+ "retomada": 5,
+ "busca": "dólar hoje abriu a R$ 5,77",
+ "legenda": "Dólar hoje: abriu a R$ 5,77, alta de 1,40%, segundo o Yahoo Finance, enquanto o Ibovespa abriu em queda de 0,53%, com 167.974 pontos.\n\nLá fora o dia começou em alta: a Ásia fechou subindo e os futuros de Nova York também. Por que o dólar subiu mesmo assim, os dados de hoje não explicam, e a gente não chuta.\n\nNa prática, dólar mais caro encarece o que vem de fora, como celular e viagem. No último fechamento (07/12), o Termômetro do Brasil marcou 54 (Alerta).\n\nEu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #dolar",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#dolar"
+ ],
+ "rua": {
+  "gancho": "Cara, o dólar abriu a R$ 5,77. Isso chega no seu bolso.",
+  "topicos": [
+   "Segundo o Yahoo Finance, o dólar abriu a R$ 5,77, alta de 1,40%.",
+   "O Ibovespa abriu caindo 0,53%, mesmo com Ásia e Nova York em alta.",
+   "Ontem o Termômetro do Brasil marcou 54, sinal amarelo.",
+   "Os dados não explicam o motivo. Antes de comprar de fora, confere o preço."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "São vários números e um contraste (mundo em alta, Brasil em queda) que pedem explicação calma, não urgência de rua.",
+ "tipo": "abertura",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 8,
+  "notas": {
+   "persona": 2,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": true,
+  "sugestoes": [
+   "Fala \"Mas aqui a bolsa abriu em queda, e o dólar subiu 1,40%\": junta duas ideias (bolsa e dólar) e ainda traz um número. Quebre em duas falas curtas, e troque \"bolsa abriu em queda\" por algo como \"a bolsa, onde se negociam as ações das empresas, abriu em queda\" ou tire a bolsa da fala e deixe só no cartão da tela.",
+   "Falta a comparação viva (sanguíneo): em \"O dólar mais caro encarece o que vem de fora: celular, viagem\", troque a lista por uma cena do dia a dia, usando só o que já está na peça. Exemplo: \"Sabe aquele celular que você tá de olho? Com o dólar mais caro, o preço de quem importa tende a subir\". Não invente valor nem percentual.",
+   "\"Guarda a resposta\" é um gatilho que não paga: depois o roteiro pede SIM ou NÃO. Troque por uma pergunta que o vídeo cumpre, ou tire a pergunta do meio. Se quiser o gatilho no meio, use algo como \"Me conta nos comentários no fim: o dólar alto já te pegou?\". Também dá para soltar o bordão da voz do Heitor: abrir com \"Cara, olha isso: o dólar abriu a R$ 5,77\" e repetir o número uma vez, para colar."
+  ],
+  "veredito": "A peça fala com quem sente o dólar no bolso, tem passo simples, admite o que não sabe e fecha com o bordão certo, mas falta uma comparação viva do dia a dia, e a fala da bolsa mistura ideias e números demais para o Teste do CLT."
+ },
+ "viral": {
+  "nota": 7,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 2,
+   "retencao": 1,
+   "envio": 1,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"Cara, o dólar abriu a R$ 5,77. Se você compra coisa de fora, presta atenção.\" só informa o número e não abre dúvida. Reescrita, com a contradição que o próprio roteiro já tem: \"Cara, o mundo amanheceu em alta, mas aqui o dólar subiu 1,40% e abriu a R$ 5,77. Se você compra coisa de fora, presta atenção.\"",
+   "Envio: não há pedido para mandar o vídeo. Depois de \"Antes de comprar coisa de fora, confere o preço.\", acrescente: \"Tem alguém aí querendo trocar de celular ou viajar? Manda pra ele, sério.\"",
+   "Retenção: \"Já sentiu isso no bolso? Guarda a resposta.\" confunde, e o \"54\" aparece sem explicação para quem nunca viu o Termômetro. Reescrita: \"Já sentiu isso no bolso? Responde aí no fim.\" e \"Ontem, o nosso Termômetro do Brasil marcou 54: sinal amarelo, de atenção.\""
+  ],
+  "veredito": "Roteiro limpo e honesto, com bom gatilho de comentário (SIM ou NÃO), mas o gancho só informa o número, não há pedido de envio e o 54 aparece sem explicação para quem não conhece o Termômetro."
+ },
+ "apoios": [
+  {
+   "fala": 1,
+   "visual": "Dawn aerial shot of a dense Asian megacity skyline with glass towers lit by golden sunrise, then a smooth crossfade to a Manhattan-style skyline at first light. Slow upward drone push-in, warm optimistic tones, no signage, no readable text, no people in focus",
+   "texto_da_fala": "O mundo amanheceu em alta: Ásia subindo e Nova York também.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Dawn aerial shot of a dense Asian megacity skyline with glass towers lit by golden sunrise, then a smooth crossfade to a Manhattan-style skyline at first light. Slow upward drone push-in, warm optimistic tones, no signage, no readable text, no people in focus. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 3,
+   "visual": "Tabletop scene on a wooden surface: a generic unbranded smartphone with a dark blank screen next to a small rolling suitcase and a passport-sized blank booklet, with an airplane wing visible through a window in the soft-focus background. Slow dolly-in from left to right, shallow depth of field, cool morning light, no logos, no text, no numbers",
+   "texto_da_fala": "O dólar mais caro encarece o que vem de fora: celular, viagem.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Tabletop scene on a wooden surface: a generic unbranded smartphone with a dark blank screen next to a small rolling suitcase and a passport-sized blank booklet, with an airplane wing visible through a window in the soft-focus background. Slow dolly-in from left to right, shallow depth of field, cool morning light, no logos, no text, no numbers. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 7,
+   "visual": "Close-up over-the-shoulder style shot, no face visible: a pair of hands holding an unbranded cardboard shipping box on a bright shop counter, the hands pausing to turn the box over and inspect it. Slow handheld push-in, shallow depth of field, neutral warm lighting, no logos, no text, no numbers, no screens with readable content",
+   "texto_da_fala": "Hoje o olho fica no dólar. Antes de comprar coisa de fora, confere o preço.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Close-up over-the-shoulder style shot, no face visible: a pair of hands holding an unbranded cardboard shipping box on a bright shop counter, the hands pausing to turn the box over and inspect it. Slow handheld push-in, shallow depth of field, neutral warm lighting, no logos, no text, no numbers, no screens with readable content. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Cara, o dólar abriu a R$ 5,77. Se você compra coisa de fora, presta atenção.\n\nO mundo amanheceu em alta: Ásia subindo e Nova York também.\n\nMas aqui a bolsa abriu em queda, e o dólar subiu 1,40%.\n\nO dólar mais caro encarece o que vem de fora: celular, viagem.\n\nJá sentiu isso no bolso? Guarda a resposta.\n\nPor que subiu hoje, ainda não dá pra saber: os dados não dizem.\n\nOntem, o Termômetro do Brasil marcou 54: sinal amarelo.\n\nHoje o olho fica no dólar. Antes de comprar coisa de fora, confere o preço.\n\nEntão, o dólar alto já te pegou? Comenta SIM ou NÃO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-08",
+ "gerado_em": "2026-12-08T10:26:50.467660-03:00",
+ "enviado_whatsapp": "2026-12-08T10:27:40.300788-03:00"
+}
