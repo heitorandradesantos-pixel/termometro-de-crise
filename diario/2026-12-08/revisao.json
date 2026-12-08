@@ -1,0 +1,90 @@
+{
+ "aprovado": true,
+ "panorama": {
+  "aprovado": true,
+  "problemas": []
+ },
+ "series_que_falharam": [],
+ "noticias": 19,
+ "descartes": [
+  {
+   "onde": "S&P 500 já caiu até 12% desde outubro e se recuperou em parte depois da mínima de 20/11",
+   "motivo": "data fora da janela (2026-11-20)"
+  },
+  {
+   "onde": "Governo Trump propõe novas tarifas sobre 14 parceiros comerciais, como China, Japão e UE",
+   "motivo": "data fora da janela (2026-11-26)"
+  },
+  {
+   "onde": "América Latina",
+   "motivo": "falhou: 400 messages.2: `tool_use` ids were found without `tool_result` blocks immediately after: toolu_01CjZBETjYw4zbMxWKTG7WvU. Each `tool_use` block must have a corresponding `tool_result` block in the nex"
+  },
+  {
+   "onde": "Egito: programa com o FMI termina em dezembro, e libra egípcia teria batido mínima recorde",
+   "motivo": "data fora da janela (2026-11-20)"
+  },
+  {
+   "onde": "Banco Central da Turquia teria vendido cerca de US$ 12 bi para segurar a lira",
+   "motivo": "data fora da janela (2026-11-23)"
+  },
+  {
+   "onde": "MSCI avisa que pode rebaixar a Turquia de mercado emergente sem avanços até junho de 2027",
+   "motivo": "data fora da janela (2026-10-19)"
+  },
+  {
+   "onde": "Turquia: comitê diz que não há risco estrutural na bolsa e Banco Central amplia liquidez em liras",
+   "motivo": "data fora da janela (2026-09-17)"
+  },
+  {
+   "onde": "Bolsa sul-africana cai 3,66% e rand chega a R$ 17,45 por dólar, o pior nível em mais de um ano",
+   "motivo": "data fora da janela (2026-11-19)"
+  },
+  {
+   "onde": "Bolsa de Joanesburgo sobe 2,02% e fecha a semana com alta de 3,96%",
+   "motivo": "data fora da janela (2026-11-27)"
+  },
+  {
+   "onde": "Kospi teve a pior semana da história, com queda de 7,95% até 20/11",
+   "motivo": "data fora da janela (2026-11-20)"
+  }
+ ],
+ "modo_correspondente": "claude (claude-sonnet-5-5)",
+ "agentes": [
+  {
+   "agente": "Coletor mundial",
+   "segundos": 198.2,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Analista mundial",
+   "segundos": 3.0,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Banco Central",
+   "segundos": 2.7,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Cotações das empresas",
+   "segundos": 11.3,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Correspondente",
+   "segundos": 259.4,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Panorama",
+   "segundos": 0.0,
+   "ok": true,
+   "erro": null
+  }
+ ]
+}
