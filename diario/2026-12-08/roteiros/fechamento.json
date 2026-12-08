@@ -1,0 +1,193 @@
+{
+ "gancho": {
+  "formula": "Pergunta de bolso (objeto do bolso primeiro, número no fim)",
+  "texto": "Cara, o preço do seu celular depende do dólar de hoje: R$ 5,72.",
+  "na_tela": "Seu celular x dólar R$ 5,72",
+  "nota": {
+   "especifico": 2,
+   "tensao": 2,
+   "espectador": 2,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Pergunta de bolso (objeto do bolso primeiro, número no fim)",
+   "texto": "Cara, o preço do seu celular depende do dólar de hoje: R$ 5,72.",
+   "na_tela": "Seu celular x dólar R$ 5,72",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Número + porquê",
+   "texto": "O dólar subiu 0,54% hoje, e o motivo pode estar nos juros de lá.",
+   "na_tela": "Dólar +0,54%: o motivo",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  },
+  {
+   "formula": "Custo escondido",
+   "texto": "O dólar a R$ 5,72 mexe no preço da loja por um caminho que pouca gente vê.",
+   "na_tela": "Dólar R$ 5,72 na loja",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 1,
+    "verdadeiro": 1
+   }
+  }
+ ],
+ "linhas": [
+  "Cara, o preço do seu celular depende do dólar de hoje: R$ 5,72.",
+  "Subiu 0,54% hoje, e chega no seu bolso.",
+  "Celular e trigo vêm de fora: dólar alto, loja mais cara. Viagem também.",
+  "O termômetro do Brasil tá em 55: Alerta, sinal amarelo.",
+  "O do mundo, 58, também.",
+  "Amanhã o mercado espera que o banco central americano suba os juros.",
+  "Juro alto lá é promoção: o dinheiro corre pra lá.",
+  "Pode encarecer o dólar, mas é expectativa, não certeza.",
+  "Antes de parcelar, compara o preço à vista.",
+  "Manda pra quem está de olho em celular ou viagem.",
+  "Você sente o dólar no bolso? Comenta SIM ou NÃO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Cara, o preço do seu celular depende do dólar de hoje: R$ 5,72. Subiu 0,54% hoje, e chega no seu bolso. Celular e trigo vêm de fora: dólar alto, loja mais cara. Viagem também. O termômetro do Brasil tá em 55: Alerta, sinal amarelo. O do mundo, 58, também. Amanhã o mercado espera que o banco central americano suba os juros. Juro alto lá é promoção: o dinheiro corre pra lá. Pode encarecer o dólar, mas é expectativa, não certeza. Antes de parcelar, compara o preço à vista. Manda pra quem está de olho em celular ou viagem. Você sente o dólar no bolso? Comenta SIM ou NÃO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 115,
+ "segundos": 46,
+ "na_tela": [
+  {
+   "texto": "Seu celular x dólar R$ 5,72",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Dólar R$ 5,72 (▲0,54%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 3,
+   "texto": "Brasil: 55 · Alerta",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 4,
+   "texto": "Mundo: 58 · Alerta",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 5,
+   "texto": "Juros nos EUA: expectativa, não certeza",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 5,
+ "busca": "dólar hoje",
+ "legenda": "Dólar hoje: fechou a R$ 5,72, alta de 0,54% (Yahoo Finance). Pelo Banco Central, a PTAX ficou em R$ 5,7726.\n\nCelular, trigo e viagem vêm de fora, então dólar alto costuma pesar na loja. O Termômetro do Brasil fechou em 55 e o do mundo em 58, os dois em Alerta: sinal amarelo, dá pra ficar de olho.\n\nPara amanhã, o mercado espera que o banco central americano suba os juros em 0,25 ponto. Juro maior lá pode atrair dinheiro e encarecer o dólar aqui, mas é expectativa, não certeza.\n\nA bolsa fechou em 167.852 pontos (▼0,60%). A Selic segue em 13,75%, segundo o Banco Central.\n\nVocê sente o dólar no bolso? Comenta SIM ou NÃO.\n\nEu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #dolar",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#dolar"
+ ],
+ "rua": {
+  "gancho": "Cara, o dólar fechou a R$ 5,72 e seu celular sente.",
+  "topicos": [
+   "Dólar fechou a R$ 5,72, alta de 0,54% hoje, segundo o Yahoo Finance.",
+   "Termômetro do Brasil em 55, Alerta; o do mundo, 58, também Alerta.",
+   "Mercado espera que o banco central americano suba os juros amanhã, 0,25 ponto.",
+   "Expectativa não é certeza: compara o preço à vista antes de parcelar celular."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "É um fechamento com contexto (dólar, termômetro e juros lá fora) que pede explicação calma, não notícia de última hora.",
+ "tipo": "fechamento",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 9,
+  "notas": {
+   "persona": 2,
+   "arquetipo": 2,
+   "temperamentos": 2,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": true,
+  "sugestoes": [
+   "Antes do bordão final, falta a apresentação e o aviso da casa (só está na legenda): inclua \"Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\" e feche com \"Sem alarde. Eu sou só o termômetro!\".",
+   "Em \"Juro alto lá é promoção: o dinheiro corre pra lá\", o \"lá\" fica solto depois de \"banco central americano\". Troque por \"Juro alto nos Estados Unidos é promoção: o dinheiro corre pra lá\", para quem ouve uma vez só entender.",
+   "Em \"Antes de parcelar, compara o preço à vista\", ligue o passo ao celular, que é o gancho: \"Vai trocar de celular? Antes de parcelar, compara o preço à vista\". Assim o conselho fecha o que a abertura prometeu."
+  ],
+  "veredito": "A peça fala com quem sente o dólar no bolso, passa no Teste do CLT, traz a comparação, a incerteza dita e um passo simples; falta a apresentação e o aviso do Heitor antes do bordão final, e o \\\"lá\\\" do juro americano precisa ser mais claro."
+ },
+ "viral": {
+  "nota": 7,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 2,
+   "retencao": 1,
+   "envio": 1,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: 'Cara, o preço do seu celular depende do dólar de hoje: R$ 5,72.' já entrega a resposta e não deixa nada em aberto. Reescrita: 'Cara, o dólar fechou a R$ 5,72. E amanhã tem uma decisão lá fora que pode mexer no preço do seu celular.' A lacuna é específica (celular, amanhã) e o corpo paga com o juro americano.",
+   "Virada: 'Amanhã o mercado espera que o banco central americano suba os juros.' entra seca, sem retomada no meio. Reescrita: 'E aí vem a parte que pouca gente viu: amanhã o banco central americano deve subir os juros.' Isso segura quem ia sair.",
+   "Teste do CLT: 'Subiu 0,54% hoje' e 'Brasil em 55, mundo 58' põem número demais em sequência. Reescrita: 'Subiu pouco mais de meio por cento. E os termômetros, do Brasil e do mundo, estão em alerta: sinal amarelo.' Os números exatos (0,54%, 55 e 58) ficam no cartão da tela."
+  ],
+  "veredito": "Roteiro limpo, com envio concreto e comentário fácil (SIM ou NÃO), mas o gancho já entrega a resposta, falta uma virada no meio e há número demais para o CLT; assim informa, mas não prende nem circula."
+ },
+ "apoios": [
+  {
+   "fala": 2,
+   "visual": "Slow dolly-in along a bright shopping mall electronics store window displaying rows of generic unbranded smartphones, then the camera glides past to shelves of flour sacks and wheat sheaves in a market stall, warm lighting, shallow depth of field, no people in focus, no text or logos",
+   "texto_da_fala": "Celular e trigo vêm de fora: dólar alto, loja mais cara. Viagem também.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow dolly-in along a bright shopping mall electronics store window displaying rows of generic unbranded smartphones, then the camera glides past to shelves of flour sacks and wheat sheaves in a market stall, warm lighting, shallow depth of field, no people in focus, no text or logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "Overhead camera slowly tilting down on a stack of generic green banknotes and coins sliding and flowing across a polished desk toward a glowing skyscraper district in the distance, soft golden light, cinematic motion, no faces, no text, no numbers, no logos",
+   "texto_da_fala": "Juro alto lá é promoção: o dinheiro corre pra lá.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Overhead camera slowly tilting down on a stack of generic green banknotes and coins sliding and flowing across a polished desk toward a glowing skyscraper district in the distance, soft golden light, cinematic motion, no faces, no text, no numbers, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 8,
+   "visual": "Close-up tracking shot over a store checkout counter: a generic unbranded smartphone box next to a card payment machine and a small pile of cash, camera slowly pushing in and racking focus from the card machine to the cash, neutral warm lighting, only hands blurred in background, no text, no numbers, no logos",
+   "texto_da_fala": "Antes de parcelar, compara o preço à vista.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Close-up tracking shot over a store checkout counter: a generic unbranded smartphone box next to a card payment machine and a small pile of cash, camera slowly pushing in and racking focus from the card machine to the cash, neutral warm lighting, only hands blurred in background, no text, no numbers, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Cara, o preço do seu celular depende do dólar de hoje: R$ 5,72.\n\nSubiu 0,54% hoje, e chega no seu bolso.\n\nCelular e trigo vêm de fora: dólar alto, loja mais cara. Viagem também.\n\nO termômetro do Brasil tá em 55: Alerta, sinal amarelo.\n\nO do mundo, 58, também.\n\nAmanhã o mercado espera que o banco central americano suba os juros.\n\nJuro alto lá é promoção: o dinheiro corre pra lá.\n\nPode encarecer o dólar, mas é expectativa, não certeza.\n\nAntes de parcelar, compara o preço à vista.\n\nManda pra quem está de olho em celular ou viagem.\n\nVocê sente o dólar no bolso? Comenta SIM ou NÃO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-08",
+ "gerado_em": "2026-12-08T18:31:22.618351-03:00",
+ "enviado_whatsapp": "2026-12-08T18:32:23.197553-03:00"
+}
