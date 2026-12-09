@@ -1,0 +1,196 @@
+{
+ "gancho": {
+  "formula": "Número + porquê",
+  "texto": "O dólar abriu a R$ 5,69 hoje, mas o mundo amanheceu dividido.",
+  "na_tela": "Dólar R$ 5,69, mundo dividido",
+  "nota": {
+   "especifico": 2,
+   "tensao": 1,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Número + porquê",
+   "texto": "O dólar abriu a R$ 5,69 hoje, mas o mundo amanheceu dividido.",
+   "na_tela": "Dólar R$ 5,69, mundo dividido",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Cena no meio",
+   "texto": "Passou das dez, e o dólar já abriu em queda de 0,36%.",
+   "na_tela": "Dólar já abriu em queda",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 0,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Já descobriram, você ainda não",
+   "texto": "Ásia e Europa já mostraram o clima do dia. Você ainda não viu.",
+   "na_tela": "O clima do dia",
+   "nota": {
+    "especifico": 1,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  }
+ ],
+ "linhas": [
+  "O dólar abriu a R$ 5,69 hoje, mas o mundo amanheceu dividido.",
+  "Na Ásia, o Nikkei caiu 1,10%, mas a Europa está no azul.",
+  "Em Nova York, os futuros do S&P 500 caem 0,23%.",
+  "Futuro é o aperitivo: mostra o clima antes de a bolsa abrir.",
+  "Agora o Brasil: o Ibovespa abriu em 167.861 pontos, quase parado.",
+  "E o dólar abriu a R$ 5,69, em queda de 0,36%.",
+  "Sinal amarelo no termômetro de ontem: Brasil em 55, Mundo em 58.",
+  "Passo calmo hoje: acompanhe o dólar e Nova York, sem decidir no susto.",
+  "O dólar a R$ 5,69: alívio ou só pausa? Comenta aí.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "O dólar abriu a R$ 5,69 hoje, mas o mundo amanheceu dividido. Na Ásia, o Nikkei caiu 1,10%, mas a Europa está no azul. Em Nova York, os futuros do S&P 500 caem 0,23%. Futuro é o aperitivo: mostra o clima antes de a bolsa abrir. Agora o Brasil: o Ibovespa abriu em 167.861 pontos, quase parado. E o dólar abriu a R$ 5,69, em queda de 0,36%. Sinal amarelo no termômetro de ontem: Brasil em 55, Mundo em 58. Passo calmo hoje: acompanhe o dólar e Nova York, sem decidir no susto. O dólar a R$ 5,69: alívio ou só pausa? Comenta aí. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 112,
+ "segundos": 45,
+ "na_tela": [
+  {
+   "texto": "Dólar R$ 5,69, mundo dividido",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Nikkei ▼1,10%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "S&P 500 (futuros) ▼0,23%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 4,
+   "texto": "Ibovespa 167.861 pontos",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 5,
+   "texto": "Dólar R$ 5,69 ▼0,36%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 6,
+   "texto": "Brasil 55 · Mundo 58 (Alerta)",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 4,
+ "busca": "dólar hoje",
+ "legenda": "Dólar hoje: abriu a R$ 5,69, em queda de 0,36%, segundo o Yahoo Finance.\n\nLá fora, o dia amanheceu dividido: o Nikkei, do Japão, fechou em queda de 1,10%, a Europa está no azul e os futuros de Nova York apontam queda.\n\nNo Brasil, o Ibovespa abriu em 167.861 pontos. No último fechamento (08/12), o Termômetro de Crise marcou Brasil em 55 e Mundo em 58, os dois em Alerta.\n\nO passo calmo: acompanhar o dólar e Nova York ao longo do dia, sem decidir no susto.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #dolar",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#dolar"
+ ],
+ "rua": {
+  "gancho": "Cara, o dólar abriu a R$ 5,69 e o mundo tá dividido.",
+  "topicos": [
+   "Nikkei fechou em queda de 1,10%, mas a Europa está no azul.",
+   "Futuros do S&P 500 em Nova York caem 0,23%, segundo o Yahoo Finance.",
+   "Ibovespa abriu em 167.861 pontos; dólar a R$ 5,69, queda de 0,36%.",
+   "Termômetro de ontem: Brasil em 55, Mundo em 58. Acompanhe sem decidir no susto."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "Abertura da manhã explica vários números e pede contexto, não é notícia quente isolada, então combina com bancada.",
+ "tipo": "abertura",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 5,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 1,
+   "temperamentos": 1,
+   "gatilhos": 1,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase \"Em Nova York, os futuros do S&P 500 caem 0,23%\": a fala tem sigla, termo de mercado e número quebrado, e só depois vem a tradução. Reescreva com o efeito no bolso: \"Em Nova York, a bolsa ainda nem abriu, mas os sinais apontam queda leve\". O número exato fica no cartão da tela.",
+   "Frase \"O dólar abriu a R$ 5,69 hoje, mas o mundo amanheceu dividido\": o gancho é uma manchete lida e não diz o que muda para o bolso. Abra com a reação do Heitor e a pergunta de bolso, por exemplo \"Cara, o dólar abriu a R$ 5,69. Isso pesa na sua conta, se você compra coisa de fora ou vai viajar?\". O dólar está no gancho, na 6ª linha e no fecho, então corte a repetição. Faltam também uma comparação viva (feira, cartão, conta de luz) e um bordão de virada como \"Olha só\".",
+   "Frase \"Sinal amarelo no termômetro de ontem: Brasil em 55, Mundo em 58\": são dois números numa fala só, e não diz o que o sinal amarelo significa na prática. Fique com uma ideia por fala, por exemplo \"Ontem o termômetro do Brasil ficou em 55, sinal amarelo: atenção, mas sem pânico\". Já o \"Passo calmo\" está bom, mas fica genérico: diga o que acompanhar e por quê, sem sugerir decisão de compra ou venda. Falta ainda a assinatura \"Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\" antes do bordão final."
+  ],
+  "veredito": "A peça tem os fatos organizados, o passo calmo, o gatilho de comentário e o bordão final, mas soa como boletim de mercado: tem jargão sem tradução (futuros, S&P 500, Nikkei, Ibovespa), números demais por fala e quase nada que responda \\\"isso mexe no meu bolso?\\\"."
+ },
+ "viral": {
+  "nota": 4,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 0,
+   "conversa": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"O dólar abriu a R$ 5,69 hoje, mas o mundo amanheceu dividido.\" tem o número, mas não diz o que muda no bolso de quem assiste, e \"mundo dividido\" é vago. Reescrita, usando o mesmo número e a mesma lacuna: \"Cara, o dólar abriu a R$ 5,69, em queda. E o mundo lá fora não concorda: o Japão caiu e a Europa subiu. Fica aqui que eu te mostro o que olhar hoje.\" O número e a lacuna ficam na primeira frase, e o vídeo promete só o que entrega.",
+   "Retenção e Teste do CLT: \"Em Nova York, os futuros do S&P 500 caem 0,23%.\" e \"Nikkei caiu 1,10%\" são nome de índice mais número decimal em sequência, difícil de entender de primeira. Reescrita: \"Japão abriu o dia no vermelho. A Europa, no azul. E Nova York, antes de abrir, aponta uma queda pequena.\" Os números exatos ficam no cartão da tela. Para virar no meio, antes do Brasil: \"E aqui vem a parte que muda o seu dia: o Brasil abriu quase parado.\"",
+   "Envio e conversa: falta motivo concreto para mandar. Troque o passo calmo por um pedido com situação: \"Tem alguém aí que vai comprar dólar ou viajar essa semana? Manda pra ele ver onde o dólar abriu hoje.\" Para o fecho, uma pergunta de duas saídas: \"O dólar a R$ 5,69: alívio ou só pausa? Comenta 1 pra alívio, 2 pra pausa.\" Solte um gatilho curto no meio também, para ajudar nos comentários."
+  ],
+  "veredito": "Roteiro limpo e claro, com número na primeira frase e fecho com pergunta de duas saídas, mas é um boletim informativo: o gancho não diz o que muda no bolso, tem número demais e não há motivo concreto para mandar para alguém."
+ },
+ "apoios": [
+  {
+   "fala": 2,
+   "visual": "Slow aerial push-in over the Lower Manhattan financial district skyline at early dawn, cool blue light, empty streets with a few yellow taxis, soft mist between the towers. No people in focus, no signs, no readable text, no logos, no flags",
+   "texto_da_fala": "Em Nova York, os futuros do S&P 500 caem 0,23%.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow aerial push-in over the Lower Manhattan financial district skyline at early dawn, cool blue light, empty streets with a few yellow taxis, soft mist between the towers. No people in focus, no signs, no readable text, no logos, no flags. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 4,
+   "visual": "Slow drone glide above the São Paulo skyline in the early morning, glass towers catching soft orange light, calm traffic on a wide avenue below, almost still atmosphere. No people in focus, no signs, no readable text, no logos, no flags",
+   "texto_da_fala": "Agora o Brasil: o Ibovespa abriu em 167.861 pontos, quase parado.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow drone glide above the São Paulo skyline in the early morning, glass towers catching soft orange light, calm traffic on a wide avenue below, almost still atmosphere. No people in focus, no signs, no readable text, no logos, no flags. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "Macro close-up of a classic glass thermometer with a plain unmarked scale (no numerals, no digits, no letters), the red liquid slowly rising and settling just inside a glowing yellow warning zone, shallow depth of field, slow dolly-in on a dark neutral background with warm amber backlight. No people, no text, no logos",
+   "texto_da_fala": "Sinal amarelo no termômetro de ontem: Brasil em 55, Mundo em 58.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Macro close-up of a classic glass thermometer with a plain unmarked scale (no numerals, no digits, no letters), the red liquid slowly rising and settling just inside a glowing yellow warning zone, shallow depth of field, slow dolly-in on a dark neutral background with warm amber backlight. No people, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "O dólar abriu a R$ 5,69 hoje, mas o mundo amanheceu dividido.\n\nNa Ásia, o Nikkei caiu 1,10%, mas a Europa está no azul.\n\nEm Nova York, os futuros do S&P 500 caem 0,23%.\n\nFuturo é o aperitivo: mostra o clima antes de a bolsa abrir.\n\nAgora o Brasil: o Ibovespa abriu em 167.861 pontos, quase parado.\n\nE o dólar abriu a R$ 5,69, em queda de 0,36%.\n\nSinal amarelo no termômetro de ontem: Brasil em 55, Mundo em 58.\n\nPasso calmo hoje: acompanhe o dólar e Nova York, sem decidir no susto.\n\nO dólar a R$ 5,69: alívio ou só pausa? Comenta aí.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-09",
+ "gerado_em": "2026-12-09T10:26:36.131938-03:00",
+ "enviado_whatsapp": "2026-12-09T10:27:26.292404-03:00"
+}
