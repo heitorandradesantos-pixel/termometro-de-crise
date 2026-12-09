@@ -54,7 +54,8 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] Retorno garantido acima da renda fixa: o primeiro sinal de alerta
 - [x] Curso de R$ 2 mil para "aprender a investir": o que dá para aprender de graça (Tesouro, B3, Anbima)
 - [x] Recomeçar com R$ 100: reserva antes de qualquer outra coisa
-- [ ] Como falar com um parente que está caindo numa promessa
+- [x] Como falar com um parente que está caindo numa promessa
+- [x] 13º na conta: a época em que a promessa de multiplicar aparece
 
 ## Trilha
 ### 1. Antes de investir
@@ -86,7 +87,7 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] Aporte todo mês x esperar "a hora certa"
 ### 5. Bolsa para iniciante
 - [x] O que é uma ação: você vira sócio de verdade
-- [ ] Por que a ação sobe e desce todo dia
+- [x] Por que a ação sobe e desce todo dia
 - [ ] Dividendo: de onde vem e por que não é dinheiro de graça
 - [ ] P/L: quantos anos de lucro você está pagando
 - [ ] ETF: comprar a bolsa inteira de uma vez
