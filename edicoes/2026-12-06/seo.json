@@ -1,0 +1,40 @@
+{
+  "palavra_chave": "crise econômica mundial",
+  "secundarias": [
+    "risco de crise global",
+    "guerra eua irã economia",
+    "fed juros 9 de dezembro",
+    "copom e fed mesma data",
+    "petróleo brent hoje",
+    "tarifas dos eua sobre o brasil",
+    "estreito de ormuz",
+    "emprego nos eua novembro"
+  ],
+  "perguntas": [
+    "Vai ter crise econômica mundial por causa da guerra entre EUA e Irã?",
+    "O que significa o termômetro global em 58, nível Alerta?",
+    "O que o Fed decide em 9 de dezembro e como isso afeta o dólar e o Brasil?",
+    "Por que o petróleo caiu na semana mesmo com a guerra no Golfo?",
+    "As novas tarifas dos EUA podem atingir o Brasil?"
+  ],
+  "titulo_seo": "Crise econômica mundial: risco global em Alerta, nota 58",
+  "descricao_seo": "Termômetro global em 58 (Alerta): guerra EUA–Irã, petróleo, juros do Fed e tarifas. Veja o que pesa no risco de crise mundial e no Brasil (55).",
+  "links_internos": [
+    "mundo.html",
+    "metodologia.html",
+    "regioes/oriente-medio.html",
+    "paises/eua.html",
+    "paises/brasil.html",
+    "regioes/america-latina.html"
+  ],
+  "evitar": [
+    "Títulos alarmistas ou caça-clique: colapso, quebradeira, o",
+    "Promessa ou previsão de dólar, bolsa ou juros",
+    "Jargão sem tradução: payroll, Seção 301, VIX, Treasury,",
+    "Cravar a faixa de juros do Fed e da Selic sem conferir",
+    "Tratar nota 58 em Alerta como crise já instalada",
+    "Disputar a palavra principal em páginas de região ou país"
+  ],
+  "por_que": "Fed e Copom decidem juros em 9/12, e guerra, petróleo e tarifas juntos levam o leitor a perguntar se haverá crise mundial, o que o termômetro global em 58 responde em linguagem simples.",
+  "modo": "claude (claude-sonnet-5-5)"
+}

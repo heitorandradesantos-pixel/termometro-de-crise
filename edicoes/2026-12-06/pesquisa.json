@@ -1,0 +1,399 @@
+{
+  "eventos": [
+    {
+      "titulo": "Guerra EUA–Irã: ataques no Golfo, mina em Ormuz e caça dos EUA perdido",
+      "regiao": "Oriente Médio",
+      "status": "operação em curso",
+      "data": "2026-12-06",
+      "resumo": "Riad foi alvo pela terceira noite seguida e um caça dos EUA caiu perto do Irã, segundo a Gulf News (5/12). Os houthis reivindicaram ataque à Torre Faisaliah, em Riad, em 6/12, e um jornalista da AFP viu fumaça. O Exército iraniano, citado pela agência ISNA, disse que um petroleiro atingiu uma mina a leste de Ormuz. A i24 relata que os EUA investigam possível fogo amigo na queda do F-16.",
+      "canal_brasil": "Canal possível: risco sobre oferta e rotas de petróleo → preço do Brent → inflação e expectativas → Selic e câmbio. Na semana, o Brent caiu mesmo com os ataques (ver evento de petróleo), então o elo não é automático.",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "veiculo": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926",
+          "data": "2026-12-05",
+          "confiavel": false
+        },
+        {
+          "veiculo": "The New Arab (AFP e agências)",
+          "url": "https://www.newarab.com/news/landmark-riyadh-tower-attacked-hamas-commander-killed-gaza",
+          "data": "2026-12-06",
+          "confiavel": false
+        },
+        {
+          "veiculo": "France 24",
+          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+          "data": "2026-12-06",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Emprego dos EUA cai 6 mil em novembro; mercado segue precificando alta do Fed em 9/12",
+      "regiao": "Global",
+      "status": "fato confirmado",
+      "data": "2026-12-04",
+      "resumo": "O BLS informou queda de 6 mil vagas em novembro, contra expectativa de cerca de 90 mil de alta, e revisão para baixo de 78 mil em set-out. O desemprego recuou a 4,0%. Segundo fontes secundárias, o CME FedWatch indica 92,6% a 95% de chance de alta de 25 pb em 9/12, e a aposta em 50 pb sumiu. O mercado reduziu as altas esperadas para 2027. A faixa atual dos Fed funds, 3,75%–4,00%, vem de fontes secundárias.",
+      "canal_brasil": "Canal possível: juros dos EUA mais altos reduzem o diferencial com a Selic e pressionam câmbio e fluxo de capital; dado fraco de emprego atenua a perspectiva para 2027. O efeito sobre o real não foi medido nas fontes.",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "veiculo": "BigGo Finance (cita BLS e CME FedWatch)",
+          "url": "https://finance.biggo.com/news/b8a5a6f8-00b4-4fa1-a297-40d773cc9b83",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Briefs Finance",
+          "url": "https://www.briefs.co/news/soft-november-payrolls-tilt-fed-odds-toward-a-quarter-point/",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "GazeWire",
+          "url": "https://gazewire.com/economy/macroeconomics/fed-still-expected-to-lift-rates-on-dec-9-despite-november-payrolls-fall",
+          "data": "2026-12-04",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Brent fecha a semana a US$ 91,63, queda de cerca de 4%, com estoques dos EUA em alta",
+      "regiao": "Global",
+      "status": "fato confirmado",
+      "data": "2026-12-04",
+      "resumo": "O Brent fechou a US$ 91,63 em 4/12 e o WTI a US$ 83,15. Brent caiu cerca de 4% na semana, com ressalva de que a troca de contrato afeta a comparação. Os estoques comerciais dos EUA subiram 3,3 milhões de barris, e há expectativa de excesso de oferta global. A queda ocorreu apesar de novos ataques a navios no Golfo. Segundo The National, desde o início da guerra, em fevereiro, o Brent passou de US$ 120.",
+      "canal_brasil": "Canal possível: Brent menor alivia combustíveis e inflação de importadores, o que poderia reduzir a pressão sobre a Selic. A Petrobras e as exportações de petróleo do Brasil recebem em sentido oposto. Não verifiquei o repasse aos preços internos.",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "veiculo": "EnergyNow (preços conferidos com Reuters e WSJ)",
+          "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "The National",
+          "url": "https://thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
+          "data": "2026-12-04",
+          "confiavel": true
+        }
+      ],
+      "fonte_de_primeira_linha": true
+    },
+    {
+      "titulo": "EUA propõem tarifas da Seção 301 sobre 14 economias e mais tarifas sobre o Brasil",
+      "regiao": "Global",
+      "status": "ameaça ou declaração",
+      "data": "2026-11-25",
+      "resumo": "Em 25/11 o USTR propôs tarifas adicionais, ainda não em vigor, sobre 14 economias, incluindo UE e China, por excesso de capacidade industrial. Para o Brasil, propõe elevar tarifas sobre açúcar e acabar com a isenção de certas aeronaves, com 10% sobre aeronaves não motorizadas. O USTR diz que o Brasil abriu processo de retaliação pela Lei de Reciprocidade e pediu painel na OMC. Pedidos para audiência vencem em 7/12 e comentários em 30/12. Em 3/12, importadores abriram ação por cerca de US$ 31 bi em reembolsos de tarifas anteriores.",
+      "canal_brasil": "Exportações: açúcar e aeronaves (Embraer) entram direto na proposta. Canal possível: tarifas e retaliação afetam o comércio, o câmbio e a inflação.",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "veiculo": "Deloitte Tax@hand (resume o USTR)",
+          "url": "https://www.taxathand.com/article/42058/United-States/2026/Trade-corner-4-December-2026",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Reuters (via Yahoo Finance Canada)",
+          "url": "https://ca.finance.yahoo.com/news/commerce-group-head-downplays-threat-105907551.html",
+          "data": "2026-12-01",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds",
+          "data": "2026-12-03",
+          "confiavel": true
+        }
+      ],
+      "fonte_de_primeira_linha": true
+    },
+    {
+      "titulo": "UE, E5, Otan e Ucrânia pedem negociação; Kremlin cobra posição da Europa",
+      "regiao": "Europa e Eurásia",
+      "status": "negociação",
+      "data": "2026-12-05",
+      "resumo": "Em nota de 5/12, UE, E5 (Reino Unido, França, Alemanha, Itália e Polônia), Otan e Ucrânia pediram que Rússia marque data para negociações com enviados de Ucrânia, Rússia, Europa e EUA. Em 6/12 o Kremlin disse que a Europa precisa esclarecer sua posição antes de qualquer mudança de formato, e que Putin decidirá sobre a participação europeia. O Kremlin cita uma transcrição de conversa entre Londres e Paris como motivo para excluir a Europa; a ABC a descreve como falsa. A ABC cita o WSJ: Rubio teria dito a diplomatas da Otan que a Rússia não está séria, mas que os EUA seguem engajados.",
+      "canal_brasil": "Canal possível: um acordo ou o seu fracasso mexe com preços de energia e grãos da região do Mar Negro, com reflexo em inflação de alimentos e adubos. Não há fonte desta semana ligando esses elos ao Brasil.",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "veiculo": "Dawn (reproduz Reuters)",
+          "url": "https://www.dawn.com/news/2049368/kremlin-says-it-wants-europe-to-clarify-its-position-on-ukraine-talks",
+          "data": "2026-12-06",
+          "confiavel": false
+        },
+        {
+          "veiculo": "ABC News (Austrália)",
+          "url": "https://abc.net.au/news/2026-12-05/urgency-to-end-ukraine-war-grows/107463552",
+          "data": "2026-12-05",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "China faz patrulha de prontidão no Mar da China Oriental em reação ao Japão",
+      "regiao": "Ásia e Pacífico",
+      "status": "fato confirmado",
+      "data": "2026-12-02",
+      "resumo": "O Exército de Libertação Popular anunciou em 2/12 que o Comando do Teatro Leste fez patrulha de prontidão de combate no Mar da China Oriental, em resposta a ações japonesas que chamou de ilegais e provocadoras. A AEI e o CFR registram a mesma patrulha. O Japão tem revisão de documentos de segurança prevista até o fim de dezembro, e Trump e Xi devem se encontrar no G20 em Miami em meados do mês, segundo a imprensa. A análise sobre Taiwan e o Japão é interpretação, não fato.",
+      "canal_brasil": "Canal possível: a China é grande compradora de soja, minério e petróleo do Brasil; piora no comércio ou na atividade chinesa afetaria exportações e câmbio. Esta semana não há fonte ligando a patrulha a esses fluxos.",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "veiculo": "AEI (China & Taiwan Update)",
+          "url": "https://www.aei.org/commentary/china-taiwan-update-december-4-2026/",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "CFR Global Conflict Tracker",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-over-taiwan",
+          "data": "2026-12-02",
+          "confiavel": true
+        }
+      ],
+      "fonte_de_primeira_linha": true
+    },
+    {
+      "titulo": "Israel mata chefe do braço militar do Hamas em Gaza; Hamas confirma",
+      "regiao": "Oriente Médio",
+      "status": "fato confirmado",
+      "data": "2026-12-06",
+      "resumo": "Netanyahu e o ministro da Defesa, Israel Katz, disseram que o Exército matou Nafez Sbeih em ataque noturno em Gaza. Um porta-voz do Hamas confirmou a morte e disse que três comandantes também morreram. Israel faz ataques quase diários em Gaza desde o cessar-fogo mediado pelos EUA em outubro de 2025. Em Israel, Gadi Eisenkot tem prazo no domingo à noite para anunciar se formou governo ou pedir mais duas semanas.",
+      "canal_brasil": "Canal indireto e fraco: afeta o prêmio de risco regional e as chances de um acordo em Gaza, com possível reflexo em petróleo e apetite global a risco. Não há elo direto documentado com o Brasil.",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "veiculo": "Arab News",
+          "url": "https://arabnews.com/middle-east/netanyahu-katz-announce-strike-on-senior-hamas-commander-in-gaza-3015408",
+          "data": "2026-12-06",
+          "confiavel": false
+        },
+        {
+          "veiculo": "France 24",
+          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+          "data": "2026-12-06",
+          "confiavel": false
+        },
+        {
+          "veiculo": "The New Arab",
+          "url": "https://www.newarab.com/news/riyadh-tower-attacked-hamas-commander-killed-gaza",
+          "data": "2026-12-06",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "VIX sobe na sexta (4/12); Treasury de 10 anos fica perto de 5%",
+      "regiao": "Global",
+      "status": "fato confirmado",
+      "data": "2026-12-04",
+      "resumo": "O VIX fechou em 18,46 em 3/12 (FRED) e subiu em 4/12 para algo entre 21,08 e 21,67, segundo duas fontes de mercado. O pico de novembro foi 35,89 no fechamento de 20/11. O Treasury de 10 anos fechou a semana perto de 5,0%, entre 5,006% e 5,022% conforme a fonte. Não achei notícia que explique a alta do VIX em 4/12.",
+      "canal_brasil": "Canal possível: VIX e juros longos dos EUA mais altos reduzem o apetite por emergentes e pressionam câmbio e prêmio de risco. É um canal geral, sem fonte específica desta semana para o Brasil.",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "veiculo": "FRED (Fed de St. Louis)",
+          "url": "https://fred.stlouisfed.org/series/VIXCLS",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Investing.com",
+          "url": "https://www.investing.com/indices/volatility-s-p-500-historical-data",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "JournalArta",
+          "url": "https://journalarta.com/en/2026/12/06/stocks-to-watch-this-week-broadcom-and-costco-as-fed-meets/",
+          "data": "2026-12-06",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Rebeldes ligados a Kabila avançam no Kivu do Sul rumo a Uvira; milhares fogem ao Burundi",
+      "regiao": "África",
+      "status": "operação em curso",
+      "data": "2026-11-30",
+      "resumo": "Segundo o resumo do Africa Center (com reportagem da BBC), rebeldes da FRN, sob comando do ex-presidente Joseph Kabila, tomaram duas cidades a caminho de Uvira. Milhares cruzaram a fronteira rumo ao Burundi. É o maior avanço desde que Kabila assumiu a FRN, em outubro. Kabila apresentou objetivos militares em coletiva em 1/12, segundo o Critical Threats. RDC e Uganda tentam reduzir tensão após falas do chefe militar ugandense sobre o leste do Congo.",
+      "canal_brasil": "Canal indireto e limitado: instabilidade na região dos Grandes Lagos pode afetar minerais críticos e ajuda humanitária. Não há elo direto documentado com o Brasil.",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "veiculo": "Africa Center for Strategic Studies (cita BBC)",
+          "url": "https://africacenter.org/daily-media-review/africa-media-review-for-december-1-2026/",
+          "data": "2026-12-01",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Critical Threats (Africa File)",
+          "url": "https://www.criticalthreats.org/analysis/ukraine-russia-libya-frn-drc-burundi-rwanda-ethiopia-eritrea-tplf-sudan-uae-rsf-saf",
+          "data": "2026-12-03",
+          "confiavel": false
+        },
+        {
+          "veiculo": "allAfrica",
+          "url": "https://allafrica.com/stories/202612040128.html",
+          "data": "2026-12-04",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "EAU deixam o Quad sobre o Sudão; ONU alerta para 19 milhões em insegurança alimentar",
+      "regiao": "África",
+      "status": "fato confirmado",
+      "data": "2026-12-02",
+      "resumo": "Os Emirados Árabes deixaram em 2/12 o processo de paz do Quad liderado pelos EUA para o Sudão, segundo o Critical Threats. A allAfrica registra a saída. Em 4/12 a ONU disse que mais de 19 milhões de pessoas enfrentam insegurança alimentar aguda, com déficit de US$ 2,8 bi nos planos de ajuda. Em 1/12 a ONU disse que combates no Nilo Azul deslocaram mais de 257 mil pessoas.",
+      "canal_brasil": "Canal indireto e limitado: crise de alimentos e combustíveis na África Oriental afeta demanda por alimentos e preços globais. Não há elo direto com o Brasil nas fontes.",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "veiculo": "Critical Threats (Africa File)",
+          "url": "https://www.criticalthreats.org/analysis/ukraine-russia-libya-frn-drc-burundi-rwanda-ethiopia-eritrea-tplf-sudan-uae-rsf-saf",
+          "data": "2026-12-03",
+          "confiavel": false
+        },
+        {
+          "veiculo": "allAfrica",
+          "url": "https://allafrica.com/stories/202612040128.html",
+          "data": "2026-12-04",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Africa Center for Strategic Studies",
+          "url": "https://africacenter.org/daily-media-review/africa-media-review-for-december-1-2026/",
+          "data": "2026-12-01",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Brasil e Venezuela firmam declaração para negociar dívida de cerca de US$ 1,13 bi",
+      "regiao": "Américas",
+      "status": "negociação",
+      "data": "2026-11-30",
+      "resumo": "Os chanceleres Mauro Vieira e Oliver Blanco assinaram em Brasília declaração para negociar a dívida venezuelana com o BNDES, de cerca de US$ 1,13 bi segundo cifras oficiais venezuelanas. A declaração não fixa prazo nem forma de pagamento, e liga o tema a cooperação em petróleo, gás, energia e infraestrutura. A dívida está com o Tesouro brasileiro, e o comércio bilateral subiu mais de 30% em jan-out, segundo o Itamaraty. Em 4/12 Edmundo González voltou do exílio à Venezuela, segundo a Al Jazeera.",
+      "canal_brasil": "Fiscal e exportações: crédito do Tesouro a recuperar; a pendência bloqueia novo crédito público à exportação; possível abertura para Petrobras e empresas brasileiras.",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "veiculo": "Rio Times",
+          "url": "https://www.riotimesonline.com/brazil-venezuela-agree-to-debt-talks",
+          "data": "2026-12-01",
+          "confiavel": false
+        },
+        {
+          "veiculo": "IntelliNews (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/energy/articles/brazil-ties-venezuelas-1bn-debt-140624787.html",
+          "data": "2026-12-02",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Al Jazeera",
+          "url": "https://www.aljazeera.com/latin-america/",
+          "data": "2026-12-04",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Ucrânia atinge navios russos na Líbia, rota de suprimento da Rússia ao Sahel",
+      "regiao": "África",
+      "status": "fato confirmado",
+      "data": "2026-12-03",
+      "resumo": "A CNN (5/12) relata que uma rota vital de suprimentos russa para a África sofreu ataque da Ucrânia. A Rússia depende de portos e pistas da Líbia para abastecer o Africa Corps no Mali, Burkina Faso e Níger. A CNN cita ataques ucranianos a navios russos, mas não achei detalhes de data e local em outra fonte. O Critical Threats (3/12) traz o tema no título do seu boletim. A data é aproximada.",
+      "canal_brasil": "Canal indireto e fraco: amplia o teatro do conflito russo-ucraniano e o risco logístico no Mediterrâneo. Sem elo direto documentado com o Brasil.",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "veiculo": "CNN (via KTVZ)",
+          "url": "https://ktvz.com/news/national-world/cnn-world/2026/12/05/ukraine-finds-a-weak-spot-in-russias-military-presence-in-africa/",
+          "data": "2026-12-05",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Critical Threats (Africa File)",
+          "url": "https://www.criticalthreats.org/analysis/ukraine-russia-libya-frn-drc-burundi-rwanda-ethiopia-eritrea-tplf-sudan-uae-rsf-saf",
+          "data": "2026-12-03",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    }
+  ],
+  "agenda": [
+    {
+      "data": "2026-12-06",
+      "evento": "Prazo de Gadi Eisenkot para anunciar se formou governo em Israel ou pedir mais duas semanas",
+      "por_que_importa": "Define se Netanyahu segue no cargo; afeta a condução da guerra em Gaza e a postura de Israel diante do Irã.",
+      "url": "https://www.newarab.com/news/landmark-riyadh-tower-attacked-hamas-commander-killed-gaza"
+    },
+    {
+      "data": "2026-12-07",
+      "evento": "Prazo para pedir audiência no USTR sobre a proposta de tarifas da Seção 301 contra o Brasil (docket USTR-2026-0628); comentários até 30/12",
+      "por_que_importa": "Etapa formal que define se as tarifas sobre açúcar e aeronaves brasileiras avançam.",
+      "url": "https://www.taxathand.com/article/42058/United-States/2026/Trade-corner-4-December-2026"
+    },
+    {
+      "data": "2026-12-09",
+      "evento": "Decisão do Fed (reunião 8–9/12, decisão às 14h ET), com projeções; Banco do Canadá decide no mesmo dia",
+      "por_que_importa": "O mercado precifica alta de 25 pb, para 4,00%–4,25%; o tom sobre 2027 pesa em câmbio e juros longos.",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "data": "2026-12-09",
+      "evento": "Copom decide a Selic após as 18h30 (reunião 8–9/12); ata em 15/12",
+      "por_que_importa": "A Selic está em 13,75% desde 4/11; o Itaú espera manutenção unânime. A mediana do Focus diverge entre fontes (13,75% e 13,50%).",
+      "url": "https://www.bcb.gov.br"
+    },
+    {
+      "data": "2026-12-10",
+      "evento": "Decisão do Banco Nacional da Suíça (SNB)",
+      "por_que_importa": "Mais um sinal do aperto global de juros, ao lado de Fed, BCE e BoE.",
+      "url": "https://www.snb.ch"
+    },
+    {
+      "data": "2026-12-11",
+      "evento": "IBGE divulga o IPCA de novembro",
+      "por_que_importa": "Dado de inflação logo após o Copom, para a leitura de 2027. Data vem de fonte secundária; confirmar no IBGE.",
+      "url": "https://www.ibge.gov.br"
+    },
+    {
+      "data": "2026-12-15",
+      "evento": "Cúpula do G20 em Miami, em meados de dezembro (data exata não confirmada); possível encontro Trump–Xi",
+      "por_que_importa": "Pode afetar o rumo das tarifas EUA–China e das tensões China–Japão. Data exata ainda a confirmar.",
+      "url": "https://www.reuters.com/world/"
+    },
+    {
+      "data": "2026-12-17",
+      "evento": "BCE (14h15 CET, com projeções) e Banco da Inglaterra decidem juros; BoJ encerra reunião em 18/12",
+      "por_que_importa": "Economistas esperam alta do BCE para 2,75% (pesquisa Reuters de 12/11); fora da janela de 7 dias, mas é o próximo grande teste do euro.",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    }
+  ],
+  "observacoes": "Cobertura e limites: a rodada teve 13 buscas. Não cobri Índia, Coreias, Sudeste Asiático, gás e energia na Europa, Sahel em detalhe, eleições latino-americanas, câmbio e IPCA do Brasil nem a decisão do BoJ.\n\nDivergências:\n- Brent: US$ 91,39 (HDFC Sky), US$ 91,63 (EnergyNow, conferido com Reuters e WSJ) e abaixo de US$ 92 (Bloomberg). Usei US$ 91,63. A queda de cerca de 4% tem a ressalva da troca de contrato.\n- VIX em 4/12: 21,08 (Investing.com) contra 21,67 (JournalArta). FRED traz 18,46 em 3/12.\n- Treasury de 10 anos: entre 5,006% e 5,092%, conforme fonte e horário.\n- Ouro: de US$ 3.652 a US$ 3.783 entre fontes. Não registrei nível nem variação semanal.\n- Fed: a faixa de 3,75%–4,00% e a probabilidade de 92,6% a 95% de alta vêm de fontes secundárias (CME FedWatch via agregadores). Confirmar no federalreserve.gov e no CME.\n- Copom: Focus de 23/11 aponta 13,75% (valorfinal) e 13,50% (Rankia). Um site cita 7–8/12 como data da reunião; as demais fontes dizem 8–9/12.\n- Seção 301 contra o Brasil: entrada em vigor em 22/7 (Deloitte) contra 24/7 (Drip Capital).\n- Ucrânia: o Kremlin trata a transcrição como real e a ABC a descreve como falsa; não verifiquei a origem. A fala de Rubio é do WSJ, via ABC.\n- Hamas: o nome do comandante aparece como Sbeih, Sabih e Sabah.\n- Sinais do Termômetro: Juros longos está como None; os dados de 10 anos acima são secundários e não preenchem o componente. Energia no percentil 13 e Porto seguro no 92 não têm notícia que os explique; não achei a série de referência. O VIX no percentil 78 é compatível com a alta de 4/12, mas a causa não está estabelecida.\n- Não registrei: o boletim do Critical Threats cita guerra de fronteira Etiópia–Eritreia, que não confirmei. O texto da Modern Diplomacy sobre Japão e Taiwan é opinião, com probabilidades de cenários. Resultados de busca com data antiga sobre negociações na Ucrânia foram descartados.\n- Links da agenda: apontam para domínios oficiais que não abri; datas e horários vêm de fontes secundárias. O link do G20 é genérico.",
+  "descartados": [],
+  "modo": "claude (claude-sonnet-5-5)"
+}
