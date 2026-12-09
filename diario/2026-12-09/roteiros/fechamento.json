@@ -1,0 +1,191 @@
+{
+ "gancho": {
+  "formula": "Número + porquê",
+  "texto": "O dólar caiu 0,70% hoje, num dia de decisão nos Estados Unidos.",
+  "na_tela": "Dólar caiu 0,70% hoje",
+  "nota": {
+   "especifico": 2,
+   "tensao": 1,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Número + porquê",
+   "texto": "O dólar caiu 0,70% hoje, num dia de decisão nos Estados Unidos.",
+   "na_tela": "Dólar caiu 0,70% hoje",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Não foi o que você pensa",
+   "texto": "A bolsa subiu 0,16% hoje, mas ainda está 19,6% abaixo do recorde.",
+   "na_tela": "Bolsa ainda 19,6% abaixo",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Cena no meio",
+   "texto": "Brasil em 56, mundo em 57: o termômetro fechou no amarelo hoje.",
+   "na_tela": "Termômetro fechou no amarelo",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 0,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "O dólar caiu 0,70% hoje, num dia de decisão nos Estados Unidos.",
+  "Cara, o dólar fechou a R$ 5,68. Ficou mais barato hoje.",
+  "Hoje o Fed, banco central dos EUA, decidiu os juros.",
+  "Juro lá fora costuma mexer no dólar aqui dentro.",
+  "Agora olha só: a bolsa subiu, mas ainda está 19,6% abaixo do recorde.",
+  "Pensa no salário: aumento pequeno depois de corte grande ajuda, mas não zera.",
+  "Termômetro do Brasil: 56. Do mundo: 57. Sinal amarelo nos dois.",
+  "Passo simples: não mude nada no seu dinheiro por susto de um dia só.",
+  "Dólar mais barato: alívio ou só respiro? Comenta aí.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "O dólar caiu 0,70% hoje, num dia de decisão nos Estados Unidos. Cara, o dólar fechou a R$ 5,68. Ficou mais barato hoje. Hoje o Fed, banco central dos EUA, decidiu os juros. Juro lá fora costuma mexer no dólar aqui dentro. Agora olha só: a bolsa subiu, mas ainda está 19,6% abaixo do recorde. Pensa no salário: aumento pequeno depois de corte grande ajuda, mas não zera. Termômetro do Brasil: 56. Do mundo: 57. Sinal amarelo nos dois. Passo simples: não mude nada no seu dinheiro por susto de um dia só. Dólar mais barato: alívio ou só respiro? Comenta aí. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 109,
+ "segundos": 44,
+ "na_tela": [
+  {
+   "texto": "Dólar caiu 0,70% hoje",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Dólar: R$ 5,68 (▼0,70%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "Fed decidiu os juros dos EUA em 9/12",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 4,
+   "texto": "Ibovespa: 19,6% abaixo do recorde",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 6,
+   "texto": "Brasil 56 · Mundo 57 (Alerta)",
+   "fonte": "Termômetro de Crise"
+  }
+ ],
+ "retomada": 4,
+ "busca": "dólar hoje",
+ "legenda": "Dólar hoje: fechou a R$ 5,68, queda de 0,70%, num dia em que o Fed, banco central dos EUA, decidiu os juros.\n\nA bolsa subiu 0,16% e fechou em 167.989 pontos, mas segue 19,6% abaixo do recorde de 09/10.\n\nNo Termômetro de Crise, o Brasil marcou 56 e o mundo 57, os dois em Alerta. É sinal amarelo, sem alarde.\n\nUm dia de alta ou de queda não muda a sua vida. Olhar o quadro todo ajuda a não decidir no susto.\n\nEu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #dolar",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#dolar"
+ ],
+ "rua": {
+  "gancho": "Cara, o dólar fechou a R$ 5,68 e caiu 0,70% hoje.",
+  "topicos": [
+   "Dólar fechou a R$ 5,68, queda de 0,70%, segundo o Yahoo Finance.",
+   "O Fed, banco central dos EUA, decidiu os juros hoje.",
+   "Bolsa subiu um pouco, mas segue 19,6% abaixo do recorde, segundo o Termômetro.",
+   "Termômetro: Brasil em 56, mundo em 57. Não decida nada no susto."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "É um fechamento com vários números e contexto, que pede explicação calma, não notícia de última hora.",
+ "tipo": "fechamento",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 6,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 1,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Na fala \"Pensa no salário: aumento pequeno depois de corte grande ajuda, mas não zera\": a comparação é confusa e não liga o dólar ao bolso. Troque por algo do dia a dia, como \"dólar mais barato alivia quem viaja ou compra importado, mas um dia só não muda a etiqueta\". Isso responde \"mexe no meu bolso?\" sem inventar número.",
+   "Na fala \"Termômetro do Brasil: 56. Do mundo: 57. Sinal amarelo nos dois.\" há dois números numa fala só, e a abertura junta 0,70% com R$ 5,68. Deixe os números exatos no cartão da tela. Na fala, diga \"uns R$ 5,70\" e \"Brasil e mundo em sinal amarelo\", com uma ideia por fala.",
+   "Antes do bordão final, falta a fala \"Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\", que hoje só aparece na legenda. Abra também com uma reação mais solta e uma curiosidade que o vídeo pague, no lugar de \"Olha só\" de teleprompter. Exemplo: \"Cara, o dólar ficou mais barato hoje. Mas será que isso muda algo pra você?\""
+  ],
+  "veredito": "A peça acerta o tom calmo, o bordão e o passo simples (não decidir no susto), mas deixa de dizer o que o dólar mais barato muda no bolso, usa uma comparação confusa, junta números demais por fala e esquece o aviso do Heitor no fim."
+ },
+ "viral": {
+  "nota": 4,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 0,
+   "conversa": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"O dólar caiu 0,70% hoje, num dia de decisão nos Estados Unidos.\" soa como manchete e não abre lacuna do bolso. Reescrita: \"Cara, o dólar fechou a R$ 5,68. Ficou mais barato hoje, no dia em que o banco central dos EUA decidiu o juro. E isso chega no seu bolso.\" (o número vem primeiro, falado e na tela).",
+   "Retenção: \"Pensa no salário: aumento pequeno depois de corte grande ajuda, mas não zera.\" é abstrata e não se liga ao dólar nem à bolsa, e é onde o CLT se perde. Troque por uma virada direta: \"E aí vem a parte que pouca gente viu: a bolsa subiu, mas ainda está 19,6% abaixo do recorde. Subiu hoje, mas não recuperou a queda.\"",
+   "Envio: o vídeo não pede para mandar a ninguém. Antes do bordão, acrescente: \"Manda pra quem vive de olho no dólar.\" E feche a pergunta ligada ao gancho: \"Um dia só não responde. Alívio ou só respiro? Comenta aí.\""
+  ],
+  "veredito": "Roteiro limpo e curto, com bom fecho de duas saídas, mas o gancho é manchete sem lacuna, a analogia do salário confunde e não há motivo concreto para mandar a alguém, então prende pouco e não circula."
+ },
+ "apoios": [
+  {
+   "fala": 1,
+   "visual": "Close-up macro shot of a stack of generic unmarked green banknotes on a wooden desk, a slow lateral dolly slide across the stack with shallow depth of field, warm window light, no readable numbers, no text, no portraits, cinematic realistic style",
+   "texto_da_fala": "Cara, o dólar fechou a R$ 5,68. Ficou mais barato hoje.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Close-up macro shot of a stack of generic unmarked green banknotes on a wooden desk, a slow lateral dolly slide across the stack with shallow depth of field, warm window light, no readable numbers, no text, no portraits, cinematic realistic style. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 2,
+   "visual": "Slow dolly-in toward the imposing neoclassical facade of a central bank building with tall stone columns, at golden hour, with flags-free rooftop and no readable signage; soft clouds drift behind it, subtle push-in camera movement, cinematic realistic style",
+   "texto_da_fala": "Hoje o Fed, banco central dos EUA, decidiu os juros.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow dolly-in toward the imposing neoclassical facade of a central bank building with tall stone columns, at golden hour, with flags-free rooftop and no readable signage; soft clouds drift behind it, subtle push-in camera movement, cinematic realistic style. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 4,
+   "visual": "Slow upward tilt along a glass skyscraper financial district at dusk, with blurred glowing office windows and abstract unlabeled green and red light reflections on the glass; no text, no people in focus, cinematic realistic style",
+   "texto_da_fala": "Agora olha só: a bolsa subiu, mas ainda está 19,6% abaixo do recorde.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow upward tilt along a glass skyscraper financial district at dusk, with blurred glowing office windows and abstract unlabeled green and red light reflections on the glass; no text, no people in focus, cinematic realistic style. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "O dólar caiu 0,70% hoje, num dia de decisão nos Estados Unidos.\n\nCara, o dólar fechou a R$ 5,68. Ficou mais barato hoje.\n\nHoje o Fed, banco central dos EUA, decidiu os juros.\n\nJuro lá fora costuma mexer no dólar aqui dentro.\n\nAgora olha só: a bolsa subiu, mas ainda está 19,6% abaixo do recorde.\n\nPensa no salário: aumento pequeno depois de corte grande ajuda, mas não zera.\n\nTermômetro do Brasil: 56. Do mundo: 57. Sinal amarelo nos dois.\n\nPasso simples: não mude nada no seu dinheiro por susto de um dia só.\n\nDólar mais barato: alívio ou só respiro? Comenta aí.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-09",
+ "gerado_em": "2026-12-09T18:32:00.414886-03:00",
+ "enviado_whatsapp": "2026-12-09T18:33:00.604133-03:00"
+}
