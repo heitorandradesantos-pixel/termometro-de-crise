@@ -1,0 +1,401 @@
+{
+  "eventos": [
+    {
+      "titulo": "Irã diz que petroleiro bateu em mina no Estreito de Ormuz; via segue 'fechada'",
+      "regiao": "Oriente Médio",
+      "status": "operação em curso",
+      "data": "2026-11-29",
+      "resumo": "A mídia estatal iraniana disse que um petroleiro pegou fogo ao atingir uma mina no leste do Estreito de Ormuz. O Irã reiterou que a via continuará fechada até que suas exigências sejam atendidas. Os EUA afirmam que não cobram pedágio e mantêm o bloqueio aos portos iranianos. No mercado paralelo iraniano o dólar chegou a 3 milhões de riais, ante cerca de 1,96 milhão na cotação oficial (AP, 29/11). As informações sobre minas e incêndios vêm de fontes iranianas e não foram verificadas de forma independente nas fontes consultadas.",
+      "canal_brasil": "Energia: risco à oferta de petróleo do Golfo mexe com o Brent, que alimenta combustíveis, IPCA e a Petrobras. Canal possível: petróleo mais alto → inflação → juros → câmbio. O Brent segue cerca de 20% abaixo do pico de outubro.",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "veiculo": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+          "data": "2026-11-29",
+          "confiavel": true
+        },
+        {
+          "veiculo": "AP (via WJHL)",
+          "url": "https://www.wjhl.com/news/international/ap-israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+          "data": "2026-11-29",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": true
+    },
+    {
+      "titulo": "Trabuco confirmado na Fazenda: dólar cai 7% na semana e fecha a R$ 5,51",
+      "regiao": "Américas",
+      "status": "fato confirmado",
+      "data": "2026-11-27",
+      "resumo": "Luiz Carlos Trabuco Cappi, presidente do conselho do Bradesco, foi confirmado para o Ministério da Fazenda a partir de 2027, no novo mandato de Lula. O dólar comercial fechou a R$ 5,5156 em 27/11 (-3,97% no dia e -7,07% na semana), depois de superar R$ 6 em 23/11. O Ibovespa subiu entre 6,1% e 6,7% na semana, conforme a fonte. O IPCA-15 de novembro foi 0,22%. A curva de juros futuros também recuou, segundo a Genial.",
+      "canal_brasil": "Câmbio e juros longos: o dólar mais baixo e a curva de juros menor reduzem o prêmio fiscal embutido nos preços. Canal possível: câmbio menor alivia a inflação de importados e dá mais espaço ao Copom, que manteve a Selic em 13,75% em 4/11. A Genial ressalta que o mercado ainda espera a entrega do ajuste fiscal. Exportadoras (Petrobras, Vale, Suzano, Embraer) caíram com o dólar menor.",
+      "relevancia": 5,
+      "fontes": [
+        {
+          "veiculo": "Band",
+          "url": "https://www.band.com.br/economia/dolar-fecha-a-r-551-com-efeito-trabuco-e-ibovespa-vai-aos-177-mil-pts",
+          "data": "2026-11-27",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Genial Investimentos",
+          "url": "https://analisa.genialinvestimentos.com.br/macro-strategy/analises/Expresso-expresso-bolsa-semanal-ajuste-fiscal-trabuco-dolar-juros/",
+          "data": "2026-11-27",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Portal IN",
+          "url": "https://www.portalin.com.br/business/dolar-recua-7-na-semana-e-ibovespa-fecha-sexta-feira-em-leve-queda/",
+          "data": "2026-11-27",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Houthis reivindicam ataque a Ras Tanura; coalizão saudita ataca alvos no Iêmen",
+      "regiao": "Oriente Médio",
+      "status": "operação em curso",
+      "data": "2026-11-25",
+      "resumo": "Os Houthis disseram ter atingido a refinaria de Ras Tanura (cerca de 550 mil barris/dia) e os portos sauditas de Jeddah e Jizan, em retaliação ao ataque da coalizão a Hodeidah. A coalizão disse ter destruído quatro drones sobre Ras Tanura e confirmou dano leve em Jizan. Em 29/11, forças lideradas pela Arábia Saudita atacaram alvos Houthi depois de interceptar mísseis balísticos, e os Houthis ameaçaram portos sauditas no Mar Vermelho. O dano real em Ras Tanura não está confirmado.",
+      "canal_brasil": "Energia: ataques à infraestrutura saudita e ao Mar Vermelho ampliam o risco à oferta e às rotas marítimas. O Brent subiu 3,5% em 25/11 após a reivindicação. Canal possível: petróleo → combustíveis e inflação; frete marítimo mais caro para exportações brasileiras. Não há fonte aqui sobre o frete.",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "veiculo": "AGBI",
+          "url": "https://www.agbi.com/oil-and-gas/2026/11/houthis-target-ras-tanura-refinery-and-red-sea-ports/",
+          "data": "2026-11-26",
+          "confiavel": false
+        },
+        {
+          "veiculo": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+          "data": "2026-11-29",
+          "confiavel": true
+        },
+        {
+          "veiculo": "IBTimes",
+          "url": "https://mx.ibtimes.com/houthis-claim-saudi-refinery-strike-4734",
+          "data": "2026-11-25",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": true
+    },
+    {
+      "titulo": "EUA propõem tarifas de até 20% sobre China, UE e outros 12 parceiros",
+      "regiao": "Global",
+      "status": "ameaça ou declaração",
+      "data": "2026-11-25",
+      "resumo": "O governo Trump propôs novas tarifas, após investigação da Seção 301 sobre excesso de capacidade industrial, de até 20% sobre China, União Europeia e outros 12 parceiros. Um funcionário americano disse que a alíquota da China pode chegar a 40% se as negociações falharem. As tarifas só devem valer após audiências e consulta pública, no início de janeiro. A China chamou a premissa de excesso de capacidade de 'falsa'. A trégua comercial EUA-China vence em 10/01.",
+      "canal_brasil": "Comércio: tarifas sobre a China podem pesar na demanda chinesa por commodities brasileiras (soja, minério de ferro, petróleo) e na tendência de preços globais. Esse é um canal possível. As fontes consultadas não citam o Brasil entre os alvos. A notícia derrubou as bolsas asiáticas na abertura de 25/11, segundo a Axios.",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "veiculo": "Axios",
+          "url": "https://www.axios.com/2026/11/25/trump-tariffs-china",
+          "data": "2026-11-25",
+          "confiavel": true
+        },
+        {
+          "veiculo": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/us-announces-new-tariffs-of-up-to-20-on-china-the-eu-and-12-other-nations-131802359.html",
+          "data": "2026-11-25",
+          "confiavel": false
+        },
+        {
+          "veiculo": "SCMP",
+          "url": "https://www.scmp.com/plus/economy/china-economy/article/3375755/us-china-trade-war-stuck-limbo-trump-nears-new-tariffs",
+          "data": "2026-11-25",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": true
+    },
+    {
+      "titulo": "Brent fecha a US$ 95,44 e tem 1ª alta semanal de novembro; OPEC+ reúne-se hoje",
+      "regiao": "Global",
+      "status": "fato confirmado",
+      "data": "2026-11-27",
+      "resumo": "O Brent para janeiro fechou a US$ 95,44 em 27/11, com alta de cerca de 3,1% na semana, a primeira em novembro depois de três semanas de queda. O WTI fechou a US$ 83,08. O preço está cerca de 20% abaixo do pico de fim de outubro (US$ 117,64 a 118). Segundo Reuters e Bloomberg, citados por agregadores, a OPEC+ acordou em princípio manter as metas do 1º trimestre de 2027 na reunião online de 29/11. O resultado da reunião ainda não foi confirmado.",
+      "canal_brasil": "Energia: o petróleo ainda alto mantém o componente Energia do Termômetro pressionado (percentil 91 em set/26). Canal possível: combustíveis e IPCA, receitas da Petrobras e royalties, saldo comercial de petróleo. Não presumir nova alta: parte da manutenção da OPEC+ já estava precificada.",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "veiculo": "IBTimes Australia",
+          "url": "https://www.ibtimes.com.au/oil-prices-brent-weekly-gain-middle-east-attacks-opec-1879508",
+          "data": "2026-11-27",
+          "confiavel": false
+        },
+        {
+          "veiculo": "OilPrice.com",
+          "url": "https://oilprice.com/oil-price-charts/",
+          "data": "2026-11-27",
+          "confiavel": false
+        },
+        {
+          "veiculo": "FinanceFeeds",
+          "url": "https://financefeeds.com/brent-crude-oil-price-95-44-sunday-opec-plus-set-to-hold-q1-2027-output-bull-98-bear-92-57/",
+          "data": "2026-11-29",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "VIX cai a 23,81 após pico de 35,89; Treasury de 10 anos fecha perto de 4,9%",
+      "regiao": "Global",
+      "status": "fato confirmado",
+      "data": "2026-11-27",
+      "resumo": "O VIX fechou a 23,81 em 27/11, queda de 33,7% na semana, depois de ter fechado a 35,89 em 20/11, no auge da liquidação de ações de tecnologia. O S&P 500 e o Nasdaq subiram cerca de 5,6% e 6,7% na semana, segundo um agregador. O Treasury de 10 anos terminou perto de 4,93-4,94% e o de 30 anos em 5,33%. Os juros curtos e os spreads de crédito não recuaram na mesma proporção.",
+      "canal_brasil": "Juros longos e Sobe e desce: a volatilidade menor reduz a aversão a risco global, mas os juros longos americanos seguem altos. Canal possível: Treasuries elevados e dólar forte pressionam o câmbio e os juros longos brasileiros. Os dados de mercado vêm de agregadores, não de fonte primária.",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "veiculo": "StockMarketWatch",
+          "url": "https://stockmarketwatch.com/indices/dowjones/reports/week-of-november-23-2026",
+          "data": "2026-11-27",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Palma Futures (Substack)",
+          "url": "https://palmafutures.substack.com/p/sunday-post-recap-and-week-ahead-895",
+          "data": "2026-11-29",
+          "confiavel": false
+        },
+        {
+          "veiculo": "StreetStats (curva do Tesouro)",
+          "url": "https://streetstats.finance/rates/treasuries",
+          "data": "2026-11-27",
+          "confiavel": false
+        },
+        {
+          "veiculo": "FRED (VIXCLS)",
+          "url": "https://fred.stlouisfed.org/series/VIXCLS",
+          "data": "2026-11-27",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Mercado precifica alta de juros do Fed e do BCE em dezembro; fontes divergem nas chances",
+      "regiao": "Global",
+      "status": "hipótese ou cenário",
+      "data": "2026-11-27",
+      "resumo": "O Fed manteve a faixa de 3,75% a 4,00% em 28/10, por 10 a 2, e os dois votos contrários queriam alta. A decisão seguinte é em 9/12. O BCE manteve a taxa de depósito em 2,50% em 29/10 e tem decisão em 17/12, com as apostas de alta de 25 pb citadas em torno de 91% em meados de novembro. Um agregador cita precificação de cerca de 99% para o Fed; outro mostra 62% para manutenção, então as chances variam conforme a fonte. Um diretor do BoJ pediu altas mais rápidas se a inflação continuar subindo, e a reunião do BoJ é em 17-18/12.",
+      "canal_brasil": "Juros e câmbio: juros mais altos nos EUA e na Europa estreitam o diferencial com a Selic (13,75%) e podem pressionar o real e os juros longos brasileiros. Esse encadeamento é um canal possível, sem fonte para cada elo. O Copom já havia interrompido o ciclo de cortes em 4/11.",
+      "relevancia": 4,
+      "fontes": [
+        {
+          "veiculo": "Trading and Investment News",
+          "url": "https://www.tradingandinvestmentnews.co.uk/central-bank-tightening/",
+          "data": "2026-11-03",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Admiral Markets (ECB preview)",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/ecb-rate-decision-december-2026-preview",
+          "data": "2026-11-19",
+          "confiavel": false
+        },
+        {
+          "veiculo": "InterestRateDecision.com",
+          "url": "https://interestratedecision.com/calendar/",
+          "data": "2026-11-25",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Palma Futures (Substack)",
+          "url": "https://palmafutures.substack.com/p/sunday-post-recap-and-week-ahead-895",
+          "data": "2026-11-29",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Ásia: Taiex tem pior semana desde 1991 e BoK sobe juros; BoJ sinaliza alta em dezembro",
+      "regiao": "Ásia e Pacífico",
+      "status": "fato confirmado",
+      "data": "2026-11-20",
+      "resumo": "Na semana encerrada em 20/11 o Taiex caiu quase 18%, a pior desde 1991, e o Nikkei teve a pior semana desde abril de 2025, na liquidação de ações ligadas a IA. Taiwan ampliou restrições a vendas a descoberto e a China reduziu exigências de margem. O Banco da Coreia era esperado para subir os juros em 25 pb, para 3,25%, em 26/11, e uma fonte afirma que o won foi sustentado pela alta. O iene ficou perto de 159 por dólar, com receio de intervenção perto de 160. Os eventos são de 20/11, fora da janela de 7 dias, mas a reação em Tóquio e Seul seguiu na semana.",
+      "canal_brasil": "Comércio e juros: a Ásia compra a maior parte das commodities brasileiras. Canal possível: demanda asiática e preços de commodities, além do fluxo global de capital para emergentes. Não há fonte aqui ligando esses movimentos ao Brasil.",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "veiculo": "Saxo Bank",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--23-november-2026-23112026",
+          "data": "2026-11-23",
+          "confiavel": false
+        },
+        {
+          "veiculo": "IC Markets",
+          "url": "https://www.ic.com/blog/asia-fundamental-forecast-26-november-2026-ic/",
+          "data": "2026-11-26",
+          "confiavel": false
+        },
+        {
+          "veiculo": "FXStreet",
+          "url": "https://www.fxstreet.com/analysis/asia-week-ahead-bok-rate-decision-data-from-china-taiwan-japan-202611200946",
+          "data": "2026-11-20",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Rússia e Ucrânia trocam ataques à infraestrutura energética; ao menos 10 civis mortos",
+      "regiao": "Europa e Eurásia",
+      "status": "operação em curso",
+      "data": "2026-11-28",
+      "resumo": "Drones russos mataram ao menos 10 civis na Ucrânia em 28/11, segundo autoridades. A Rússia confirmou ataque a uma subestação em Kiev e a uma termelétrica na região de Kiev. A Ucrânia disse ter atingido a refinaria de Novoshakhtinsk (Rostov) e instalações em Samara e Bashkortostan, e o Ministério da Defesa russo disse ter derrubado 1.246 drones ucranianos numa noite. Zelensky disse que a Rússia usou na semana 8 mísseis, mais de 1.960 drones e mais de 1.600 bombas guiadas. Ele também disse que a Ucrânia poderia aceitar uma trégua na linha de contato para abrir negociações (data exata da declaração não confirmada).",
+      "canal_brasil": "Energia e agronegócio: ataques a refinarias russas e a uma fábrica química em Samara (KuibyshevAzot) podem afetar o diesel e os fertilizantes. Esse é um canal possível; as fontes não trazem dados de oferta nem de preço. A Ucrânia também proibiu a divulgação de danos a infraestrutura-chave.",
+      "relevancia": 3,
+      "fontes": [
+        {
+          "veiculo": "Al Jazeera (Reuters/AP)",
+          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+          "data": "2026-11-28",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Ukrinform",
+          "url": "https://www.ukrinform.net/block-lastnews",
+          "data": "2026-11-29",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Yahoo News UK",
+          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-042028266.html",
+          "data": "2026-11-29",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "África: guerra no Sudão e combates no leste do Congo seguem; Uganda anuncia saída de Lubero",
+      "regiao": "África",
+      "status": "operação em curso",
+      "data": "2026-11-25",
+      "resumo": "Em 25/11, a RSF matou ao menos 19 pessoas em ataques de drones no estado do Nilo Azul, no Sudão. No Congo, o grupo FRN reivindicou em 24/11 o abate de um avião de carga militar sobre o Kivu do Sul, e o exército congolês disse que procurava a aeronave. Em 27/11, o exército de Uganda disse que começará a retirar tropas da cidade de Lubero, em Kivu do Norte, em até duas semanas. Em 27/11 também houve relatos de combates perto de Badme, na Etiópia, que não foram verificados por fonte primária.",
+      "canal_brasil": "Canal indireto e limitado: risco para cadeias de minerais críticos e para a segurança alimentar regional. Não há fonte aqui com efeito direto sobre preços ou fluxos no Brasil.",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "veiculo": "Al Jazeera (Sudão)",
+          "url": "https://www.aljazeera.com/where/sudan/",
+          "data": "2026-11-26",
+          "confiavel": false
+        },
+        {
+          "veiculo": "CFR Global Conflict Tracker (RDC)",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo",
+          "data": "2026-11-24",
+          "confiavel": true
+        },
+        {
+          "veiculo": "Daily News Egypt",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-badme-lubero",
+          "data": "2026-11-27",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": true
+    },
+    {
+      "titulo": "Gaza: ataque israelense a clínica da MSF mata 2 vigias; Katz ameaça nova ofensiva",
+      "regiao": "Oriente Médio",
+      "status": "operação em curso",
+      "data": "2026-11-27",
+      "resumo": "Um ataque israelense a uma clínica da MSF na Cidade de Gaza matou dois vigias. As forças israelenses disseram que eram operativos terroristas empregados como vigias, e a MSF e o secretário-geral da ONU criticaram o ataque. O ministro da Defesa, Israel Katz, ameaçou lançar nova ofensiva em Gaza, contrariando o impulso do Conselho de Paz. O Ministério da Saúde de Gaza diz que mais de 1.700 palestinos morreram desde o cessar-fogo de outubro de 2025.",
+      "canal_brasil": "Canal indireto e limitado: risco político regional que se soma ao prêmio de risco do petróleo. Não há fonte aqui sobre efeito direto no Brasil.",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "veiculo": "Al Jazeera",
+          "url": "https://www.aljazeera.com/middle-east/",
+          "data": "2026-11-28",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Times of Israel",
+          "url": "https://www.timesofisrael.com/",
+          "data": "2026-11-29",
+          "confiavel": false
+        },
+        {
+          "veiculo": "AP (via WJHL)",
+          "url": "https://www.wjhl.com/news/international/ap-israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+          "data": "2026-11-29",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    },
+    {
+      "titulo": "Américas: EUA e Venezuela retomam cooperação militar; Argentina suspende primárias de 2027",
+      "regiao": "Américas",
+      "status": "fato confirmado",
+      "data": "2026-11-27",
+      "resumo": "A presidente interina da Venezuela, Delcy Rodríguez, criou um Comando de Sistemas Não Tripulados em 27/11, nove dias depois de EUA e Venezuela anunciarem a retomada da cooperação militar. O Senado argentino votou 43 a 29 em 26/11 para suspender as primárias (PASO) de 2027, e a Câmara ainda não tem data para votar. Na Colômbia, drones teriam atingido um comando policial em Cúcuta em 22/11. No Chile, o desemprego está em 10,0% e a Codelco registrou baixa contábil de US$ 4,8 bilhões. Os dados vêm de um veículo regional, e o conteúdo da cooperação EUA-Venezuela não foi divulgado.",
+      "canal_brasil": "Canal indireto: vizinhança sul-americana (segurança na fronteira colombo-venezuelana, ambiente político argentino, preço do cobre via Codelco). Não há fonte aqui ligando os fatos a câmbio ou inflação no Brasil.",
+      "relevancia": 2,
+      "fontes": [
+        {
+          "veiculo": "Rio Times (Defense Monitor)",
+          "url": "https://www.riotimesonline.com/latin-america-defense-monitor-november-22-28-2026/",
+          "data": "2026-11-28",
+          "confiavel": false
+        },
+        {
+          "veiculo": "Rio Times (Latin American Pulse)",
+          "url": "https://riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026",
+          "data": "2026-11-28",
+          "confiavel": false
+        }
+      ],
+      "fonte_de_primeira_linha": false
+    }
+  ],
+  "agenda": [
+    {
+      "data": "2026-11-29",
+      "evento": "Reunião online da OPEC+ sobre metas de produção de 2027",
+      "por_que_importa": "Reuters e Bloomberg indicam acordo em princípio para manter as metas do 1º trimestre de 2027. Uma surpresa moveria o Brent na abertura de segunda-feira (30/11), quando vence o contrato de janeiro. A disputa sobre estimativas de capacidade atrasa as cotas do ano inteiro."
+    },
+    {
+      "data": "2026-12-04",
+      "evento": "Relatório de emprego (payroll) dos EUA de novembro",
+      "por_que_importa": "Um número forte reforçaria a aposta de alta do Fed em 9/12 e os juros longos americanos, com efeito possível sobre o dólar e o real. A data vem de um agregador e deve ser confirmada no BLS.",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    },
+    {
+      "data": "2026-12-09",
+      "evento": "Decisão do Fed (reunião de 8-9/12) — fora da janela de 7 dias",
+      "por_que_importa": "A faixa atual é de 3,75% a 4,00%, e as apostas de alta variam por fonte. Decide o rumo dos juros globais e do dólar, com repercussão sobre a Selic e o câmbio.",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "data": "2026-12-11",
+      "evento": "Prazo de até duas semanas anunciado por Uganda para iniciar a saída de Lubero (RDC)",
+      "por_que_importa": "O cumprimento do prazo sinaliza se há desescalada ou vácuo de segurança no leste do Congo. O prazo foi contado a partir de 27/11 e a data exata é aproximada."
+    },
+    {
+      "data": "2026-12-17",
+      "evento": "Decisão do BCE (14h15 CET) e do Banco da Inglaterra — fora da janela de 7 dias",
+      "por_que_importa": "O mercado cita alta de 25 pb do BCE, de 2,50% na taxa de depósito, com novas projeções de inflação e crescimento. O BoJ decide em 17-18/12, com possível alta de 1,25% para 1,50%.",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "data": "2027-01-10",
+      "evento": "Vencimento da trégua comercial EUA-China — fora da janela de 7 dias",
+      "por_que_importa": "As novas tarifas propostas só devem valer depois dessa data, e o prazo guia as negociações. Um dos textos consultados menciona prorrogação de dois meses, que não foi confirmada."
+    }
+  ],
+  "descartados": [],
+  "modo": "claude (claude-sonnet-5-5)"
+}
