@@ -1,0 +1,191 @@
+{
+ "gancho": {
+  "formula": "Pergunta de bolso com o mundo",
+  "texto": "A Europa e Nova York amanheceram no vermelho. E o seu dólar?",
+  "na_tela": "Mundo no vermelho. E o seu dólar?",
+  "nota": {
+   "especifico": 1,
+   "tensao": 2,
+   "espectador": 2,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "Dólar a R$ 5,72 na abertura: quanto isso pesa no seu bolso?",
+   "na_tela": "Dólar a R$ 5,72: e o seu bolso?",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  },
+  {
+   "formula": "Cena no meio",
+   "texto": "10h07, e o Ibovespa já abriu em queda de 0,39%.",
+   "na_tela": "Ibovespa abriu em queda",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  },
+  {
+   "formula": "Pergunta de bolso com o mundo",
+   "texto": "A Europa e Nova York amanheceram no vermelho. E o seu dólar?",
+   "na_tela": "Mundo no vermelho. E o seu dólar?",
+   "nota": {
+    "especifico": 1,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  }
+ ],
+ "linhas": [
+  "A Europa e Nova York amanheceram no vermelho. E o seu dólar?",
+  "A Ásia fechou misturada: o Nikkei subiu 0,77%.",
+  "Em Nova York, a prévia da bolsa aponta o Nasdaq em queda de 0,73%.",
+  "Aqui, o Ibovespa, o placar da bolsa brasileira, abriu em queda de 0,39%.",
+  "Mas o que pesa no seu bolso é o dólar: subiu 0,76%, a R$ 5,72.",
+  "Dólar em alta pode encarecer o que vem de fora: celular, viagem, trigo.",
+  "Hoje, é só acompanhar o dólar e não decidir nada no susto.",
+  "Manda pra quem tá planejando viagem.",
+  "O dólar te pegou no bolso essa semana? Comenta SIM ou NÃO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "A Europa e Nova York amanheceram no vermelho. E o seu dólar? A Ásia fechou misturada: o Nikkei subiu 0,77%. Em Nova York, a prévia da bolsa aponta o Nasdaq em queda de 0,73%. Aqui, o Ibovespa, o placar da bolsa brasileira, abriu em queda de 0,39%. Mas o que pesa no seu bolso é o dólar: subiu 0,76%, a R$ 5,72. Dólar em alta pode encarecer o que vem de fora: celular, viagem, trigo. Hoje, é só acompanhar o dólar e não decidir nada no susto. Manda pra quem tá planejando viagem. O dólar te pegou no bolso essa semana? Comenta SIM ou NÃO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 112,
+ "segundos": 45,
+ "na_tela": [
+  {
+   "texto": "Mundo no vermelho. E o seu dólar?",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Nikkei ▲0,77%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "Nasdaq (futuros) ▼0,73%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 3,
+   "texto": "Ibovespa ▼0,39%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 4,
+   "texto": "Dólar R$ 5,72 ▲0,76%",
+   "fonte": "Yahoo Finance"
+  }
+ ],
+ "retomada": 4,
+ "busca": "dólar hoje e Ibovespa na abertura de 10/12",
+ "legenda": "Dólar hoje e Ibovespa na abertura de quinta, 10/12.\n\nEuropa e Nova York (futuros) amanheceram no vermelho, a Ásia fechou misturada e o Ibovespa abriu em queda de 0,39%. O dólar subiu 0,76% e foi a R$ 5,72, às 10h07.\n\nDólar em alta pode encarecer o que vem de fora, como celular e viagem. O passo de hoje é calmo: acompanhar e não decidir nada no susto.\n\nNo último fechamento (09/12), o termômetro marcava Brasil em 56 e Mundo em 57, os dois em Alerta.\n\nCotações: Yahoo Finance. Conteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #dolar",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#dolar"
+ ],
+ "rua": {
+  "gancho": "Europa e Nova York no vermelho. E o seu dólar?",
+  "topicos": [
+   "Ásia fechou misturada, Nikkei subiu 0,77%; Nasdaq futuro cai 0,73%, segundo o Yahoo Finance.",
+   "Ibovespa abriu 0,39% abaixo, às 10h07, segundo o Yahoo Finance.",
+   "Dólar subiu 0,76% e foi a R$ 5,72; pode encarecer viagem e celular.",
+   "O que fazer: acompanhar o dólar com calma e não decidir nada no susto."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "É a abertura do dia, com vários números e contexto para explicar com calma, então combina com a bancada.",
+ "tipo": "abertura",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 7,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase \"A Ásia fechou misturada: o Nikkei subiu 0,77%. Em Nova York, a prévia da bolsa aponta o Nasdaq em queda de 0,73%.\": são duas falas seguidas com um número cada e nomes de índices que quem trabalha em loja, obra ou aplicativo não conhece. Corte o Nikkei e o Nasdaq da fala (deixe no cartão da tela) e resuma em uma frase só: \"Lá fora, a bolsa abriu no vermelho. Aqui também.\"",
+   "Frase \"Mas o que pesa no seu bolso é o dólar: subiu 0,76%, a R$ 5,72.\": são dois números numa fala e o primeiro é com vírgula decimal. Quebre em duas falas, de preferência \"O dólar subiu e foi a uns R$ 5,70\", deixando o 0,76% e o 5,72 exatos no cartão. Aproveite para dar uma comparação do dia a dia (celular, viagem) em vez de só a lista; o 'trigo' pode virar 'o pãozinho', desde que a fonte da peça sustente isso.",
+   "Gancho \"A Europa e Nova York amanheceram no vermelho. E o seu dólar?\": soa como manchete lida, não como o Heitor reagindo a um amigo. Reescreva como reação falada, tipo \"Cara, o dólar subiu hoje. Isso mexe no seu bolso.\", e coloque \"Ibovespa, o placar da bolsa\" só se a fala continuar curta. Falta também um \"Olha só\" ou a virada da casa antes do passo calmo, e um aviso curto de 'o Heitor do Termômetro, não recomendamos' antes do bordão, se for o padrão do vídeo."
+  ],
+  "veredito": "A peça acerta no passo calmo, no gatilho de comentário fácil (SIM ou NÃO) e no bordão final, mas fala com número e nome de índice demais para o Teste do CLT e abre como manchete lida, não como o Heitor falando com o vizinho."
+ },
+ "viral": {
+  "nota": 6,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 1,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"A Europa e Nova York amanheceram no vermelho. E o seu dólar?\" abre com notícia de fora e só depois chega ao bolso. Reescrita: \"O dólar subiu 0,76% hoje e foi a R$ 5,72. Quem vai viajar, presta atenção.\" O número e a pessoa já entram na primeira frase.\", ",
+   "Pagamento e retenção: o dólar só aparece na 5ª fala, depois de Nikkei, Nasdaq e Ibovespa (4 percentuais e 3 nomes difíceis). Corte o Nikkei e o Nasdaq e junte o lá fora numa fala: \"Lá fora, Europa e Nova York amanheceram no vermelho. Aqui, a bolsa abriu em queda de 0,39%.\" Depois vem a virada: \"Mas o que pesa no seu bolso é o dólar.\"",
+   "Envio: troque \"Manda pra quem tá planejando viagem.\" por \"Tem alguém planejando viagem aí? Manda pra ele: o dólar tá a R$ 5,72.\" Assim o pedido carrega o número que a pessoa quer mostrar."
+  ],
+  "veredito": "Fecha bem, com um pedido de envio concreto e um SIM ou NÃO fácil de responder, mas abre com notícia de fora e deixa o dólar R$ 5,72 para a quinta fala; precisa começar pelo dólar e cortar o excesso de índices e percentuais para segurar quem nunca viu o Termômetro."
+ },
+ "apoios": [
+  {
+   "fala": 1,
+   "visual": "Tokyo skyline at early morning, glass towers and a dense cityscape glowing in soft golden light, a slow aerial drone push-in over rooftops while light traffic moves on elevated highways far below. No people in focus, no text, no signs, no logos",
+   "texto_da_fala": "A Ásia fechou misturada: o Nikkei subiu 0,77%.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Tokyo skyline at early morning, glass towers and a dense cityscape glowing in soft golden light, a slow aerial drone push-in over rooftops while light traffic moves on elevated highways far below. No people in focus, no text, no signs, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 3,
+   "visual": "Sao Paulo financial district at sunrise, tall glass office towers reflecting a cool grey-orange sky, slow upward tilt from a busy avenue with blurred cars to the tops of the buildings. Overcast, slightly tense mood. No recognizable people, no text, no signs, no logos",
+   "texto_da_fala": "Aqui, o Ibovespa, o placar da bolsa brasileira, abriu em queda de 0,39%.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Sao Paulo financial district at sunrise, tall glass office towers reflecting a cool grey-orange sky, slow upward tilt from a busy avenue with blurred cars to the tops of the buildings. Overcast, slightly tense mood. No recognizable people, no text, no signs, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 5,
+   "visual": "Close-up of a wooden table in warm window light with a plain smartphone with a blank dark screen, a small rolling suitcase with no markings, and a bundle of golden wheat stalks. Slow dolly-in sliding left to right across the objects, shallow depth of field. No people, no text, no numbers, no logos, no brands",
+   "texto_da_fala": "Dólar em alta pode encarecer o que vem de fora: celular, viagem, trigo.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Close-up of a wooden table in warm window light with a plain smartphone with a blank dark screen, a small rolling suitcase with no markings, and a bundle of golden wheat stalks. Slow dolly-in sliding left to right across the objects, shallow depth of field. No people, no text, no numbers, no logos, no brands. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "A Europa e Nova York amanheceram no vermelho. E o seu dólar?\n\nA Ásia fechou misturada: o Nikkei subiu 0,77%.\n\nEm Nova York, a prévia da bolsa aponta o Nasdaq em queda de 0,73%.\n\nAqui, o Ibovespa, o placar da bolsa brasileira, abriu em queda de 0,39%.\n\nMas o que pesa no seu bolso é o dólar: subiu 0,76%, a R$ 5,72.\n\nDólar em alta pode encarecer o que vem de fora: celular, viagem, trigo.\n\nHoje, é só acompanhar o dólar e não decidir nada no susto.\n\nManda pra quem tá planejando viagem.\n\nO dólar te pegou no bolso essa semana? Comenta SIM ou NÃO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-10",
+ "gerado_em": "2026-12-10T10:26:09.515612-03:00",
+ "enviado_whatsapp": "2026-12-10T10:26:59.706076-03:00"
+}
