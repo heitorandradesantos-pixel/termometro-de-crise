@@ -1,0 +1,210 @@
+{
+ "gancho": {
+  "formula": "Cena no meio (reação do Heitor ao número)",
+  "texto": "Cara, o dólar fechou a R$ 5,78.",
+  "na_tela": "Dólar fechou a R$ 5,78",
+  "nota": {
+   "especifico": 2,
+   "tensao": 1,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Cena no meio (reação do Heitor ao número)",
+   "texto": "Cara, o dólar fechou a R$ 5,78.",
+   "na_tela": "Dólar fechou a R$ 5,78",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "Seu celular importado ficou mais caro hoje? O dólar fechou a R$ 5,78.",
+   "na_tela": "Celular importado mais caro?",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 1,
+    "verdadeiro": 1
+   }
+  },
+  {
+   "formula": "Custo escondido",
+   "texto": "O dólar a R$ 5,78 chega no seu bolso por um caminho que pouca gente vê.",
+   "na_tela": "Dólar a R$ 5,78 no seu bolso",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 1,
+    "verdadeiro": 1
+   }
+  }
+ ],
+ "linhas": [
+  "Cara, o dólar fechou a R$ 5,78.",
+  "Foi uma alta de 1,69% num dia só.",
+  "Pensa no celular que vem de fora: com dólar mais alto, a conta dele sobe.",
+  "A bolsa caiu 1,40%.",
+  "O mercado tá de olho nas contas do governo.",
+  "E aí vem a parte que pouca gente viu.",
+  "Lá fora, o termômetro do mundo mudou de faixa: foi de Alerta pra Tensão.",
+  "Por isso, anota o dólar de hoje. É só pra comparar amanhã, sem pânico.",
+  "Manda pra quem sente o dólar no que compra.",
+  "Você já sentiu o dólar no seu bolso? Comenta SIM ou NÃO.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Cara, o dólar fechou a R$ 5,78. Foi uma alta de 1,69% num dia só. Pensa no celular que vem de fora: com dólar mais alto, a conta dele sobe. A bolsa caiu 1,40%. O mercado tá de olho nas contas do governo. E aí vem a parte que pouca gente viu. Lá fora, o termômetro do mundo mudou de faixa: foi de Alerta pra Tensão. Por isso, anota o dólar de hoje. É só pra comparar amanhã, sem pânico. Manda pra quem sente o dólar no que compra. Você já sentiu o dólar no seu bolso? Comenta SIM ou NÃO. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 108,
+ "segundos": 43,
+ "na_tela": [
+  {
+   "texto": "Dólar fechou a R$ 5,78",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Dólar: R$ 5,78 (▲1,69%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "Celular importado"
+  },
+  {
+   "fala": 3,
+   "texto": "Ibovespa: 165.765 pontos (▼1,40%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 4,
+   "texto": "Contas do governo no radar",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 5,
+   "texto": "Pouca gente viu"
+  },
+  {
+   "fala": 6,
+   "texto": "Mundo em 63: de Alerta para Tensão",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 6,
+   "texto": "Brasil em 56: Alerta",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 7,
+   "texto": "PTAX: R$ 5,7344",
+   "fonte": "Banco Central"
+  }
+ ],
+ "retomada": 5,
+ "busca": "dólar hoje: fechou a R$ 5,78",
+ "legenda": "Dólar hoje: fechou a R$ 5,78, alta de 1,69%, segundo o Yahoo Finance.\n\nA bolsa também sentiu. O Ibovespa fechou em 165.765 pontos, queda de 1,40%, com o mercado de olho nas contas do governo.\n\nLá fora, o termômetro do mundo mudou de faixa: foi de Alerta para Tensão (63). O do Brasil ficou em 56, Alerta. Pelo Banco Central, a Selic segue em 13,75% e o dólar PTAX ficou em R$ 5,7344.\n\nO passo calmo: anota o dólar de hoje e compara amanhã. Sem alarde.\n\nEu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #dolar",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#dolar"
+ ],
+ "rua": {
+  "gancho": "Cara, o dólar fechou a R$ 5,78. Olha o que isso faz.",
+  "topicos": [
+   "Dólar fechou a R$ 5,78, alta de 1,69%, segundo o Yahoo Finance.",
+   "Bolsa caiu 1,40%: o mercado está de olho nas contas do governo.",
+   "Lá fora, o termômetro do mundo foi de Alerta para Tensão.",
+   "Anota o dólar de hoje e compara amanhã, sem pânico."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "Tem comparação do celular importado e três leituras do termômetro, que pedem calma e teleprompter.",
+ "tipo": "fechamento",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 6,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 1,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase \"Foi uma alta de 1,69% num dia só.\" (e \"A bolsa caiu 1,40%\"): o Teste do CLT pede número redondo na fala, com o exato no cartão da tela. Reescreva como \"O dólar subiu quase 2% num dia só\" e \"a bolsa caiu uns 1,4%\", deixando 1,69% e 1,40% no cartão.",
+   "Frase \"Lá fora, o termômetro do mundo mudou de faixa: foi de Alerta pra Tensão.\": é a parte que \"pouca gente viu\", mas não diz o que isso muda no bolso, e a bolsa e as \"contas do governo\" ficam soltas. Troque por uma frase que traduza o efeito (ex.: \"isso quer dizer que o mundo lá fora tá mais nervoso, e o dólar costuma sentir\"), e explique \"contas do governo\" de forma simples, como \"o governo gastando mais do que arrecada\", só se a fonte disser isso. Corte a bolsa da fala ou ponha em uma fala própria, para ficar uma ideia por fala.",
+   "Frase \"Pensa no celular que vem de fora: com dólar mais alto, a conta dele sobe.\": a comparação é boa mas curta, e o passo simples (\"anota o dólar de hoje\") fica sem o porquê. Una os dois: \"Por isso anota o dólar de hoje: amanhã você compara e vê se o celular, a compra lá de fora, vai pesar mais ou menos\". Assim o fleumático recebe a calma e o passo, e o gancho deixa de ser só o número, abrindo com a reação (\"Cara, olha o que o dólar fez hoje\") antes do valor."
+  ],
+  "veredito": "A peça acerta o arquétipo, o bordão, a comparação do celular e o passo calmo sem promessa nem pânico, mas fala com muito número e termo solto (1,69%, 1,40%, \\\"contas do governo\\\", \\\"faixa de Alerta pra Tensão\\\") sem dizer o que muda no bolso, o que enfraquece o Teste do CLT e a resposta a \\\"o que eu faço?\\\"."
+ },
+ "viral": {
+  "nota": 6,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 1,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"Cara, o dólar fechou a R$ 5,78.\" é só o número do dia, sem lacuna do bolso. Reescrita: \"Cara, o dólar subiu 1,69% num dia só. Fechou a R$ 5,78. E o celular que vem de fora sente isso.\" O objeto do bolso entra na primeira frase e o resto vem em seguida.",
+   "Virada: \"Lá fora, o termômetro do mundo mudou de faixa: foi de Alerta pra Tensão.\" Quem não conhece o Termômetro não sabe o que isso quer dizer, e o do Brasil, que a pauta pede, só aparece na legenda. Reescrita: \"Lá fora, o termômetro do mundo subiu de Alerta pra Tensão: marcou 63. Aqui no Brasil, ficou em 56, Alerta.\" Assim a virada paga o que \"pouca gente viu\" promete e o número do Brasil entra na fala.",
+   "Envio: \"Manda pra quem sente o dólar no que compra.\" Reescrita: \"Manda pra quem tá de olho num celular que vem de fora. O dólar de hoje tá R$ 5,78.\" A situação fica mais concreta e o número é o que a pessoa vai mostrar."
+  ],
+  "veredito": "O vídeo tem ritmo e um bom gatilho de comentário (SIM ou NÃO), mas abre só com o número do dia e a virada do termômetro não explica nada para quem nunca ouviu falar dele, então falta uma lacuna do bolso na primeira frase e uma virada que pague o que promete."
+ },
+ "apoios": [
+  {
+   "fala": 2,
+   "visual": "Close-up of a cardboard shipping box being opened on a wooden table, revealing a sealed smartphone box with no readable text or logos inside. Slow dolly-in with soft natural window light, shallow depth of field, hands not shown, no faces",
+   "texto_da_fala": "Pensa no celular que vem de fora: com dólar mais alto, a conta dele sobe.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Close-up of a cardboard shipping box being opened on a wooden table, revealing a sealed smartphone box with no readable text or logos inside. Slow dolly-in with soft natural window light, shallow depth of field, hands not shown, no faces. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 3,
+   "visual": "Wide view of a modern city financial district skyline at dusk, glass towers reflecting orange light, with traffic light trails on the avenue below. Slow downward crane move from the towers to the street. No people in focus, no text, no signs, no logos",
+   "texto_da_fala": "A bolsa caiu 1,40%.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Wide view of a modern city financial district skyline at dusk, glass towers reflecting orange light, with traffic light trails on the avenue below. Slow downward crane move from the towers to the street. No people in focus, no text, no signs, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 4,
+   "visual": "Exterior of a large modernist government palace with white columns and reflecting pool in Brasilia at golden hour, slow lateral tracking shot, dramatic clouds moving in the sky. No flags, no people in focus, no text, no signs",
+   "texto_da_fala": "O mercado tá de olho nas contas do governo.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Exterior of a large modernist government palace with white columns and reflecting pool in Brasilia at golden hour, slow lateral tracking shot, dramatic clouds moving in the sky. No flags, no people in focus, no text, no signs. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "Cara, o dólar fechou a R$ 5,78.\n\nFoi uma alta de 1,69% num dia só.\n\nPensa no celular que vem de fora: com dólar mais alto, a conta dele sobe.\n\nA bolsa caiu 1,40%.\n\nO mercado tá de olho nas contas do governo.\n\nE aí vem a parte que pouca gente viu.\n\nLá fora, o termômetro do mundo mudou de faixa: foi de Alerta pra Tensão.\n\nPor isso, anota o dólar de hoje. É só pra comparar amanhã, sem pânico.\n\nManda pra quem sente o dólar no que compra.\n\nVocê já sentiu o dólar no seu bolso? Comenta SIM ou NÃO.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-10",
+ "gerado_em": "2026-12-10T18:32:25.467478-03:00",
+ "enviado_whatsapp": "2026-12-10T18:33:25.115794-03:00"
+}
