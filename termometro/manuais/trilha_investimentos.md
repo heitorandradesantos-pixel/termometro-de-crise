@@ -56,6 +56,8 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] Recomeçar com R$ 100: reserva antes de qualquer outra coisa
 - [x] Como falar com um parente que está caindo numa promessa
 - [x] 13º na conta: a época em que a promessa de multiplicar aparece
+- [x] "Pega um empréstimo e coloca aqui": a conta do guru que manda você se endividar
+- [x] Golpe da recuperação: quem promete trazer de volta o dinheiro que você perdeu
 
 ## Trilha
 ### 1. Antes de investir
@@ -88,7 +90,7 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 ### 5. Bolsa para iniciante
 - [x] O que é uma ação: você vira sócio de verdade
 - [x] Por que a ação sobe e desce todo dia
-- [ ] Dividendo: de onde vem e por que não é dinheiro de graça
+- [x] Dividendo: de onde vem e por que não é dinheiro de graça
 - [ ] P/L: quantos anos de lucro você está pagando
 - [ ] ETF: comprar a bolsa inteira de uma vez
 - [ ] Fundo imobiliário: receber "aluguel" sem ter imóvel, e os riscos disso
