@@ -1,0 +1,58 @@
+{
+ "aprovado": true,
+ "panorama": {
+  "aprovado": true,
+  "problemas": []
+ },
+ "series_que_falharam": [],
+ "noticias": 27,
+ "descartes": [
+  {
+   "onde": "Europa",
+   "motivo": "falhou: 400 messages.2: `tool_use` ids were found without `tool_result` blocks immediately after: toolu_01NnwckfuTRDPRCG5SPFDch6. Each `tool_use` block must have a corresponding `tool_result` block in the nex"
+  },
+  {
+   "onde": "Bolsa sul-africana fica 17,3% abaixo do topo e rand chega a R$... R17,45 por dólar, o pior em mais de um ano",
+   "motivo": "data fora da janela (2026-11-19)"
+  }
+ ],
+ "modo_correspondente": "claude (claude-sonnet-5-5)",
+ "agentes": [
+  {
+   "agente": "Coletor mundial",
+   "segundos": 192.0,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Analista mundial",
+   "segundos": 6.9,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Banco Central",
+   "segundos": 3.0,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Cotações das empresas",
+   "segundos": 5.5,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Correspondente",
+   "segundos": 321.8,
+   "ok": true,
+   "erro": null
+  },
+  {
+   "agente": "Panorama",
+   "segundos": 0.0,
+   "ok": true,
+   "erro": null
+  }
+ ]
+}
