@@ -1,0 +1,197 @@
+{
+ "gancho": {
+  "formula": "Número + porquê",
+  "texto": "O Nikkei caiu 3,76%, mas o dólar aqui amanheceu mais barato.",
+  "na_tela": "Nikkei -3,76%, dólar mais barato",
+  "nota": {
+   "especifico": 2,
+   "tensao": 2,
+   "espectador": 1,
+   "rapido": 2,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Não foi o que você pensa",
+   "texto": "O mundo amanheceu no vermelho, mas a bolsa daqui abriu em alta.",
+   "na_tela": "Mundo no vermelho, Brasil em alta",
+   "nota": {
+    "especifico": 1,
+    "tensao": 1,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Número + porquê",
+   "texto": "O Nikkei caiu 3,76%, mas o dólar aqui amanheceu mais barato.",
+   "na_tela": "Nikkei -3,76%, dólar mais barato",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 1,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "O petróleo caiu 4,75%. O que isso muda na sua gasolina?",
+   "na_tela": "Petróleo -4,75%: e a gasolina?",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 2,
+    "rapido": 2,
+    "verdadeiro": 1
+   }
+  }
+ ],
+ "linhas": [
+  "O Nikkei caiu 3,76%, mas o dólar aqui amanheceu mais barato.",
+  "A Ásia fechou em queda, e o Japão caiu mais.",
+  "A Europa também está em queda: a Alemanha perde 1,75% agora.",
+  "Nova York, nos futuros, quase não se mexe.",
+  "Mas olha o que pouca gente viu: o petróleo Brent caiu 4,75%.",
+  "Petróleo é a farinha da gasolina: se barateia, a conta pode aliviar.",
+  "No Brasil, o Ibovespa abriu em alta de 0,68%, a 166.697 pontos.",
+  "O dólar recuou 0,66% e está em R$ 5,74.",
+  "Passo calmo: não decida por manchete, só acompanha o termômetro.",
+  "Dólar mais barato: alívio ou nem sentiu? Comenta aí.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "O Nikkei caiu 3,76%, mas o dólar aqui amanheceu mais barato. A Ásia fechou em queda, e o Japão caiu mais. A Europa também está em queda: a Alemanha perde 1,75% agora. Nova York, nos futuros, quase não se mexe. Mas olha o que pouca gente viu: o petróleo Brent caiu 4,75%. Petróleo é a farinha da gasolina: se barateia, a conta pode aliviar. No Brasil, o Ibovespa abriu em alta de 0,68%, a 166.697 pontos. O dólar recuou 0,66% e está em R$ 5,74. Passo calmo: não decida por manchete, só acompanha o termômetro. Dólar mais barato: alívio ou nem sentiu? Comenta aí. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 111,
+ "segundos": 44,
+ "na_tela": [
+  {
+   "texto": "Nikkei -3,76%, dólar mais barato",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Nikkei ▼3,76%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "DAX ▼1,75%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 4,
+   "texto": "Brent ▼4,75% · US$ 83,98",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 6,
+   "texto": "Ibovespa 166.697 pontos ▲0,68%",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 7,
+   "texto": "Dólar R$ 5,74 ▼0,66%",
+   "fonte": "Yahoo Finance"
+  }
+ ],
+ "retomada": 4,
+ "busca": "bolsa e dólar hoje na abertura",
+ "legenda": "Bolsa e dólar hoje: como o mundo amanheceu e como o Brasil abriu em 11/12.\n\nA Ásia fechou em queda e a Europa também está no vermelho. Já o Brasil abriu às 10h07 com o Ibovespa em 166.697 pontos (▲0,68%) e o dólar a R$ 5,74 (▼0,66%).\n\nO petróleo Brent caiu 4,75% e está em US$ 83,98. Ele é a matéria-prima da gasolina, então vale acompanhar.\n\nPasso calmo: não decida por manchete. Acompanhe o termômetro.\n\nCotações: Yahoo Finance.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #dolar",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#dolar"
+ ],
+ "rua": {
+  "gancho": "Japão caiu 3,76%, mas o dólar aqui amanheceu mais barato.",
+  "topicos": [
+   "Nikkei caiu 3,76% e a Alemanha perde 1,75%, segundo o Yahoo Finance.",
+   "Petróleo Brent caiu 4,75% e está em US$ 83,98, segundo o Yahoo Finance.",
+   "Ibovespa abriu em alta de 0,68%. O dólar recuou 0,66%, a R$ 5,74.",
+   "O que fazer: não decida por manchete, só acompanhe petróleo e dólar."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "É explicação de abertura com vários números de mercado, que pede calma e prova na tela.",
+ "tipo": "abertura",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 7,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 2,
+   "temperamentos": 1,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Frase \"O Nikkei caiu 3,76%, mas o dólar aqui amanheceu mais barato.\": abre com termo que o CLT não conhece (Nikkei) e com número exato. Reescreva no estilo do Heitor, direto no bolso: \"Cara, o dólar amanheceu mais barato hoje. E lá fora a coisa tá feia, olha só.\" Explique \"Nikkei\" como \"a bolsa do Japão\" e deixe o número exato no cartão da tela.",
+   "Falas \"A Ásia fechou em queda... a Alemanha perde 1,75% agora... Nova York, nos futuros, quase não se mexe\" e \"Ibovespa abriu em alta de 0,68%, a 166.697 pontos\": excesso de números e \"futuros\" sem tradução, o que reprova no Teste do CLT. Corte para uma ideia e um número por fala, com número redondo (\"dólar em uns R$ 5,74\"). Troque \"futuros\" por \"os sinais de Nova York antes de abrir\" e diga o que isso muda para o bolso de quem compra importado, viaja ou paga a gasolina.",
+   "Fala \"Petróleo é a farinha da gasolina\": a comparação é viva, mas fecha em \"a conta pode aliviar\", sem dizer onde. Amarre ao dia a dia: \"Se o petróleo barateia, a gasolina na bomba pode ficar mais em conta lá na frente, mas não é do dia pra noite.\" Também troque \"Mas olha o que pouca gente viu\" por \"Agora vem a parte que pouca gente viu\" (bordão da casa), só se a fonte sustentar. Adicione a fonte dita (\"segundo o Yahoo Finance\" vai só no cartão e na legenda; na fala, no máximo \"segundo os dados do mercado\")."
+  ],
+  "veredito": "A peça tem a calma certa, o gatilho de comentário fácil, a comparação da gasolina e o bordão de encerramento, mas soa como boletim de mercado: abre com Nikkei, empilha vários números e termos como \\\"futuros\\\" por fala, e falha no Teste do CLT, sem dizer com clareza o que muda no bolso."
+ },
+ "viral": {
+  "nota": 5,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 1,
+   "retencao": 1,
+   "envio": 0,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: 'O Nikkei caiu 3,76%, mas o dólar aqui amanheceu mais barato.' O Nikkei não é do bolso de quem assiste e o dólar não tem número. Reescrita: 'O dólar amanheceu mais barato hoje: R$ 5,74. E o petróleo caiu 4,75%.'",
+   "Pagamento e retenção: a resposta do dólar só vem na 8ª fala, e são números demais. Junte Ásia e Europa: 'A Ásia e a Europa abriram em queda. O Japão caiu 3,76%.' Corte a Alemanha (1,75%) e diga 'Ibovespa, a bolsa daqui, abriu em alta de 0,68%', deixando os 166.697 pontos no cartão da tela.",
+   "Envio: falta o pedido. Antes do passo calmo, acrescente: 'Manda pra quem abastece todo dia e quer ver se a gasolina alivia.'"
+  ],
+  "veredito": "Tem boa pergunta de comentário e uma virada com o petróleo, mas abre com o Japão em vez do dólar do bolso, demora a pagar o gancho, tem número demais e não dá motivo para mandar."
+ },
+ "apoios": [
+  {
+   "fala": 1,
+   "visual": "Slow aerial drone descent over a dense Tokyo-style city skyline at dusk, glass towers glowing, light rain on the streets and rush-hour traffic as blurred light trails below. Moody blue-gray tones, gentle push-in. No people in focus, no readable signs, no text, no logos",
+   "texto_da_fala": "A Ásia fechou em queda, e o Japão caiu mais.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Slow aerial drone descent over a dense Tokyo-style city skyline at dusk, glass towers glowing, light rain on the streets and rush-hour traffic as blurred light trails below. Moody blue-gray tones, gentle push-in. No people in focus, no readable signs, no text, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 4,
+   "visual": "Offshore oil platform standing in a rough grey sea at sunrise, flare glowing in the distance, waves crashing against the steel legs. Slow cinematic drone orbit rising upward. No people, no text, no logos, no flags",
+   "texto_da_fala": "Mas olha o que pouca gente viu: o petróleo Brent caiu 4,75%.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Offshore oil platform standing in a rough grey sea at sunrise, flare glowing in the distance, waves crashing against the steel legs. Slow cinematic drone orbit rising upward. No people, no text, no logos, no flags. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 5,
+   "visual": "Close-up of a plain unbranded fuel nozzle filling the tank of a parked hatchback car at a gas station, fuel pump screen blank and out of focus, golden morning light. Slow dolly-in with shallow depth of field, then a gentle tilt up. No people visible, no text, no numbers, no logos",
+   "texto_da_fala": "Petróleo é a farinha da gasolina: se barateia, a conta pode aliviar.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. Close-up of a plain unbranded fuel nozzle filling the tank of a parked hatchback car at a gas station, fuel pump screen blank and out of focus, golden morning light. Slow dolly-in with shallow depth of field, then a gentle tilt up. No people visible, no text, no numbers, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": true,
+ "apoios_problemas": [],
+ "teleprompter": "O Nikkei caiu 3,76%, mas o dólar aqui amanheceu mais barato.\n\nA Ásia fechou em queda, e o Japão caiu mais.\n\nA Europa também está em queda: a Alemanha perde 1,75% agora.\n\nNova York, nos futuros, quase não se mexe.\n\nMas olha o que pouca gente viu: o petróleo Brent caiu 4,75%.\n\nPetróleo é a farinha da gasolina: se barateia, a conta pode aliviar.\n\nNo Brasil, o Ibovespa abriu em alta de 0,68%, a 166.697 pontos.\n\nO dólar recuou 0,66% e está em R$ 5,74.\n\nPasso calmo: não decida por manchete, só acompanha o termômetro.\n\nDólar mais barato: alívio ou nem sentiu? Comenta aí.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-11",
+ "gerado_em": "2026-12-11T10:26:52.932631-03:00",
+ "enviado_whatsapp": "2026-12-11T10:27:42.336124-03:00"
+}
