@@ -1,0 +1,202 @@
+{
+ "gancho": {
+  "formula": "Cena no meio + lacuna (dólar e bolsa)",
+  "texto": "Cara, dólar caiu, bolsa também. Mas uma delas ainda está 21,1% abaixo do recorde.",
+  "na_tela": "Qual está 21,1% abaixo?",
+  "nota": {
+   "especifico": 2,
+   "tensao": 2,
+   "espectador": 1,
+   "rapido": 1,
+   "verdadeiro": 2
+  }
+ },
+ "ganchos": [
+  {
+   "formula": "Cena no meio + lacuna (dólar e bolsa)",
+   "texto": "Cara, dólar caiu, bolsa também. Mas uma delas ainda está 21,1% abaixo do recorde.",
+   "na_tela": "Qual está 21,1% abaixo?",
+   "nota": {
+    "especifico": 2,
+    "tensao": 2,
+    "espectador": 1,
+    "rapido": 1,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Número + cena",
+   "texto": "Cara, a bolsa da Coreia caiu 5,36% num dia só.",
+   "na_tela": "Coreia: -5,36% num dia",
+   "nota": {
+    "especifico": 2,
+    "tensao": 1,
+    "espectador": 0,
+    "rapido": 2,
+    "verdadeiro": 2
+   }
+  },
+  {
+   "formula": "Pergunta de bolso",
+   "texto": "Dólar mais barato hoje, e a bolsa lá fora agitada. E o seu bolso?",
+   "na_tela": "Dólar cai. E o seu bolso?",
+   "nota": {
+    "especifico": 1,
+    "tensao": 1,
+    "espectador": 2,
+    "rapido": 1,
+    "verdadeiro": 1
+   }
+  }
+ ],
+ "linhas": [
+  "Cara, dólar caiu, bolsa também. Mas uma delas ainda está 21,1% abaixo do recorde.",
+  "É a bolsa. O dólar até ficou mais barato hoje.",
+  "Nosso termômetro vai de 0 a 100: Brasil em 57, sinal amarelo.",
+  "Isso é atenção, sem pânico. E o mundo tá mais quente.",
+  "Agora a parte que pouca gente viu: a bolsa da Coreia perdeu 5,36% num dia.",
+  "Lá, foi venda de estrangeiros.",
+  "Nos Estados Unidos, a bolsa caiu 2,9%, com preço subindo lá fora.",
+  "Febre de um dia não é doença: confere o dólar no site do Banco Central.",
+  "Manda pra quem só olha o dólar. E você: dólar ou bolsa? Comenta.",
+  "Sem alarde. Eu sou só o termômetro!"
+ ],
+ "texto_falado": "Cara, dólar caiu, bolsa também. Mas uma delas ainda está 21,1% abaixo do recorde. É a bolsa. O dólar até ficou mais barato hoje. Nosso termômetro vai de 0 a 100: Brasil em 57, sinal amarelo. Isso é atenção, sem pânico. E o mundo tá mais quente. Agora a parte que pouca gente viu: a bolsa da Coreia perdeu 5,36% num dia. Lá, foi venda de estrangeiros. Nos Estados Unidos, a bolsa caiu 2,9%, com preço subindo lá fora. Febre de um dia não é doença: confere o dólar no site do Banco Central. Manda pra quem só olha o dólar. E você: dólar ou bolsa? Comenta. Sem alarde. Eu sou só o termômetro!",
+ "palavras": 114,
+ "segundos": 46,
+ "na_tela": [
+  {
+   "texto": "Qual está 21,1% abaixo?",
+   "fala": 0
+  },
+  {
+   "fala": 1,
+   "texto": "Ibovespa 164.996 pts · 21,1% abaixo do recorde de 09/10",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 1,
+   "texto": "Dólar R$ 5,75 (▼0,52%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "fala": 2,
+   "texto": "Brasil 57 · Alerta",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 3,
+   "texto": "Mundo 63 · Tensão",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 4,
+   "texto": "Kospi -5,36%",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 6,
+   "texto": "S&P 500 -2,9%",
+   "fonte": "Termômetro de Crise"
+  },
+  {
+   "fala": 7,
+   "texto": "PTAX R$ 5,7407 · Selic 13,75%",
+   "fonte": "Banco Central"
+  }
+ ],
+ "retomada": 4,
+ "busca": "bolsa hoje e dólar hoje: fechamento de 11/12",
+ "legenda": "Bolsa hoje e dólar hoje: fechamento de 11/12.\n\nO dólar fechou em R$ 5,75 (▼0,52%), e o Ibovespa em 164.996 pontos (▼0,34%), ainda 21,1% abaixo do recorde de 09/10.\n\nNo nosso termômetro, que vai de 0 a 100, o Brasil está em 57 (Alerta) e o mundo em 63 (Tensão). Lá fora, o Kospi, da Coreia, caiu 5,36%, e o S&P 500, nos Estados Unidos, caiu 2,9%.\n\nFebre de um dia não é doença: antes de se assustar, confere o número no site do Banco Central (PTAX R$ 5,7407; Selic 13,75%).\n\nManda pra quem só olha o dólar e esquece da bolsa. E você, olha o que primeiro? Comenta DÓLAR ou BOLSA.\n\nConteúdo educativo, não é recomendação de investimento.\n\n#termometrodecrise #educacaofinanceira #investimentos #semguru #bolsa",
+ "hashtags": [
+  "#termometrodecrise",
+  "#educacaofinanceira",
+  "#investimentos",
+  "#semguru",
+  "#bolsa"
+ ],
+ "rua": {
+  "gancho": "Cara, a bolsa da Coreia caiu 5,36% num dia só.",
+  "topicos": [
+   "Kospi, da Coreia, caiu 5,36% com venda de estrangeiros, segundo o Termômetro.",
+   "Nos Estados Unidos, o S&P 500 caiu 2,9%, com inflação ainda alta.",
+   "Dólar a R$ 5,75; bolsa ainda 21,1% abaixo do recorde de outubro.",
+   "Febre de um dia não é doença: confere o número no Banco Central."
+  ]
+ },
+ "formato": "bancada",
+ "por_que_formato": "É fechamento do dia, com vários números e contexto, então pede explicação calma na bancada.",
+ "tipo": "fechamento",
+ "persona": "Heitor",
+ "aprovado": true,
+ "problemas": [],
+ "tentativas": 3,
+ "marca": {
+  "nota": 6,
+  "notas": {
+   "persona": 1,
+   "arquetipo": 1,
+   "temperamentos": 1,
+   "gatilhos": 2,
+   "voz": 1
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Na fala \"Lá, foi venda de estrangeiros\" e em \"com preço subindo lá fora\": o CLT não pega de primeira. Traduza pelo efeito, por exemplo \"gente de fora vendeu as ações que tinha lá\". Reescreva a frase dos Estados Unidos em ordem direta, com uma ideia só, ou corte, porque hoje ela confunde.",
+   "Falta responder \"isso mexe no meu bolso?\". Depois de \"o dólar até ficou mais barato hoje\", ligue o dólar ao dia a dia, como compra de coisa de fora ou viagem, e diga em uma frase o passo simples. Não invente número nem efeito que a peça não traz.",
+   "Antes do bordão final, falta a frase padrão \"Eu sou o Heitor, do Termômetro de Crise. Não recomendamos: só mostramos a temperatura do mundo.\". Na primeira fala há dois números (\"21,1%\" e depois \"0 a 100\" com \"57\"), e a fala de \"Brasil em 57\" junta duas ideias. Separe em falas curtas e arredonde o número falado."
+  ],
+  "veredito": "A peça tem bom gancho, ritmo, comparação de febre e bordão final, mas fica no mercado: usa termos sem tradução, não liga ao bolso nem dá um passo claro, e falta a apresentação padrão antes do bordão."
+ },
+ "viral": {
+  "nota": 7,
+  "notas": {
+   "gancho": 1,
+   "pagamento": 2,
+   "retencao": 1,
+   "envio": 1,
+   "conversa": 2
+  },
+  "aprovado": false,
+  "sugestoes": [
+   "Gancho: \"Cara, dólar caiu, bolsa também. Mas uma delas ainda está 21,1% abaixo do recorde.\" abre um quebra-cabeça, mas não põe a pessoa dentro: ela ainda não sabe por que isso é do bolso dela. O número está lá, mas falta quem é a pessoa. Reescrita: \"Cara, o dólar ficou mais barato hoje. Mas a bolsa ainda está 21,1% abaixo do recorde. Se você só olha o dólar, tá vendo metade da história.\" (mesmos números; ancora a lacuna em quem assiste e deixa a charada com resposta rápida).",
+   "Retenção: \"Nosso termômetro vai de 0 a 100: Brasil em 57, sinal amarelo.\" e \"Agora a parte que pouca gente viu: a bolsa da Coreia perdeu 5,36% num dia. Lá, foi venda de estrangeiros.\" carregam número demais seguido (21,1%, 0 a 100, 57, 5,36%, 2,9%) e termo difícil para quem é CLT (\"venda de estrangeiros\", \"preço subindo lá fora\"). Reescrita: \"Nosso termômetro do Brasil marcou 57 de 100. Sinal amarelo: atenção, sem pânico.\" e \"Agora a parte que pouca gente viu: na Coreia, a bolsa caiu 5,36% num dia só. Quem vendeu foram investidores de fora.\" Para os EUA: \"Nos Estados Unidos, a bolsa caiu quase 3%. Lá fora, os preços subindo pesaram.\"",
+   "Envio: \"Manda pra quem só olha o dólar.\" já é situação concreta, mas falta um número para mostrar. Reescrita: \"Manda pra quem só olha o dólar: ele caiu 0,52%, e a bolsa ainda está 21,1% abaixo do recorde.\" Assim quem recebe já vê o contraste de cara no vídeo."
+  ],
+  "veredito": "Fechamento com gatilho de comentário bom (dólar ou bolsa) e gancho que o corpo paga logo, mas o gancho ainda não coloca quem assiste dentro da cena e o meio tem número e termo técnico demais para o teste do CLT; com isso ajustado, fica pronto para circular."
+ },
+ "apoios": [
+  {
+   "fala": 4,
+   "visual": "6-second shot of the Seoul financial district at dusk, glass skyscrapers reflecting red and orange light, busy elevated avenue with blurred traffic light trails below. Slow upward crane move from street level toward the towers, light rain on the lens, tense mood. No people in focus, no text, no signs, no numbers, no logos",
+   "texto_da_fala": "Agora a parte que pouca gente viu: a bolsa da Coreia perdeu 5,36% num dia.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. 6-second shot of the Seoul financial district at dusk, glass skyscrapers reflecting red and orange light, busy elevated avenue with blurred traffic light trails below. Slow upward crane move from street level toward the towers, light rain on the lens, tense mood. No people in focus, no text, no signs, no numbers, no logos. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  },
+  {
+   "fala": 6,
+   "visual": "6-second shot of the Lower Manhattan financial district on an overcast morning, narrow street canyon between tall stone and glass buildings, a neoclassical building with tall columns and wide steps in the middle of the frame, with no lettering on it. Slow dolly forward then a gentle tilt up to the grey sky, a few blurred pedestrians far away, cold muted color grade. No text, no numbers, no logos, no flags",
+   "texto_da_fala": "Nos Estados Unidos, a bolsa caiu 2,9%, com preço subindo lá fora.",
+   "prompt_flow": "Vertical 9:16 video, cinematic, shallow depth of field, 6 seconds. 6-second shot of the Lower Manhattan financial district on an overcast morning, narrow street canyon between tall stone and glass buildings, a neoclassical building with tall columns and wide steps in the middle of the frame, with no lettering on it. Slow dolly forward then a gentle tilt up to the grey sky, a few blurred pedestrians far away, cold muted color grade. No text, no numbers, no logos, no flags. Slow, smooth camera movement. No people in focus, no faces, no on-screen text, no subtitles, no captions, no logos. No dialogue: soft ambient sound only."
+  }
+ ],
+ "apoios_ok": false,
+ "apoios_problemas": [
+  "número dentro da imagem (número entra só no texto da tela): 6"
+ ],
+ "teleprompter": "Cara, dólar caiu, bolsa também. Mas uma delas ainda está 21,1% abaixo do recorde.\n\nÉ a bolsa. O dólar até ficou mais barato hoje.\n\nNosso termômetro vai de 0 a 100: Brasil em 57, sinal amarelo.\n\nIsso é atenção, sem pânico. E o mundo tá mais quente.\n\nAgora a parte que pouca gente viu: a bolsa da Coreia perdeu 5,36% num dia.\n\nLá, foi venda de estrangeiros.\n\nNos Estados Unidos, a bolsa caiu 2,9%, com preço subindo lá fora.\n\nFebre de um dia não é doença: confere o dólar no site do Banco Central.\n\nManda pra quem só olha o dólar. E você: dólar ou bolsa? Comenta.\n\nSem alarde. Eu sou só o termômetro!",
+ "prints": [
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+   "destaque": "gráfico do Ibovespa no mês"
+  },
+  {
+   "veiculo": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BRL%3DX/",
+   "destaque": "gráfico do dólar no mês"
+  }
+ ],
+ "data": "2026-12-11",
+ "gerado_em": "2026-12-11T18:32:26.035678-03:00",
+ "enviado_whatsapp": "2026-12-11T18:33:25.863254-03:00"
+}
