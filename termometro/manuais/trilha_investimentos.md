@@ -58,6 +58,8 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] 13º na conta: a época em que a promessa de multiplicar aparece
 - [x] "Pega um empréstimo e coloca aqui": a conta do guru que manda você se endividar
 - [x] Golpe da recuperação: quem promete trazer de volta o dinheiro que você perdeu
+- [x] Famoso no anúncio prometendo lucro: o vídeo pode ser falso (deepfake)
+- [x] "Empréstimo aprovado, só paga a taxa antes": o golpe de quem está apertado
 
 ## Trilha
 ### 1. Antes de investir
@@ -99,7 +101,7 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 ### 6. Dólar e mundo
 - [x] Por que o dólar mexe no preço do pão
 - [ ] Investir fora do Brasil: o que é e quais são os riscos (câmbio e imposto)
-- [ ] S&P 500 e Nasdaq: o que são e por que caem juntos
+- [x] S&P 500 e Nasdaq: o que são e por que caem juntos
 - [ ] Ouro e bitcoin: reserva de valor ou aposta? O que cada um é
 - [ ] IOF e spread: quanto custa de verdade comprar dólar
 ### 7. Aposentadoria e longo prazo
