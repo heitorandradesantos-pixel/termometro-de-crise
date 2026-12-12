@@ -60,6 +60,8 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] Golpe da recuperação: quem promete trazer de volta o dinheiro que você perdeu
 - [x] Famoso no anúncio prometendo lucro: o vídeo pode ser falso (deepfake)
 - [x] "Empréstimo aprovado, só paga a taxa antes": o golpe de quem está apertado
+- [x] "Ganhe curtindo vídeo": o golpe da tarefa que te faz pagar pra trabalhar
+- [x] "Pix em dobro": ninguém devolve mais do que você mandou
 
 ## Trilha
 ### 1. Antes de investir
@@ -93,7 +95,7 @@ nunca prometer recuperar dinheiro; tom acolhedor, sem julgar quem caiu; fecha co
 - [x] O que é uma ação: você vira sócio de verdade
 - [x] Por que a ação sobe e desce todo dia
 - [x] Dividendo: de onde vem e por que não é dinheiro de graça
-- [ ] P/L: quantos anos de lucro você está pagando
+- [x] P/L: quantos anos de lucro você está pagando
 - [ ] ETF: comprar a bolsa inteira de uma vez
 - [ ] Fundo imobiliário: receber "aluguel" sem ter imóvel, e os riscos disso
 - [ ] Ibovespa: o que é esse número que sai no jornal
